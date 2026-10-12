@@ -18,6 +18,10 @@ Each row is a spec, with its icon and its name in its class colour, and two side
 Click any heading to sort by it, and click it again to turn the order around. Where you've only ever
 met a spec on one side, the other side says so, such as `never yet alongside you`.
 
+Click a spec to list the matches you met it in, under **MET IN**. Each one is drawn as it is in the
+History list, with the six round squares, your rating change in colour and your rating in its tier
+colour, and clicking it opens its window.
+
 **YOU WON** is your own win rate in those rounds, not that spec's. The two **ROUNDS** columns don't add
 up to your rounds played, because a spec counts once per round on whichever side it was.
 

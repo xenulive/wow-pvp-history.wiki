@@ -8,6 +8,13 @@ so the next time you meet them you know what you thought.
 Your notes are private. They're only ever shown to you, and the addon never sends anything to chat
 channels or other players.
 
+## The short version
+
+- Click any player in a match's window to give them a rep, add a tag or write a note.
+- The **Players** tab lists everyone you've played with. Click a name to see your record with them.
+- You can also right-click a player in the game and pick **Rate and note**, even someone you've never
+  played with.
+
 ## Opening the players window
 
 - the **Players** tab under the [match history window](Match-History-Window#the-tabs-under-the-window)
@@ -46,11 +53,19 @@ many players you've written on; and the players from your newest session, headed
 **TONIGHT** for a session today. Click a step on the rep bar, or its name, to list only those players,
 and click it again to go back.
 
-**The list has one row per player.** Each row has a stripe in the colour of the rep you gave them, the
-name in their class colour with the realm dimmed, their spec, a mark if you've written a note, and
-their first tag. **MET** says how many times you've met them, and **WITH** and **AGAINST** your record on
-each side, in your win or loss colour, with `-` where there is none. You and the bots from practice
-modes aren't listed.
+**The list has one row per player.** Each row has a stripe in the colour of the rep you gave them, their
+spec's icon, the name in their class colour with the realm dimmed, their spec, a mark if you've written a
+note, and their first tag. **MET** says how many times you've met them, and **WITH** and **AGAINST** your
+record on each side, in your win or loss colour, with `-` where there is none. You and the bots from
+practice modes aren't listed.
+
+**Click PLAYER, MET, WITH or AGAINST** to sort the whole list on that column, and click the same heading
+again to turn it around. The sorted heading is drawn in gold. **PLAYER** sorts A to Z, and **MET** is the
+same order as **Most met**. **WITH** and **AGAINST** put your best record on that side first, counting wins
+less losses over rounds and matches together. Players you never met on that side, and players whose
+games on that side all ended without a result, go to the bottom whichever way the column runs. Clicking
+**Recent**, **Most met** or **Rep** brings back their grouped lists. The order you pick holds until you log
+out or reload.
 
 **Above the list**:
 
@@ -74,13 +89,14 @@ out or reload. See [Commands](Commands).
 
 The right side of the players window and each player's own window show the same parts:
 
-- **Their name** in their class colour, with their realm and spec.
+- **Their name** in their class colour, after their spec's icon, with their realm and spec.
 - **Copy name** and **murlok.io** each open a small box holding the text, already selected: press Ctrl+C
   to copy it. The murlok.io one is the address of their page there, to paste into a browser.
 - **REP**: five steps, **Bad**, **Negative**, **Neutral**, **Positive** and **Strong**. Click one to set
   it, and click it again to clear it.
 - **WITH YOU**, **AGAINST YOU** and **MET**: your record with them on your side and against you, and how
-  many matches you've played with them and when you last met. A Solo Shuffle counts rounds and every
+  many matches you've played with them and when you last met. A Solo Shuffle or a Shuffle Brawl counts
+  rounds and every
   other format counts matches, so a record covering both reads like `2-3 rds, 1-0`.
 - **NOTE**: type anything and press Enter to keep it. The box counts down what's left. Escape puts back
   the note you had. A note you were typing for one player is cleared when you pick another, so it can
@@ -100,7 +116,12 @@ comments.
 
 **Opened from a match**, a player's window starts with a strip for that match: its map and result, six
 round boxes marked **WITH** or **VS** on a Solo Shuffle, and your record with and against them in it.
-That match is highlighted among the encounters. **In Players** picks the player in the players window.
+That match is highlighted among the encounters. **In Players** picks the player in the players window,
+and clears any filter or search that would have hidden their row.
+
+Drag the grip at the bottom of a player's own window to make it taller. The next player window you open
+uses the height you dragged it to. `/pvph window size player` with a height sizes your newest one until
+you log out or reload, without remembering it.
 
 Every way into one player opens their window: **Open window**, a name in a match's player list, a name
 link in chat, and the right-click menu. You can have several open at once. Clicking a player's name in
@@ -149,4 +170,4 @@ A note, rep or tag written from chat shows at once in every window that has that
 `/pvph debug sandbox` lets you try the windows on made-up matches without touching your history: for
 the rest of that session the addon reads an empty history, and `/pvph debug fixture` fills it with
 made-up matches and players. A `/reload` or a match starting puts your own history back.
-Restoring, importing and erasing are refused while it's up. See [Commands](Commands#test-data).
+Restoring, importing and erasing are refused while it's up. See [Commands](Commands#trying-the-windows-on-made-up-matches).

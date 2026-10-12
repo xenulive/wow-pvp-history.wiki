@@ -28,19 +28,21 @@ Under **THE COMPS YOU MEET**, each row is a team you've faced:
 
 | Column | What it shows |
 | --- | --- |
-| **ENEMY COMP** | The three specs, by name, or by their icons alone where the names don't fit |
-| **ROUNDS**, or **GAMES** in arena | How many games you've met it in |
-| **RECORD** | Your wins and losses against it |
-| **WIN RATE** | Your win rate against it |
+| **ENEMY COMP** | The specs side by side, each as its icon and its name in its class colour, or as icons alone where the names don't fit |
+| **RDS**, or **GAMES** in arena | How many games you've met it in |
+| **W-L** | Your wins and losses against it |
+| **WON** | Your win rate against it |
 | **RATING** | The rating you gained or lost against it, where the game reported a change you can tie to that round |
-| **AVG LEN** | How long those games took |
+| **LEN** | How long those games took |
 
-The hardest ones are at the top.
+The hardest ones are at the top: the table is sorted on **WON**, and the sorted heading is drawn in
+gold. Click **RDS**, **GAMES** or **WON** to sort on it.
 
-Click a row to see the games behind it under that row, under **MET IN**: one line per game, each
-opening its match window. A second click on the row puts the list away. In Solo Shuffle each line
-names the round and the two players who were on your team, which tells you whether it's the
-composition beating you or a particular partner you keep losing with. Clicking a row never narrows the
+Click a row to see the games behind it under that row, under **MET IN**: a grid of **MATCH**, **ROUND**,
+**YOUR SIDE** and **RESULT**, with **WON** in green and **LOST** in red, each line opening its match
+window. A second click on the row puts the list away. In Solo Shuffle each line names the round and the
+two players who were on your team, which tells you whether it's the composition beating you or a
+particular partner you keep losing with. Clicking a row never narrows the
 [match list](Match-History-Window#the-match-list).
 
 ## Narrowing it down

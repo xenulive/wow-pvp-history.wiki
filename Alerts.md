@@ -3,6 +3,15 @@
 The addon can tell you when you meet someone you've played with before, and remind you what you wrote
 about them. Everything here is shown only to you: nothing is ever sent to a chat channel.
 
+## The short version
+
+- When you meet someone you've played with before, the addon tells you: in chat, across your screen at
+  the start of a match, and on their tooltip.
+- None of it is shown to anyone else.
+- Each alert has its own off switch. The table under
+  [How do I stop the pop-ups and chat lines?](Questions#how-do-i-stop-the-pop-ups-and-chat-lines) lists
+  them.
+
 ## When someone joins your group
 
 When your group changes, a line in chat says how many of the group are already in your history. With
@@ -157,8 +166,12 @@ try either until you log out or reload, and `/pvph finder reset` forgets where y
 ## The minimap button
 
 Hover the minimap button to see today at a glance, for the format you played last: your **Rating** with
-today's change, **Today** with your wins and losses, and your **Last match**. Click it to open your
-history.
+today's change, **Today** with your wins and losses, and your **Last match** in three lines: when it was,
+how it went with the rating change in its colour, and your side in its faction colour beside the map.
+After a format with no rating, such as an unrated battleground, there is no **Rating** line and no
+rating change. Click it to open your history.
+
+![The minimap button's tooltip after an unrated battleground, which has no rating line: today's record, when the last match was, VICTORY, and Horde in red beside the map, over a made-up match](images/minimap-tooltip.png)
 
 Right-click it for a menu: **Match history**, **Players** with how many players you've met, **Stats**,
 **Settings**, **Reset button position** and **Hide this button**.
@@ -170,6 +183,8 @@ when a match ends, reading `Saving the match` and the seconds left, so the addon
 scoreboard. It turns to `Saved` and the match's number for a moment, then lets go.
 `/pvph hold preview saving` shows the cover so you can see it, and `/pvph hold preview off` takes it
 away.
+
+![The cover over the leave button, reading Saving the match and the seconds left](images/hold-cover.png)
 
 ## At login
 

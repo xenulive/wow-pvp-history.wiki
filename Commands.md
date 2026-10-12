@@ -6,6 +6,19 @@ the same as `/pvph`. A mistyped command suggests the nearest one.
 In the tables, `<id>` is a match number, `<name>` is a player's name, and anything in `[brackets]` is
 optional.
 
+## The ones you'll use most
+
+Most players only ever need these. Everything else on this page is optional.
+
+| Command | What it does |
+| --- | --- |
+| `/pvph` | Opens your match history |
+| `/pvph show last` | Opens your newest match |
+| `/pvph notes` | Opens the players window, for your notes on people |
+| `/pvph options` | Opens the settings |
+| `/pvph window reset` | Puts every window back on screen at its normal size |
+| `/pvph help` | Lists the commands in game |
+
 ## Windows
 
 | Command | What it does |
@@ -21,18 +34,11 @@ optional.
 | `/pvph window close` | Closes every match window and player window |
 | `/pvph window scroll top` | Scrolls the match list back to the top |
 | `/pvph incomplete` | Opens the match history window on the **Other** tab, which holds matches you [left early](Duels-and-Unfinished-Matches) |
+| `/pvph scoreboard` | Says which order the match window's roster and the Solo Shuffle table are in |
+| `/pvph scoreboard sort <word> [up\|down]` | Sorts the match window's tables, as clicking a heading does, until you log out or reload. The words are `name`, `damage`, `healing`, `kb`, `dispels`, `objective`, `swing` and `wins` |
 | `/pvph session [<n> <open\|shut>]` | Lists the sessions in the match list. With a number, counting from the newest, opens or folds that session until you log out or reload |
-| `/pvph window menu <id\|last> [open\|note\|roster\|print\|result <win\|loss\|draw>]` | Opens the [right-click menu](Match-History-Window#the-right-click-menu) on a match in the list, or runs one of its entries |
-| `/pvph window hover [<id\|last>]` | Shows the [`Shift` tooltip](Match-History-Window#the-tooltip) on a match in the list. Bare, hides it |
-| `/pvph window dropdown [character\|scope\|result\|spec]` | Opens that dropdown's list: the character, the time range, the result or the spec. Bare, closes it |
-| `/pvph window tile [rate\|matches\|mmr\|length\|last]` | Shows the hover on one of the [figure cards](Summary-and-Rating-Graph#the-figures). Bare, hides it |
-| `/pvph window round [n]` | Shows the hover over round `n` in your newest match window's [round table](Solo-Shuffle#the-round-table). Bare, hides it |
-| `/pvph window click [players] <name> [shift\|ctrl\|alt\|shift-alt\|ctrl-alt]` | Clicks a player's name in your newest match window, or in the players window with `players`. A modifier [adds the name or spec to the search](Match-History-Window#one-match-in-its-own-window) instead |
 | `/pvph options` | Opens the [settings](Settings-and-Storage), or closes the window if they are already showing |
 | `/pvph options <section>` | Opens them on one section: `all`, `alerts`, `notes`, `history`, `minimap`, `window`, `storage` or `diagnostic`. `all` and a section scrolls **All settings** to it |
-| `/pvph options find [words]` | Types into the settings' find box until you log out or reload. Bare, clears it |
-| `/pvph options slot <latest\|pinned>` | Chooses which copy the backup card reads, until you log out or reload |
-| `/pvph options close` | Closes the window from the settings, as Escape does |
 | `/pvph options client` | Opens the addon's page in the game's own settings |
 | `/pvph about` | Opens the window on **About**. `/pvph about copy` also opens the website's copy box |
 | `/pvph card [name]` | Shows the [group finder's card](Alerts#in-the-group-finder) for a name. Bare, hides it |
@@ -74,7 +80,7 @@ optional.
 | `/pvph untag <name> [tag ...]` | Removes tags. Leave out the tags to remove all of them |
 | `/pvph tags` | Every tag you've used, most used first, and how many players carry one |
 | `/pvph roster <id> tag <tag> [tag ...]` | Tags everyone from one match at once. `untag` removes them |
-| `/pvph notes sort <recent\|met\|rep>` | Sorts the players list, until you log out or reload |
+| `/pvph notes sort <recent\|met\|rep\|player\|with\|against> [up\|down]` | Sorts the players list, as clicking a heading does, until you log out or reload. `up` or `down` sets the direction |
 | `/pvph notes rep <bad\|negative\|neutral\|positive\|strong\|none\|off>` | Lists only the players with one rep. `off` lists everyone again |
 | `/pvph notes format <format\|all>` | Lists only the players you met in one format |
 | `/pvph notes side <with\|against\|all>` | Lists only the players you met on one side |
@@ -111,18 +117,16 @@ Each of these takes `on` or `off`.
 | `/pvph announce time [50-300]` | How long the names stay up, as a percentage. Bare, says what a full banner lasts |
 | `/pvph announce size [75-150]` | How large the names are drawn, as a percentage. Bare, says the size it drew at |
 | `/pvph announce opacity [0-100]` | How dark each name's panel is |
-| `/pvph announce shape side`, `column` or `stored` | Tries a shape until you log out or reload. `stored` goes back to the one set in the settings |
-| `/pvph announce unlock`, `lock` or `lock stored` | Unlocks or locks the names for dragging until you log out or reload. `lock stored` goes back to your setting |
 | `/pvph overlay count <4-10>`, `opacity <0-100>`, `combat on` or `off` | Settings for the recent results bar |
 | `/pvph overlay preview [format]` | Holds the bar up for this session, on one format if you name it. `preview off` takes it down, and `preview opacity <0-100>` tries a background |
-| `/pvph overlay hover <n>` | Shows the tooltip of square `n`. `hover off` hides it |
 | `/pvph hold preview saving [seconds]`, `saved` or `off` | Shows the cover that holds the leave button, without a match |
 | `/pvph appearance game`, `dark` or `stored` | Tries a window appearance until you log out or reload. `stored` goes back to your setting |
-| `/pvph minimap` | Shows or hides the minimap button. `reset` puts it back in its place, and `where` says where it is |
+| `/pvph minimap [show\|hide]` | Shows or hides the minimap button. Bare, switches it to the other state. `reset` puts it back in its place, and `where` says where it is |
 | `/pvph tab remember` or `all` | Whether the window opens on your last tab or on **All** |
 | `/pvph window [reset]` | Each window's size and where it sits. `reset` puts every window back at its normal size and place |
 | `/pvph window size [players] <width> [height]` | Sizes the match history window and the players window, which share one size, until you log out or reload. Each figure is a number, `min`, `max`, `authored` or `same`; one figure sizes both |
-| `/pvph repaint full` or `lean` | Whether switching between views skips work it doesn't need. `lean` is the normal way; bare prints how long the last switch took |
+| `/pvph window size match <width> [height]` | Sizes your newest match window, until you log out or reload. It doesn't change the size the next one opens at |
+| `/pvph window size player <height>` | Sizes your newest player window the same way |
 
 ## Backups and moving your history
 
@@ -148,33 +152,23 @@ Each of these takes `on` or `off`.
 | `/pvph error` | The last error the addon hit, and when. `clear` forgets it |
 | `/pvph window store` | Opens the panel that checks your history, its backup and the players list |
 
-## Test data
+## Trying the windows on made-up matches
 
 `/pvph debug sandbox` sets your history aside for the rest of the session and shows an empty one in its
-place, which the commands below fill with made-up matches and players. Your own history is untouched,
-and a `/reload` or a match starting puts it back. Restoring, importing and erasing are refused
-while the sandbox is up.
+place, so you can fill it with made-up matches and players and look around. Your own history is
+untouched, and a `/reload` or a match starting puts it back. Restoring, importing and erasing are
+refused while the sandbox is up.
 
 | Command | What it does |
 | --- | --- |
 | `/pvph debug sandbox` | Starts the sandbox |
 | `/pvph debug fixture [n]` | Adds made-up matches, so you can see the windows before you've played |
-| `/pvph debug fixture healer` | Makes the made-up Solo Shuffles from a healer's point of view. `damage` is the usual one |
-| `/pvph debug fixture samespec` | Puts two players on the same spec in the made-up Solo Shuffles |
-| `/pvph debug fixture unrated` | Adds only made-up matches that move no rating |
 | `/pvph debug fixture clear` | Shows what removing them would do. `confirm` removes them and keeps your notes |
-| `/pvph debug announce <id\|last>` | In the sandbox, shows the names at the start of that match |
-| `/pvph debug tooltip [name]` | In the sandbox, shows that player's tooltip lines. Bare, hides them |
-| `/pvph debug group <name> [name ...]` | In the sandbox, prints the group alert as if those players had joined |
-| `/pvph debug gates <id\|last>` | In the sandbox, prints the line for your side at the start of that match |
-
-Outside the sandbox, `/pvph debug fixture` works only while the [debug log](Debug-Log) is on, and adds
-the made-up matches to your own history.
 
 ## For developers
 
-`/pvph region`, `/pvph faults`, `/pvph debug fault`, `/pvph window rect` and `/pvph perf` report on the
-window's layout and on how much of each frame the addon takes, for working on the addon itself.
+Commands for working on the addon or testing it are on their own page,
+[For developers](For-Developers). You never need them to use the addon.
 
 ## Format words
 

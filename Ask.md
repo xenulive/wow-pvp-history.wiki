@@ -20,10 +20,11 @@ in the title bar narrows the answers too.
 
 ## The four questions
 
-Each question is a card. The question is its heading, the answer is under it (a spec with its icon, a
-team composition or a map), and the right end of that line has your win rate and your record. How many
-rounds or matches it was taken over is written above the record. Click a card to see the whole table
-behind it on the right.
+Each question is a card, with an edge down its left side in your win or loss colour. The question is its
+heading, and the answer is under it: a spec as its icon and its name in its class colour, a team
+composition as its specs side by side, or a map. Under the answer is your win rate in colour with your
+record beside it, and the line under them says how many rounds or matches it was taken over. Click a card
+to see the whole table behind it on the right.
 
 | Question | What it answers |
 | --- | --- |
@@ -71,7 +72,9 @@ starts with its answer at the top. A sort lasts until you log out or reload. `/p
 ## The matches behind a row
 
 Click a row to list the matches it was counted over, under **MET IN** (or **PLAYED ON** for a map): how
-many there were, then one line per match. Click a match to open its window, and you stay on the
+many there were, then one line per match. Under a spec, each match is drawn as it is in the History list,
+with the six round squares and the rounds you won, such as `4 of 6`, your rating change in colour and your
+rating in its tier colour. Click a match to open its window, and you stay on the
 question you asked. Click the row again to close the list. Changing the question, the tab or the time
 range closes it too. `/pvph ask open` and a row number does the same from chat, and bare closes it.
 
@@ -79,7 +82,8 @@ range closes it too. `/pvph ask open` and a row number does the same from chat, 
 
 **Maps**, in the row of controls beside **Graph**, lists every map you've played on the tab in place of
 the cards: **MAP**, **DECIDED**, **W-L** and **YOU WON**, best first. A map with fewer than 8 decided
-matches sorts after the others, greyed, with a dash for its rate. Click a heading to sort by it. Click
+matches sorts after the others, greyed, and a map with no decided match at all has a dash for its rate.
+Click a heading to sort by it. While it's showing, **Maps** is the one control lit in that row. Click
 **Maps** again to go back to the cards. Your choice is remembered after a reload, and
 `/pvph show <tab> stats maps` opens it for the session. On **Duel**, **World PvP** and **Other**,
 **Maps** shows only where the tab holds two maps or more.

@@ -8,11 +8,14 @@ The game doesn't keep this for you: the scoreboard disappears when you leave the
 your history in the game's own addon files on your computer, and there's nothing else to install or
 sign up for.
 
-These pages describe version **0.64.7**. Each version, with what it changed and its download, is listed on the [releases page](https://github.com/xenulive/wow-pvp-history/releases), newest first.
+These pages describe version **0.68.4**. Each version, with what it changed and its download, is listed on the [releases page](https://github.com/xenulive/wow-pvp-history/releases), newest first.
 
 ## Getting started
 
-1. Install it from the [releases page](https://github.com/xenulive/wow-pvp-history/releases): download the zip under the newest release, close the game, and unzip it into the `_retail_\Interface\AddOns` folder inside your World of Warcraft folder, so that a `WowPvpHistory` folder sits there.
+New to the addon? [Getting started](Getting-Started) goes step by step from installing it to your first
+saved match. In short:
+
+1. Install it from the [releases page](https://github.com/xenulive/wow-pvp-history/releases): download the zip under the newest release, close the game, and unzip it into the `_retail_\Interface\AddOns` folder inside your World of Warcraft folder, so that a `WowPvpHistory` folder sits there. Or install it through the CurseForge app from [its CurseForge page](https://www.curseforge.com/wow/addons/wow-pvp-history), which keeps it up to date.
 2. Log in. The addon starts recording on its own, with nothing to set up.
 3. Play a match, then open your history with any of these:
    - type `/pvph`
@@ -25,6 +28,8 @@ These pages describe version **0.64.7**. Each version, with what it changed and 
 
 | Page | What it covers |
 | --- | --- |
+| [Getting started](Getting-Started) | Installing it, checking it loaded, and your first match, step by step |
+| [Questions](Questions) | Short answers to what people ask most |
 | [Match history window](Match-History-Window) | The main window: your matches, searching them, a window of its own for each one you open, and the recent results bar |
 | [Summary and rating graph](Summary-and-Rating-Graph) | Your win rate, rating, and the graph, and choosing a time range |
 | [Solo Shuffle](Solo-Shuffle) | Round by round: who was with you, who won, and fixing a missing result |
@@ -37,6 +42,7 @@ These pages describe version **0.64.7**. Each version, with what it changed and 
 | [World PvP](World-PvP) | Your kills and deaths in the open world with War Mode on |
 | [Settings and storage](Settings-and-Storage) | Settings, backups, moving your history, and starting over |
 | [Commands](Commands) | Every `/pvph` command |
+| [Words used here](Words-Used-Here) | What the words on these pages mean, such as MMR, comp and spec |
 
 ## When something's wrong
 
@@ -46,3 +52,8 @@ These pages describe version **0.64.7**. Each version, with what it changed and 
 | [What it cannot record](What-It-Cannot-Record) | Things the game doesn't let any addon see |
 | [Debug log](Debug-Log) | The addon's own log, for reporting a problem |
 
+## For developers
+
+| Page | What it covers |
+| --- | --- |
+| [For developers](For-Developers) | Commands for working on the addon or testing it |

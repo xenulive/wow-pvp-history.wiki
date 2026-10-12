@@ -30,8 +30,10 @@ Its first column is headed **ROSTER 6**.
 | **DAMAGE**, **WINS**, **KB** and **DISP** | Their damage, the rounds they won on the scoreboard, their killing blows and their dispels |
 
 A line under the table explains the three squares. The table starts sorted by **SWING**, and the note
-at the bottom right says how it's sorted. Two players on the same spec each keep their own row and
-their own figures.
+at the bottom right says how it's sorted. Click **SWING**, **DAMAGE**, **WINS**, **KB** or **DISP** to
+sort on that column, and click it again to turn it around. `/pvph scoreboard sort` with `swing`,
+`damage`, `wins`, `kb` or `dispels`, and `up` or `down`, sorts it from chat until you log out or
+reload. Two players on the same spec each keep their own row and their own figures.
 
 Your own row shows whether you won or lost each round, and your figures. A round with no known result
 is drawn as not known. `/pvph` and the match number prints the same match in chat, with each player's

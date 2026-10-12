@@ -7,6 +7,15 @@ map, how long it took, your rating change, and everyone who played.
 Open it with `/pvph`, the minimap button, the addon menu beside the minimap, or a key binding. To jump
 straight to one match, type `/pvph show` and the match number.
 
+## The short version
+
+- Click a session to open it, then click a match to see everything about it in its own window.
+- The tabs pick which kind of match you see. The search box and the dropdowns beside it narrow the list
+  further.
+- If the window ends up off the screen, type `/pvph window reset`.
+
+The rest of this page goes through every part of the window.
+
 ![The match history window on the All tab: the format tabs, your rating in each format, the search row and today's session opened under the session list](images/history-window.png)
 
 ## The title bar and the foot
@@ -128,7 +137,8 @@ Each match is one line. Which columns show depends on the tab:
   the other five players
 - **LENGTH**
 - **CHANGE**, your rating change as a small bar and its figure, and **RATING**, your rating after the
-  match in its tier colour
+  match in its tier colour. A match that carries a rating but no rating change shows a dash under
+  **RATING**.
 
 A Solo Shuffle you won three rounds of reads `3 of 6`. The **Skirmish** tab, and any tab where nothing
 moves a rating, has no **CHANGE** or **RATING** column.
@@ -215,9 +225,9 @@ deaths beside it. See [World PvP](World-PvP).
 described on the [Solo Shuffle](Solo-Shuffle#the-round-table) page, and in the **Match the game**
 appearance a card for each round above it. Every
 other match has one row each: the spec's icon, their name in their class colour and realm, spec, role,
-damage (with a bar comparing it to the top damage in the match), healing, killing blows, and under
-**DISP** how many dispels they cast, as the game's own damage meter counted them. **Your team is always
-listed first.**
+damage (with a bar comparing it to the top damage in the match), healing, killing blows under **KB**, and
+under **DISP** how many dispels they cast, as the game's own damage meter counted them. **Your team is
+always listed first.**
 
 A dash under **DISP** means there is no figure for that player, which is every player in a match saved
 before version 0.13.0. A duel has no **DISP** column. `/pvph meter` and a match number prints the same
@@ -234,9 +244,30 @@ The list narrows at once, and the history window comes up if it was hidden. Clic
 doesn't add it twice, and clicking it with the opposite key flips it. A player with no recorded spec
 adds nothing on `Ctrl`, and the click says so.
 
-**In a battleground**, each team's objective totals (flags, bases, carts and so on) appear above the
-players, so you can see whether you won the objective or the fight. On maps the addon knows, each
-player's own objective numbers take the place of their healing and damage in their row.
+**In a battleground**, the window looks like the Solo Shuffle one. Two cards above the players,
+**YOUR TEAM** and **THEIR TEAM**, carry each team's objective figures (flags, bases, carts and so on)
+and **WON** or **LOST**, so you can see whether you won the objective or the fight. Each team's heading
+in the roster carries its damage and healing totals and the result. Every player's row has a spec icon,
+their name in their class colour, an edge in their team's colour, their own objective figures, their
+damage with its bar, their healing, **KB** and **DISP**. Under the table, a legend shows your team's
+colour and theirs, and a line at the right says which order the roster is in, such as
+`sorted by DAMAGE in each team, high to low`.
+
+### Sorting the players
+
+Click **DAMAGE**, **HEALING**, **KB** or **DISP** over the roster, or an objective column such as
+**CAPS** where the map has one, to sort each team on it, highest first. Click the same heading again to
+turn it around. Click the heading over the names to sort by name, and again to turn that around. The
+sorted heading is drawn in gold.
+
+Your team stays on top, and each team is sorted on its own. A player with no figure in the sorted column
+goes to the bottom of their team whichever way it runs.
+
+A battleground opens sorted by **DAMAGE**, and every other match by name. The order you pick holds for
+every match window you open until you log out or reload. `/pvph scoreboard sort` with `name`, `damage`,
+`healing`, `kb`, `dispels` or `objective`, and `up` or `down`, sets it from chat, and `/pvph scoreboard`
+alone says which order each table is in. A Solo Shuffle's table sorts the same way; see
+[Solo Shuffle](Solo-Shuffle#the-round-table).
 
 **If one team was bots**, as in some practice modes, its heading says how many were bots. Their role is
 left blank, because the game reports a made-up one for bots. Bot teams are never counted in your
@@ -258,6 +289,16 @@ instance and out of combat. A duel, a match you left early and a match that wasn
 two matches were saved before you got out, only the newer one opens. Turn it off with **Open the match
 after it ends** in the [settings](Settings-and-Storage), or `/pvph aftermatch off`; `/pvph aftermatch`
 alone says whether it's on and whether a match is waiting.
+
+### Making a match window bigger
+
+Drag the grip in a match window's bottom right corner to make it wider and taller. Wider shows long
+player names whole and spreads the table across the room, and taller shows more of a big
+battleground's roster before it scrolls.
+
+Every match window opens at the size you last dragged one to, and a short match still opens only as
+tall as it needs. `/pvph window size match` with a width and a height sizes your newest match window
+until you log out or reload, without changing the size the next one opens at.
 
 ### Several at once
 

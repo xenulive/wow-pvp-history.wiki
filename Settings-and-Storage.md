@@ -1,5 +1,11 @@
 # Settings and storage
 
+## The short version
+
+- Your history is backed up by itself every time you log out.
+- To move it to another computer, use **Export** and **Import** under **Storage** in the settings.
+- Updating or removing the addon doesn't touch your history.
+
 ## Opening the settings
 
 - the **Settings** tab under the match history window, at its bottom right
@@ -139,6 +145,10 @@ is refused unless you add `force`. A file exported by an older version of the ad
 and is refused, so update the addon on the other computer and export it again. The command refuses
 `since` with no date, `last` with no number, and two format words, rather than treating them as a format.
 
+An import, of a CSV or of pasted text, is refused while a match is being recorded, until the match is
+saved. An export is refused while the [sandbox](Commands#trying-the-windows-on-made-up-matches) is up,
+since it would hold the made-up matches; a `/reload` brings your own history back first.
+
 The CSV holds your matches and their players, but not your notes or settings. A World PvP session goes
 in with its zone, dates and length, and without its kills and deaths. To move everything, use the
 regular export.
@@ -155,8 +165,9 @@ rebuilds the [players list](Players-and-Notes) from your saved matches. You won'
 list, your notes and your unfinished matches, and puts the settings back to their defaults.
 
 It asks you to confirm first, and it keeps a copy before erasing: the **Pinned** copy under **BACK UP
-AND RESTORE**. `/pvph restore pinned` followed by `confirm` brings your history back, as long as your
-character's saved file hasn't been deleted.
+AND RESTORE**. The confirm window says what will happen to the pinned copy before you click **Erase**.
+Where an older pinned copy is larger, it's kept rather than overwritten, and the window says so. `/pvph restore pinned` followed by `confirm` brings the pinned copy
+back, as long as your character's saved file hasn't been deleted.
 
 Restore, Import and Erase all replace or remove your whole history, so each one shows you what it's about
 to do and needs a second click.
@@ -178,6 +189,9 @@ the game closed.
 Exit the game, copy the new `WowPvpHistory` folder over the old one in `Interface\AddOns`, including
 `fonts` and `textures`, and start the game again. Your history is kept, because it isn't in that folder.
 `/pvph status` says which version loaded.
+
+If you installed it through the CurseForge app, the app updates it for you. It's the same zip as the
+release download.
 
 ## Removing the addon
 

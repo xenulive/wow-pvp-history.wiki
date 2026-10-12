@@ -1,5 +1,16 @@
 # Troubleshooting
 
+## Start here
+
+Most problems go away with one of these. Try them in order:
+
+1. Type `/reload`, which reloads the game's interface and every addon's windows with it.
+2. If a window is off the screen or the wrong size, type `/pvph window reset`.
+3. If the windows use the game's plain font, or the minimap button is an empty circle, copy the whole
+   `WowPvpHistory` folder into `Interface\AddOns` again, then log out and back in.
+
+Still stuck? Find what you're seeing below.
+
 ## The addon's windows use the game's normal font
 
 The `fonts` folder inside the addon's folder didn't get copied. Copy the whole `WowPvpHistory` folder
@@ -17,7 +28,7 @@ still works in the meantime.
 ## I can't find the minimap button
 
 - `/pvph minimap reset` puts it back in its original place.
-- `/pvph minimap` shows or hides it.
+- `/pvph minimap show` shows it, and `/pvph minimap hide` hides it.
 
 You can always open the history with `/pvph`, from the addon menu beside the minimap, or with a key
 binding (**Open the match history**, under **Key Bindings**, **AddOns**, **PvP History**).

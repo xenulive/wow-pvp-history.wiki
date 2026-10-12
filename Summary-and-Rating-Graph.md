@@ -5,6 +5,13 @@ The **History** tab has a strip of its own, described under
 [Your standing, above the list](Match-History-Window#your-standing-above-the-list). `/pvph summary`
 prints the same figures in chat.
 
+## The short version
+
+- Pick a tab, then click **Stats** under the window to see your rating, your win rate and the graph.
+- The time range dropdown decides which matches every figure counts, such as **This season** or
+  **All time**.
+- The graph needs three matches with a rating before it draws a line.
+
 ![The Solo Shuffle tab's rating, its six figures and the rating graph, with the rating and MMR lines](images/summary-graph.png)
 
 ## The figures
