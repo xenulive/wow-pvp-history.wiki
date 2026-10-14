@@ -33,6 +33,7 @@ When you land the killing blow on a player, the addon tries to add them to the s
 class, race and faction, how many times you killed them, and on your own line how many killing blows
 you landed. They then appear in the [players window](Players-and-Notes) like anyone else you've met.
 
-Whether the game lets an addon read who that player was hasn't been checked yet. If it doesn't, the
-session still counts your kills and deaths, and names nobody. See
+When you have that player targeted, the game lets the addon read who they were, and the session names
+them. Whether it can when you had nothing targeted hasn't been checked yet. If it can't, the session
+still counts your kills and deaths, and names nobody for that kill. See
 [What it cannot record](What-It-Cannot-Record).

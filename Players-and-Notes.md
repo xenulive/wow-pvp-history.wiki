@@ -119,9 +119,10 @@ round boxes marked **WITH** or **VS** on a Solo Shuffle, and your record with an
 That match is highlighted among the encounters. **In Players** picks the player in the players window,
 and clears any filter or search that would have hidden their row.
 
-Drag the grip at the bottom of a player's own window to make it taller. The next player window you open
-uses the height you dragged it to. `/pvph window size player` with a height sizes your newest one until
-you log out or reload, without remembering it.
+Drag the grip in the bottom right corner of a player's own window to make it wider and taller. The extra
+width goes to the **WHERE** column, and the next player window you open uses the size you left.
+`/pvph window size player` with a width and a height sizes your newest one until you log out or reload,
+without remembering it.
 
 Every way into one player opens their window: **Open window**, a name in a match's player list, a name
 link in chat, and the right-click menu. You can have several open at once. Clicking a player's name in

@@ -27,8 +27,9 @@ come from the game rather than from a setting, so there's nothing to turn on for
 
 ## Saved, but not tested
 
-- **Who you killed in World PvP.** The addon tries to name the player you landed the killing blow on,
-  but whether the game lets it read who they were hasn't been checked yet.
+- **Who you killed in World PvP, with nobody targeted.** The addon names the player you landed the
+  killing blow on when you had them targeted. Whether the game lets it read who they were when you had
+  nothing targeted hasn't been checked yet.
 - **Rated battlegrounds** are recorded like any other battleground, but they're hard to get into, so
   whether they're recorded correctly hasn't been checked.
 - **Rated 3v3 arena** is recorded the same way as rated 2v2, but the addon hasn't yet seen one, so

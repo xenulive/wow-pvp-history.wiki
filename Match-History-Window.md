@@ -27,8 +27,8 @@ at the right.
 
 ## The tabs under the window
 
-Five tabs hang under the window's bottom edge: **History**, **Players**, **Stats** and **About** at
-the left, and **Settings** at the bottom right. The tab you are on is drawn chosen and can't be clicked.
+Five tabs hang under the window's bottom edge: **History**, **Players** and **Stats** at the left, and
+**About** and **Settings** at the bottom right. The tab you are on is drawn chosen and can't be clicked.
 
 - **History** is the list of your matches, which is most of this page.
 - **Players** is the [players window](Players-and-Notes).
@@ -59,6 +59,8 @@ Each tab shows how many matches it holds.
 
 The window opens on whichever tab you used last. Type `/pvph tab all` to have it always open on **All**,
 or `/pvph tab remember` to go back.
+
+![The Battleground Blitz tab: your rating, tier and season high, MATCHES, MMR GAP and WIN RATE, then yesterday afternoon's session open on five matches of 8 against 8, over made-up matches](images/blitz-tab.png)
 
 ## Showing one character
 
@@ -92,6 +94,8 @@ A strip across the top of **History** shows where you stand on the tab you are o
   [Duels and unfinished matches](Duels-and-Unfinished-Matches).
 - **On a tab with no rating**, it shows your record and win rate and a square for each match.
 
+![The Skirmish tab: 2-2 and 50% at the left, a square for each match, MATCHES and LAST PLAYED at the right, then this morning's session with its four matches, over made-up matches](images/skirmish-tab.png)
+
 A win rate reads green above 50%, red below and grey at exactly 50%. A drawn match is left out of both
 the count and the rate, and named apart, such as `66-47, 3 drawn`.
 
@@ -121,6 +125,8 @@ the top of the list, its line stays pinned there.
 Where every session on a tab holds only one match, the list skips the sessions and lists the matches
 under one row of headings, with **WHEN** saying the day.
 
+![The Unrated Battleground tab with one match: no session line, just the match under MATCH, WHEN, RESULT, WHERE, AGAINST and LENGTH, over a made-up match](images/battleground-tab.png)
+
 **A season line stands between two seasons**, so you can see where one ended.
 
 ### Each match
@@ -130,8 +136,9 @@ Each match is one line. Which columns show depends on the tab:
 - a small square for the spec you played
 - **MATCH**, the match number. A match you left early is numbered `L1`, `L2` and so on.
 - **FORMAT**, on **All** when the list holds more than one kind of match
-- **RESULT**, with your faction's crest in front where the match had sides. A Solo Shuffle shows its
-  six rounds as small marks under **ROUNDS** instead.
+- **RESULT**, which reads `won`, `lost` or `draw`, with your faction's crest in front where the match
+  had sides. A result you entered by hand reads `won*`, `lost*` or `draw*`. A Solo Shuffle shows its six
+  rounds as small marks under **ROUNDS** instead.
 - **WHERE**, the map
 - **AGAINST**, a small mark for each opponent in their class colour, or **LOBBY** on Solo Shuffle for
   the other five players
@@ -139,6 +146,8 @@ Each match is one line. Which columns show depends on the tab:
 - **CHANGE**, your rating change as a small bar and its figure, and **RATING**, your rating after the
   match in its tier colour. A match that carries a rating but no rating change shows a dash under
   **RATING**.
+
+![The Arena (3v3) tab with yesterday morning's session open: each match's result, map, the three opponents' specs, length, change with its bar and rating, over made-up matches](images/arena3-tab.png)
 
 A Solo Shuffle you won three rounds of reads `3 of 6`. The **Skirmish** tab, and any tab where nothing
 moves a rating, has no **CHANGE** or **RATING** column.
@@ -182,8 +191,11 @@ Right-click a match to get a menu of what you can do with it, without opening it
 
 - **Open**, which reads **Close** while that match's window is up
 - **Write a note**, which opens the match's window with the cursor in its note box
-- **Note this roster**, or **Note this duel**, which opens the [players window](Players-and-Notes)
+- **Note this roster**, **Note this duel**, or on a World PvP session **Note who you fought**, which
+  opens the [players window](Players-and-Notes)
 - **Print in chat**
+- **Copy talents**, offered where the match saved the build you played, which opens the talent string
+  ready to copy
 - **Enter result**, with **win**, **loss** and **draw** under it, offered only where the addon couldn't
   record a result
 
@@ -208,8 +220,8 @@ the date and time it started.
 
 ![A Solo Shuffle match in its own window: the result and the ratings at the top, a card for each round, then the table of players and rounds, over made-up players](images/match-window.png)
 
-**At the top**, the result is in large letters at the right: `WON`, `LOST`, or on a Solo Shuffle the
-rounds, such as `WON 4 OF 6`, `LOST, WON 2 OF 6` or `DRAW 3 OF 6`. At the left is the map, and under it
+**At the top**, the result is in large letters at the right: `WON`, `LOST` or `DRAW`, or on a Solo
+Shuffle the rounds, such as `WON 4 OF 6`, `LOST, WON 2 OF 6` or `DRAW 3 OF 6`. At the left is the map, and under it
 how long the match lasted and the spec you played.
 
 **On a rated match**, your rating going in, an arrow, your rating coming out and the change sit under
@@ -218,16 +230,21 @@ the right, a chip names the tier you ended in, in its colour, with your matchmak
 and the chip reads `reached` when the match took you into a new tier. Under them, a bar shows the tiers
 around you with marks at your rating before and after.
 
+**BUILD**, on the line under that, names the talent loadout and hero tree you played, with an icon for
+each PvP talent; rest the pointer on an icon to see its name. **Copy talents** at the right of the line
+opens the talent string already selected: press Ctrl+C, then paste it into the game's talent import. A
+match saved before the addon kept builds has no **BUILD** line.
+
 For a duel, the heading is your opponent. For a World PvP session, it's the zone, with your kills and
 deaths beside it. See [World PvP](World-PvP).
 
 **Below that is everyone who played**. A Solo Shuffle shows one table of the players and the rounds,
 described on the [Solo Shuffle](Solo-Shuffle#the-round-table) page, and in the **Match the game**
-appearance a card for each round above it. Every
-other match has one row each: the spec's icon, their name in their class colour and realm, spec, role,
-damage (with a bar comparing it to the top damage in the match), healing, killing blows under **KB**, and
-under **DISP** how many dispels they cast, as the game's own damage meter counted them. **Your team is
-always listed first.**
+appearance a card for each round above it. A battleground, a 2v2, a 3v3 and a Skirmish draw their
+teams as described [below](#battlegrounds-and-arenas). Every other match has one row each: the spec's
+icon, their name in their class colour and realm, spec, role, damage (with a bar comparing it to the top
+damage in the match), healing, killing blows under **KB**, and under **DISP** how many dispels they cast,
+as the game's own damage meter counted them. **Your team is always listed first.**
 
 A dash under **DISP** means there is no figure for that player, which is every player in a match saved
 before version 0.13.0. A duel has no **DISP** column. `/pvph meter` and a match number prints the same
@@ -244,14 +261,18 @@ The list narrows at once, and the history window comes up if it was hidden. Clic
 doesn't add it twice, and clicking it with the opposite key flips it. A player with no recorded spec
 adds nothing on `Ctrl`, and the click says so.
 
+### Battlegrounds and arenas
+
 **In a battleground**, the window looks like the Solo Shuffle one. Two cards above the players,
 **YOUR TEAM** and **THEIR TEAM**, carry each team's objective figures (flags, bases, carts and so on)
-and **WON** or **LOST**, so you can see whether you won the objective or the fight. Each team's heading
-in the roster carries its damage and healing totals and the result. Every player's row has a spec icon,
-their name in their class colour, an edge in their team's colour, their own objective figures, their
-damage with its bar, their healing, **KB** and **DISP**. Under the table, a legend shows your team's
-colour and theirs, and a line at the right says which order the roster is in, such as
-`sorted by DAMAGE in each team, high to low`.
+and **WON** or **LOST**, so you can see whether you won the objective or the fight.
+
+**In a battleground, a 2v2, a 3v3 or a Skirmish**, each team's heading in the roster carries its damage
+and healing totals and **WON** or **LOST**. Every player's row has a spec icon, their name in their
+class colour, an edge in their team's colour, their own objective figures in a battleground, their
+damage and their healing each with a bar in their team's colour, **KB** and **DISP**. Under the table, a
+legend shows your team's colour and theirs, and a line at the right says which order the roster is in,
+such as `sorted by DAMAGE in each team, high to low`. A practice bot's row stays dim and has no icon.
 
 ### Sorting the players
 
@@ -263,7 +284,7 @@ sorted heading is drawn in gold.
 Your team stays on top, and each team is sorted on its own. A player with no figure in the sorted column
 goes to the bottom of their team whichever way it runs.
 
-A battleground opens sorted by **DAMAGE**, and every other match by name. The order you pick holds for
+A battleground, a 2v2, a 3v3 and a Skirmish open sorted by **DAMAGE**, and every other match by name. The order you pick holds for
 every match window you open until you log out or reload. `/pvph scoreboard sort` with `name`, `damage`,
 `healing`, `kb`, `dispels` or `objective`, and `up` or `down`, sets it from chat, and `/pvph scoreboard`
 alone says which order each table is in. A Solo Shuffle's table sorts the same way; see
@@ -276,8 +297,8 @@ left blank, because the game reports a made-up one for bots. Bot teams are never
 **At the bottom**, always in the same place, is a box for a note on the match, which reads
 `Note on this match, then Enter` until you type in it. A note you are part way through typing stays
 while the window redraws, and Escape puts back the note you had. Beside it, **Note this roster** opens
-the [players window](Players-and-Notes) on everyone who played, and on a duel it reads **Note this
-duel**. If the addon couldn't record the result, the **win**, **loss** and **draw** buttons on the same
+the [players window](Players-and-Notes) on everyone who played. On a duel it reads **Note this duel**,
+with the box reading `Note on this duel, then Enter`, and on a World PvP session **Note who you fought**. If the addon couldn't record the result, the **win**, **loss** and **draw** buttons on the same
 line let you enter it. Printed in chat, a result you entered is marked as entered by hand.
 
 Typing `/pvph` followed by a match number prints the same match in chat.

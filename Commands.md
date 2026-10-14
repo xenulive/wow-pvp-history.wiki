@@ -26,7 +26,7 @@ Most players only ever need these. Everything else on this page is optional.
 | `/pvph` | Opens the [match history window](Match-History-Window) |
 | `/pvph show <id>` | Opens one match in its own window, or closes it if it's already open |
 | `/pvph show last [format]` | Opens your newest match in its own window, or your newest of one [format](#format-words) |
-| `/pvph show <words>` | Opens the match history window on a tab, a half, a card and a time range, in any order: `all` or a [format word](#format-words); `matches` for **History** or `stats` for **Stats**; `beats`, `where`, `worth` or `comp` to light one of the [Ask](Ask) cards, or `comps`, `specs`, `maps` or `ask`; `season`, `season<n>` for an earlier season, `alltime`, `180d`, `90d`, `30d`, `7d`, `3d` or `1d`. Your saved tab and range don't change |
+| `/pvph show <words>` | Opens the match history window on a tab, a half, a card and a time range, in any order: `all` or a [format word](#format-words); `matches` for **History** or `stats` for **Stats**; `beats`, `where`, `worth` or `comp` to light one of the [Ask](Ask) cards, or `comps`, `specs`, `maps`, `builds`, `bests` or `ask`; `season`, `season<n>` for an earlier season, `alltime`, `180d`, `90d`, `30d`, `7d`, `3d` or `1d`. Your saved tab and range don't change |
 | `/pvph notes` | Opens the [players window](Players-and-Notes) |
 | `/pvph notes last` | Opens the players window on the players from your latest match |
 | `/pvph notes #<id>` | Opens the players window on the players from one match |
@@ -57,6 +57,7 @@ Most players only ever need these. Everything else on this page is optional.
 | `/pvph ask open [n]` | Opens row `n` of the lit card's table. With no number, closes it |
 | `/pvph ask under <on\|off>` | Lists the rows that haven't reached the bar after the ranked ones, until you log out or reload |
 | `/pvph ask specs <on\|off>` | Shows the [spec table](Specs) in place of the cards, until you log out or reload. `/pvph ask specs sort` and a column sorts it |
+| `/pvph bests [format]` | Your [bests](Ask#the-bests-view) for each spec on a tab: damage, healing, peak rating and MMR, and fastest win |
 | `/pvph search <text>` | Narrows the [match list](Match-History-Window#searching-and-filtering) to matches whose players, specs or map carry every comma-separated term. `-` or `!` in front of a term leaves it out. With no text, clears it |
 | `/pvph filter result <all\|won\|lost\|even>` | Narrows the match list by result |
 | `/pvph filter spec <spec\|all>` | Narrows it to the spec you played. `/pvph filter` alone prints both choices and the count |
@@ -126,7 +127,7 @@ Each of these takes `on` or `off`.
 | `/pvph window [reset]` | Each window's size and where it sits. `reset` puts every window back at its normal size and place |
 | `/pvph window size [players] <width> [height]` | Sizes the match history window and the players window, which share one size, until you log out or reload. Each figure is a number, `min`, `max`, `authored` or `same`; one figure sizes both |
 | `/pvph window size match <width> [height]` | Sizes your newest match window, until you log out or reload. It doesn't change the size the next one opens at |
-| `/pvph window size player <height>` | Sizes your newest player window the same way |
+| `/pvph window size player <width> [height]` | Sizes your newest player window the same way |
 
 ## Backups and moving your history
 

@@ -72,9 +72,10 @@ starts with its answer at the top. A sort lasts until you log out or reload. `/p
 ## The matches behind a row
 
 Click a row to list the matches it was counted over, under **MET IN** (or **PLAYED ON** for a map): how
-many there were, then one line per match. Under a spec, each match is drawn as it is in the History list,
-with the six round squares and the rounds you won, such as `4 of 6`, your rating change in colour and your
-rating in its tier colour. Click a match to open its window, and you stay on the
+many there were, then one line per match. Under a spec, the matches have their own headings, **MATCH**,
+**WHEN**, **WHERE**, **ROUNDS**, **CHANGE** and **RATING**: the date, the map beside the six round
+squares and the rounds you won, such as `4 of 6`, your rating change in colour and your rating in its
+tier colour. Click a match to open its window, and you stay on the
 question you asked. Click the row again to close the list. Changing the question, the tab or the time
 range closes it too. `/pvph ask open` and a row number does the same from chat, and bare closes it.
 
@@ -89,6 +90,29 @@ Click a heading to sort by it. While it's showing, **Maps** is the one control l
 **Maps** shows only where the tab holds two maps or more.
 
 ![The Maps view on Solo Shuffle: each map with its decided matches, W-L and win rate, best first, over made-up matches](images/maps-view.png)
+
+## The Builds view
+
+**Builds**, at the left of the same row, lists each talent build you played on the tab in place of the
+cards, under **YOUR BUILDS**: **BUILD**, named by its saved loadout and hero tree, then **MATCHES**,
+**W-L** and **YOU WON**, the build you played most first. Where the tab holds more than one of your specs,
+each build names its spec too. Click a build to list the matches you played it in, under
+**PLAYED WITH**, and click a match to open its window. Matches saved before the addon kept builds are
+counted in one line under the table. Click **Builds** again to go back to the cards, and
+`/pvph show <tab> stats builds` opens it for the session. **Duel** and **World PvP** don't offer it.
+
+## The Bests view
+
+**Bests**, beside **Builds**, lists your best match for each spec you played on the tab, under
+**YOUR BESTS, BY SPEC**: top **DAMAGE**, top **HEALING**, **PEAK RATING**, **PEAK MMR** and
+**FASTEST WIN**. The rating columns show only where the tab has rated matches. Click a spec to list the
+matches that hold its bests, under **BESTS SET IN**, and click a match to open its window. Click
+**Bests** again to go back to the cards, and `/pvph show <tab> stats bests` opens it for the session.
+`/pvph bests` prints the same table in chat, one line per spec, and a format word picks the tab, such as
+`/pvph bests shuffle`. **Duel** and **World PvP** don't offer it.
+
+After a match that beats one of your bests for that spec, a line in chat names it, such as
+`new best: damage 4.2M`. It waits until you have five earlier matches of that format on that spec.
 
 ## When a question has nothing to say
 

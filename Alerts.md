@@ -20,9 +20,11 @@ these lines is a link: click it to open [that player's window](Players-and-Notes
 party into a raid with the same people says nothing new.
 
 After a match, one line says the match was recorded and how many of its players you have met before, and
-a link under it opens the match. See
+a link under it opens the match. After a rated match the line names your rating going in and coming out,
+the change and your MMR after, such as `rating 1850 to 1864 (+14), MMR 1902`, and a match that beats one
+of your [bests](Ask#the-bests-view) for that spec adds a line naming it. See
 [Writing a note right after a match](Players-and-Notes#writing-a-note-right-after-a-match). **Chat after
-a match** and `/pvph postgame` turn those lines off, and a line reporting a fault prints either way.
+a match** and `/pvph postgame off` turn those lines off, and a line reporting a fault prints either way.
 
 **In a battleground, the line comes at the gates.** The group the game puts you in there is only known
 once the match's players are, so the addon names the people on your side you've played with before at
@@ -171,7 +173,7 @@ how it went with the rating change in its colour, and your side in its faction c
 After a format with no rating, such as an unrated battleground, there is no **Rating** line and no
 rating change. Click it to open your history.
 
-![The minimap button's tooltip after an unrated battleground, which has no rating line: today's record, when the last match was, VICTORY, and Horde in red beside the map, over a made-up match](images/minimap-tooltip.png)
+![The minimap button's tooltip after an unrated battleground, which has no rating line: today's record, when the last match was, WON, and Horde in red beside the map, over a made-up match](images/minimap-tooltip.png)
 
 Right-click it for a menu: **Match history**, **Players** with how many players you've met, **Stats**,
 **Settings**, **Reset button position** and **Hide this button**.
@@ -180,7 +182,8 @@ Right-click it for a menu: **Match history**, **Players** with how many players 
 
 With **Hold the exit while the scoreboard is read** on, the leave button is covered for a few seconds
 when a match ends, reading `Saving the match` and the seconds left, so the addon can finish reading the
-scoreboard. It turns to `Saved` and the match's number for a moment, then lets go.
+scoreboard. It turns to `Saved` and the match's number for a moment, with the rating change beside it
+after a rated match, in green for a gain and red for a loss, then lets go.
 `/pvph hold preview saving` shows the cover so you can see it, and `/pvph hold preview off` takes it
 away.
 

@@ -58,7 +58,11 @@ and a line reporting a fault still prints. `/pvph postgame on` and `off` do the 
 
 **Notes**, under **WHERE YOUR NOTES SHOW UP**: **Unit tooltip lines** and **Right-click menu entry**.
 
+![The settings window on its Notes section: Unit tooltip lines and Right-click menu entry, both on](images/settings-notes.png)
+
 **History**, under **HISTORY**:
+
+![The settings window on its History section: its five switches, all on](images/settings-history.png)
 
 - **Record duels**
 - **Hold the exit while the scoreboard is read**: when a match ends, the leave button is covered for a few
@@ -74,6 +78,8 @@ and a line reporting a fault still prints. `/pvph postgame on` and `off` do the 
 the button to move it around the minimap's edge, or hold `Shift` while you drag to put it anywhere on
 the screen. A plain drag on a button you placed freely puts it back on the edge. `/pvph minimap where`
 says where it is. **Name the version at login** is the last row.
+
+![The settings window on its Minimap and login section: Minimap button, Button position at 244 degrees with Reset, and Name the version at login](images/settings-minimap.png)
 
 **Window**, under **WINDOW**:
 
@@ -98,6 +104,8 @@ The game can only load an addon's saved file up to a certain size. **STORED HIST
 **Storage**, shows how much of that room your history is using, as a bar that changes colour as it
 fills, with about how many more matches fit. `/pvph size` shows the same in chat, with what's taking up
 the space.
+
+![The Storage section: STORED HISTORY at 1% of the file's room, BACK UP AND RESTORE with the Latest and Pinned cards, OUT OF THE GAME with Export, Import and Rebuild the index, and ERASE EVERYTHING STORED at the bottom, over made-up matches](images/settings-storage.png)
 
 ## Backups
 
@@ -141,15 +149,17 @@ complete file; add the part number to the command to get the next one.
 
 `/pvph import csv` reads a CSV file back in. It adds matches you don't already have and skips the ones
 you do, so you can combine the history from two computers. A file that was changed after it was exported
-is refused unless you add `force`. A file exported by an older version of the addon has different columns
-and is refused, so update the addon on the other computer and export it again. The command refuses
+is refused unless you add `force`. A file from an older version that only lacks columns this version
+added still imports, with those cells left empty. A file whose columns this version no longer has, or one
+from a newer version, is refused, so bring both computers to the same version and export it again. The command refuses
 `since` with no date, `last` with no number, and two format words, rather than treating them as a format.
 
 An import, of a CSV or of pasted text, is refused while a match is being recorded, until the match is
 saved. An export is refused while the [sandbox](Commands#trying-the-windows-on-made-up-matches) is up,
 since it would hold the made-up matches; a `/reload` brings your own history back first.
 
-The CSV holds your matches and their players, but not your notes or settings. A World PvP session goes
+The CSV holds your matches and their players, with the talent loadout and talent string you played
+where the match saved them, but not your notes or settings. A World PvP session goes
 in with its zone, dates and length, and without its kills and deaths. To move everything, use the
 regular export.
 
@@ -190,8 +200,8 @@ Exit the game, copy the new `WowPvpHistory` folder over the old one in `Interfac
 `fonts` and `textures`, and start the game again. Your history is kept, because it isn't in that folder.
 `/pvph status` says which version loaded.
 
-If you installed it through the CurseForge app, the app updates it for you. It's the same zip as the
-release download.
+If you installed it through the CurseForge app or the Wago app, the app updates it for you. It's the
+same zip as the release download.
 
 ## Removing the addon
 
@@ -204,3 +214,5 @@ installing the addon again later brings everything back. To remove your history 
 Under **DIAGNOSTIC**: **Debug ring** and **Debug detail on screen**, then **Copy** on **The ring** and
 **Open** on **Read the state of the store**. These are for reporting problems. See
 [Debug log](Debug-Log).
+
+![The settings window on its Diagnostic section: Debug ring on, Debug detail on screen off, Copy on The ring and Open on Read the state of the store](images/settings-diagnostic.png)

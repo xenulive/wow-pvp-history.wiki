@@ -17,8 +17,12 @@ A composition is **ranked** once you have met it ten times. The line under the t
 with too few, such as `3 comps under 10 rounds` on Solo Shuffle, and `/pvph ask under on` lists them greyed after the
 ranked ones until you log out or reload.
 
-Only games with a known result count, so a Solo Shuffle round nobody could work out a winner for is
-left out. Rounds you [filled in yourself](Solo-Shuffle#filling-in-a-missing-round) aren't used here.
+A drawn arena match counts as a game you met the comp in, and its record names it after the wins and
+losses, such as `2-3, 1 drawn`. The win rate and the ten that ranking needs count decided games only, so
+in arena the line where ranking stops reads `UNDER 10 DECIDED`, and a comp you drew every game against is
+counted under the table rather than ranked.
+
+A Solo Shuffle round nobody could work out a winner for is left out. Rounds you [filled in yourself](Solo-Shuffle#filling-in-a-missing-round) aren't used here.
 
 Bot teams from practice modes are never counted.
 
@@ -28,7 +32,7 @@ Under **THE COMPS YOU MEET**, each row is a team you've faced:
 
 | Column | What it shows |
 | --- | --- |
-| **ENEMY COMP** | The specs side by side, each as its icon and its name in its class colour, or as icons alone where the names don't fit |
+| **ENEMY COMP** | The specs side by side, each as its icon and its name in its class colour. Where the full names don't fit, every row uses short names, such as Resto Shaman, Shadow and Sub, and where those don't fit either, icons alone. Rest the pointer on a row to see every spec named in full |
 | **RDS**, or **GAMES** in arena | How many games you've met it in |
 | **W-L** | Your wins and losses against it |
 | **WON** | Your win rate against it |

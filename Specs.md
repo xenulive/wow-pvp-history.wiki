@@ -18,9 +18,9 @@ Each row is a spec, with its icon and its name in its class colour, and two side
 Click any heading to sort by it, and click it again to turn the order around. Where you've only ever
 met a spec on one side, the other side says so, such as `never yet alongside you`.
 
-Click a spec to list the matches you met it in, under **MET IN**. Each one is drawn as it is in the
-History list, with the six round squares, your rating change in colour and your rating in its tier
-colour, and clicking it opens its window.
+Click a spec to list the matches you met it in, under **MET IN**, with headings of their own: **MATCH**,
+**WHEN** with the date, **WHERE** with the map beside the six round squares, **ROUNDS**, **CHANGE** in
+colour and **RATING** in its tier colour. Clicking a match opens its window.
 
 **YOU WON** is your own win rate in those rounds, not that spec's. The two **ROUNDS** columns don't add
 up to your rounds played, because a spec counts once per round on whichever side it was.
@@ -29,7 +29,7 @@ Four cards name the spec that's **HARDEST AGAINST YOU**, the one that's **EASIES
 AGAINST YOU**, the one you do **BEST WITH YOU** and the one you do **WORST WITH YOU**. A spec needs 20
 rounds on a side before a card can name it.
 
-![The spec table on Solo Shuffle: the four cards, then each spec's rounds, W-L and win rate against you and with you, with one spec opened onto the matches it was met in, over made-up matches](images/specs-table.png)
+![The spec table on Solo Shuffle: the four cards, then each spec's rounds, W-L and win rate against you and with you, over made-up matches](images/specs-table.png)
 
 Click **Specs** again to go back to the [Ask](Ask) cards. `/pvph ask specs on` and `off` open and
 close it for the session, and `/pvph ask specs sort` and a column sorts it from chat.
