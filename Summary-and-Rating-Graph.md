@@ -16,7 +16,7 @@ prints the same figures in chat.
 
 ## The figures
 
-**On a rated tab**, your rating stands at the left in large figures, in the colour of your PvP tier,
+**On a rated tab**, your rating stands at the left in large figures, in the color of your PvP tier,
 with what your last match changed it by and your peak under it. Beside it is a row of cards:
 
 - **RATING**: your rating, with the tier's name beside it.
@@ -28,8 +28,8 @@ with what your last match changed it by and your peak under it. Beside it is a r
 - **MMR**: your matchmaking rating, where the game reported one, with how far it is from your rating:
   `+91`, `-17`, or `0` when they're level.
 
-Every rating you see for yourself takes the colour of the tier its own number falls in, so a climb
-across a tier's starting rating shows two colours. Other players' ratings keep the normal colour.
+Every rating you see for yourself takes the color of the tier its own number falls in, so a climb
+across a tier's starting rating shows two colors. Other players' ratings keep the normal color.
 
 **On any other tab**, the cards are:
 
@@ -39,18 +39,21 @@ across a tier's starting rating shows two colours. Other players' ratings keep t
 - **AVG LENGTH**: how long your matches take, shown only where every match in range has a length.
 - **LAST MATCH**: your newest match on the tab. See below.
 
+**On World PvP**, the top of **Stats** is the same strip as on **History**, with your kills and deaths;
+see [World PvP](World-PvP#the-world-pvp-tab).
+
 Hover over a card for the figures behind it. A figure with nothing to count isn't shown, rather than
 showing zero.
 
 **WIN RATE**, **MATCHES** and **AVG LENGTH** each carry a small picture of how that figure moved over
 your newest twelve weeks on the tab: the win rate and the length as a line, and the matches as one bar
-per week. **WIN RATE** is green above 50%, red below and grey at exactly 50%. In a narrow window the
+per week. **WIN RATE** is green above 50%, red below and gray at exactly 50%. In a narrow window the
 picture is what gives way first, and a second figure on a card steps down to a shorter form, such as
 `9-6` for **MATCHES WON** or `7 Sep` for **PEAK**, or is left off, so nothing is cut.
 
 ### The last match card
 
-**LAST MATCH** shows the result of your newest match on the tab in your win or loss colour, with the
+**LAST MATCH** shows the result of your newest match on the tab in your win or loss color, with the
 map, the day and the time. Click it to open that match's window, and click it again to close it. A tab
 with no matches shows a dash.
 
@@ -69,7 +72,8 @@ Shuffle `9-6, 3 at 3-3`. A match that none of these can decide isn't counted eit
 each figure: your wins and losses, how far your matchmaking rating is from your rating, your record on
 each side in battlegrounds, and, on tabs with rounds, the share of rounds you won. The last one can be
 quite different from the win rate: winning about half your rounds but only a quarter of your Solo
-Shuffles means you're often going 3-3. Click **Details** again to close it.
+Shuffles means you're often going 3-3. Click **Details** again to close it. On a tab where it's the
+only view, such as **Duel**, the lines show open and there's no **Details** button.
 
 ## Choosing a time range
 
@@ -101,7 +105,7 @@ page.
 ## The rating graph
 
 **RATING OVER TIME** shows your rating over time, with the numbers along the side. The line takes the
-colour of each tier it passes through, over a band for each tier, and the first rating of the season is
+color of each tier it passes through, over a band for each tier, and the first rating of the season is
 marked. Your peak and your last match are marked, and the first and last day it covers are written
 under it.
 
@@ -115,7 +119,7 @@ again to bring it back. Your choice is remembered. `/pvph fold` with `graph` or 
 **If the window is short**, the graph keeps its shape and drops the numbers along its side rather than
 squeezing them.
 
-**Your matchmaking rating is drawn as a grey second line**, labelled **MMR**, wherever it differs from
+**Your matchmaking rating is drawn as a gray second line**, labeled **MMR**, wherever it differs from
 your rating and enough of your matches in a row recorded one. Where too few in a row did, there's no
 second line, because it would join matches that weren't next to each other.
 
@@ -141,8 +145,9 @@ off the graph and out of the peak, and counted as skipped. Your saved match isn'
 ## Who was fought, on the Duel tab
 
 Duels have no rating, so the **Duel** tab's **Stats** shows **WHO WAS FOUGHT** where the graph would
-be: the opponents you've dueled most, each with your wins and losses against them, in your win colour
-if you're ahead and your loss colour if you're behind. The **History** tab's **WHO YOU DUEL** panel lists
+be: the opponents you've dueled most, each name in its class color with the realm dimmed beside it, and
+your record against them, such as `2-2`, in your win color if you're ahead, your loss color if you're
+behind and gray when you're level. The **History** tab's **WHO YOU DUEL** panel lists
 them all. See [Duels and unfinished matches](Duels-and-Unfinished-Matches).
 
 ## Seasons

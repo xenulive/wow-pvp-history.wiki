@@ -85,7 +85,7 @@ says where it is. **Name the version at login** is the last row.
 
 ![The settings window on its Window section](images/settings-window.png)
 
-- **Appearance**: **Match the game** uses the game's own window frames and colours, and is the
+- **Appearance**: **Match the game** uses the game's own window frames and colors, and is the
   default. **Dark panel** is the addon's own flat dark look. The change applies straight away, to
   every window already open. `/pvph appearance game` or `/pvph appearance dark` tries one out until
   you log out or reload without changing your setting, and `/pvph appearance stored` goes back to the
@@ -101,7 +101,7 @@ says where it is. **Name the version at login** is the last row.
 ## How much room is left
 
 The game can only load an addon's saved file up to a certain size. **STORED HISTORY**, at the top of
-**Storage**, shows how much of that room your history is using, as a bar that changes colour as it
+**Storage**, shows how much of that room your history is using, as a bar that changes color as it
 fills, with about how many more matches fit. `/pvph size` shows the same in chat, with what's taking up
 the space.
 
@@ -159,7 +159,7 @@ saved. An export is refused while the [sandbox](Commands#trying-the-windows-on-m
 since it would hold the made-up matches; a `/reload` brings your own history back first.
 
 The CSV holds your matches and their players, with the talent loadout and talent string you played
-where the match saved them, but not your notes or settings. A World PvP session goes
+where the match saved them, but not your notes or settings. A World PvP outing goes
 in with its zone, dates and length, and without its kills and deaths. To move everything, use the
 regular export.
 

@@ -14,7 +14,7 @@ For the specs you do well with and against, one at a time, see [Specs](Specs).
 - **In Solo Shuffle**, each round counts once: the three players on the other side that round.
 
 A composition is **ranked** once you have met it ten times. The line under the table counts the ones
-with too few, such as `3 comps under 10 rounds` on Solo Shuffle, and `/pvph ask under on` lists them greyed after the
+with too few, such as `3 comps under 10 rounds` on Solo Shuffle, and `/pvph ask under on` lists them grayed after the
 ranked ones until you log out or reload.
 
 A drawn arena match counts as a game you met the comp in, and its record names it after the wins and
@@ -32,7 +32,7 @@ Under **THE COMPS YOU MEET**, each row is a team you've faced:
 
 | Column | What it shows |
 | --- | --- |
-| **ENEMY COMP** | The specs side by side, each as its icon and its name in its class colour. Where the full names don't fit, every row uses short names, such as Resto Shaman, Shadow and Sub, and where those don't fit either, icons alone. Rest the pointer on a row to see every spec named in full |
+| **ENEMY COMP** | The specs side by side, each as its icon and its name in its class color. Where the full names don't fit, every row uses short names, such as Resto Shaman, Shadow and Sub, and where those don't fit either, icons alone. Rest the pointer on a row to see every spec named in full |
 | **RDS**, or **GAMES** in arena | How many games you've met it in |
 | **W-L** | Your wins and losses against it |
 | **WON** | Your win rate against it |

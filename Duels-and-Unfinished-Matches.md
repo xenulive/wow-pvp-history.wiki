@@ -18,7 +18,7 @@ many players, and your last ten results as squares. **HOW THEY END** splits your
 and runs, saying whether they fled or you did, and **LAST DUEL** shows your newest one.
 
 The list's columns are **TIME**, **RESULT**, **OPPONENT**, **HOW**, **WHERE** and **LENGTH**. The
-opponent's name is in their class colour where the addon knows who they were. **LENGTH** is blank where
+opponent's name is in their class color where the addon knows who they were. **LENGTH** is blank where
 the addon didn't see the duel being asked for.
 
 **WHO YOU DUEL**, beside the list, ranks the people you've dueled by how often, with your wins and
@@ -70,5 +70,5 @@ button then reads the reason you picked, and clicking it again lets you change i
 If a match is missing a detail the addon couldn't read, such as the result, `/pvph edit` followed by the
 match number lets you fill it in. A missing result can also be entered with the **win**, **loss** and
 **draw** buttons at the bottom of the match's window. Anything you enter is marked as entered by hand,
-and it never replaces something the addon recorded itself. A World PvP session takes no result, since
+and it never replaces something the addon recorded itself. A World PvP outing takes no result, since
 it has no winner.

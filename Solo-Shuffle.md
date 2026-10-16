@@ -5,8 +5,8 @@ long it took.
 
 ## At the top
 
-The result is in large letters at the right of the match's window: **WON 4 OF 6** in your win colour,
-**LOST, WON 2 OF 6** in your loss colour, or **DRAW 3 OF 6** in grey. This is the game's own count from
+The result is in large letters at the right of the match's window: **WON 4 OF 6** in your win color,
+**LOST, WON 2 OF 6** in your loss color, or **DRAW 3 OF 6** in gray. This is the game's own count from
 the scoreboard. Where the rounds the addon recorded don't add up to six, it reads **RESULT NOT KNOWN**
 rather than guessing.
 
@@ -22,7 +22,7 @@ Its first column is headed **ROSTER 6**.
 
 | Column | What it shows |
 | --- | --- |
-| Name and **SPEC** | The player, with their spec's icon and their name in their class colour |
+| Name and **SPEC** | The player, with their spec's icon and their name in their class color |
 | **R1** to **R6**, under **ROUNDS** | A filled square where that player was on your side in the round, green if you won it and red if you lost it, and an empty square where they were against you |
 | **W-L**, under **WITH** | How you did in the rounds they were on your team |
 | **W-L**, under **VS** | How you did in the rounds they were on the other team |

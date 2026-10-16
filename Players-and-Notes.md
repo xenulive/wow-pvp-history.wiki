@@ -53,10 +53,10 @@ many players you've written on; and the players from your newest session, headed
 **TONIGHT** for a session today. Click a step on the rep bar, or its name, to list only those players,
 and click it again to go back.
 
-**The list has one row per player.** Each row has a stripe in the colour of the rep you gave them, their
-spec's icon, the name in their class colour with the realm dimmed, their spec, a mark if you've written a
+**The list has one row per player.** Each row has a stripe in the color of the rep you gave them, their
+spec's icon, the name in their class color with the realm dimmed, their spec, a mark if you've written a
 note, and their first tag. **MET** says how many times you've met them, and **WITH** and **AGAINST** your
-record on each side, in your win or loss colour, with `-` where there is none. You and the bots from
+record on each side, in your win or loss color, with `-` where there is none. You and the bots from
 practice modes aren't listed.
 
 **Click PLAYER, MET, WITH or AGAINST** to sort the whole list on that column, and click the same heading
@@ -89,7 +89,7 @@ out or reload. See [Commands](Commands).
 
 The right side of the players window and each player's own window show the same parts:
 
-- **Their name** in their class colour, after their spec's icon, with their realm and spec.
+- **Their name** in their class color, after their spec's icon, with their realm and spec.
 - **Copy name** and **murlok.io** each open a small box holding the text, already selected: press Ctrl+C
   to copy it. The murlok.io one is the address of their page there, to paste into a browser.
 - **REP**: five steps, **Bad**, **Negative**, **Neutral**, **Positive** and **Strong**. Click one to set

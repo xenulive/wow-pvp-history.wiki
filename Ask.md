@@ -1,11 +1,13 @@
 # Ask
 
-The lower half of the **Stats** tab answers four questions about what you have played, so you don't
-have to read the list yourself. The cards stand at the left, and the card you have lit fills the right
-with the table behind its answer. **WORST COMP** draws the [composition table](Compositions).
+The lower half of the **Stats** tab answers up to four questions about what you have played, so you
+don't have to read the list yourself. Each tab shows only the questions its matches can answer. The
+cards stand at the left, and the card you have lit fills the right with the table behind its answer.
+**WORST COMP** draws the [composition table](Compositions).
 
 Pick a tab, then click **Stats** under the window. A tab with nothing the questions can rank, such as
 **All**, shows its own figures there instead: see [The All tab](Summary-and-Rating-Graph#the-all-tab).
+**World PvP** shows **WHERE YOU FIGHT** in their place: see [World PvP](World-PvP#where-you-fight).
 
 ![The Stats tab on Solo Shuffle with What beats me lit: the four cards at the left, and the specs you meet with the matches behind the top one at the right](images/specs-view.png)
 
@@ -20,9 +22,9 @@ in the title bar narrows the answers too.
 
 ## The four questions
 
-Each question is a card, with an edge down its left side in your win or loss colour. The question is its
-heading, and the answer is under it: a spec as its icon and its name in its class colour, a team
-composition as its specs side by side, or a map. Under the answer is your win rate in colour with your
+Each question is a card, with an edge down its left side in your win or loss color. The question is its
+heading, and the answer is under it: a spec as its icon and its name in its class color, a team
+composition as its specs side by side, or a map. Under the answer is your win rate in color with your
 record beside it, and the line under them says how many rounds or matches it was taken over. Click a card
 to see the whole table behind it on the right.
 
@@ -33,23 +35,35 @@ to see the whole table behind it on the right.
 | **WORST COMP** | The team composition you do worst against. Its table is the one described under [Compositions](Compositions) |
 | **WHERE I LOSE** | The map you lose on most |
 
-**WHAT BEATS ME** and **BEST TEAMMATE** answer on Solo Shuffle, the one format where a spec can be
-counted on each side round by round.
+Which questions a tab shows:
+
+| Tab | Questions |
+| --- | --- |
+| Solo Shuffle, the arena tabs and **Skirmish** | All four. On **Skirmish**, **WORST COMP** ranks the teams you meet there |
+| The battleground and Blitz tabs | **WHAT BEATS ME**, **BEST TEAMMATE** and **WHERE I LOSE** |
+| **Shuffle Brawl** | **WHERE I LOSE** |
+| **Duel** | **WHAT BEATS ME**, ranking the classes you duel under **THE CLASSES YOU MEET**, and **WHERE I LOSE** |
+
+On Solo Shuffle a spec is counted on each side round by round. On every other tab it's counted once per
+match, and the table's count column reads **GAMES**.
 
 ### Only rows with enough games are ranked
 
 A row is ranked once it has enough games behind it to mean something:
 
-- a spec, once it's been in **20 rounds**
+- a spec, once it's been in **20 rounds**, or on a tab without rounds **20 decided matches**
 - a team composition, once you've met it **10 times**, each Solo Shuffle round or arena match counting
   once
 - a map, once it's had **8 decided matches**
 
 A line under each table counts the rows that haven't reached it yet, such as `3 specs under 20 rounds`.
-`/pvph ask under on` lists them after the ranked rows, greyed, until you log out or reload.
+`/pvph ask under on` lists them after the ranked rows, grayed, until you log out or reload.
 
 **WHERE I LOSE** names a map only where at least two maps have enough matches, and the one it names is
 a map you've lost more than you've won.
+
+**WHAT BEATS ME** and **WHERE I LOSE** only ever name a spec, a class or a map that has beaten you at
+least once. Where nothing has, they read `Nothing has beaten you yet` and `No losses yet`.
 
 **A card with nothing ranked yet** shows the row closest to the answer, faint, with how far it is from
 the bar, such as `7 decided, under 8`. A card with no row at all reads `none yet`.
@@ -60,8 +74,8 @@ the bar, such as `7 decided, under 8`. A card with no row at all reads `none yet
 | --- | --- |
 | **SPEC** or **MAP** | The spec or the map |
 | **ROUNDS** or **DECIDED** | How many rounds, or how many matches with a result |
-| **W-L** | Your wins and losses, with a bar beside them in your win and loss colours |
-| **YOU WON** | Your win rate, in the win colour above half and the loss colour under it |
+| **W-L** | Your wins and losses, with a bar beside them in your win and loss colors |
+| **YOU WON** | Your win rate, in the win color above half and the loss color under it |
 
 **YOU WON** is your own win rate over those games, not that spec's.
 
@@ -71,19 +85,22 @@ starts with its answer at the top. A sort lasts until you log out or reload. `/p
 
 ## The matches behind a row
 
-Click a row to list the matches it was counted over, under **MET IN** (or **PLAYED ON** for a map): how
-many there were, then one line per match. Under a spec, the matches have their own headings, **MATCH**,
+Click a row to list the matches it was counted over, under the table, headed **MET IN** (or
+**PLAYED ON** for a map): how many there were, then one line per match. Under a spec, the matches have their own headings, **MATCH**,
 **WHEN**, **WHERE**, **ROUNDS**, **CHANGE** and **RATING**: the date, the map beside the six round
-squares and the rounds you won, such as `4 of 6`, your rating change in colour and your rating in its
-tier colour. Click a match to open its window, and you stay on the
+squares and the rounds you won, such as `4 of 6`, your rating change in color and your rating in its
+tier color. Click a match to open its window, and you stay on the
 question you asked. Click the row again to close the list. Changing the question, the tab or the time
 range closes it too. `/pvph ask open` and a row number does the same from chat, and bare closes it.
 
 ## The Maps view
 
-**Maps**, in the row of controls beside **Graph**, lists every map you've played on the tab in place of
+The row of controls on **Stats** keeps one order on every tab: **Graph**, **Specs**, **Maps**,
+**Builds**, **Bests** and **Details**, each shown only where the tab offers it.
+
+**Maps** lists every map you've played on the tab in place of
 the cards: **MAP**, **DECIDED**, **W-L** and **YOU WON**, best first. A map with fewer than 8 decided
-matches sorts after the others, greyed, and a map with no decided match at all has a dash for its rate.
+matches sorts after the others, grayed, and a map with no decided match at all has a dash for its rate.
 Click a heading to sort by it. While it's showing, **Maps** is the one control lit in that row. Click
 **Maps** again to go back to the cards. Your choice is remembered after a reload, and
 `/pvph show <tab> stats maps` opens it for the session. On **Duel**, **World PvP** and **Other**,
@@ -93,10 +110,12 @@ Click a heading to sort by it. While it's showing, **Maps** is the one control l
 
 ## The Builds view
 
-**Builds**, at the left of the same row, lists each talent build you played on the tab in place of the
-cards, under **YOUR BUILDS**: **BUILD**, named by its saved loadout and hero tree, then **MATCHES**,
-**W-L** and **YOU WON**, the build you played most first. Where the tab holds more than one of your specs,
-each build names its spec too. Click a build to list the matches you played it in, under
+**Builds** lists each talent build you played on the tab in place of the cards, under **YOUR BUILDS**:
+**BUILD**, named by its saved loadout and hero tree with your PvP talent icons after it, from the newest
+match you played it in, then **MATCHES**, **W-L** and **YOU WON**, the build you played most first.
+Where the tab holds more than one of your specs, each build names its spec too. Two builds with the same
+loadout name and hero tree are numbered, the second reading such as `Arena 2, Herald of the Sun`. A build
+with no saved loadout reads `No loadout name` in gray. Click a build to list the matches you played it in, under
 **PLAYED WITH**, and click a match to open its window. Matches saved before the addon kept builds are
 counted in one line under the table. Click **Builds** again to go back to the cards, and
 `/pvph show <tab> stats builds` opens it for the session. **Duel** and **World PvP** don't offer it.

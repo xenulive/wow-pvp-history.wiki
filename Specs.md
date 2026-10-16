@@ -10,7 +10,7 @@ most, or the one you do best beside, see **WHAT BEATS ME** and **BEST TEAMMATE**
 
 ## The spec table
 
-Each row is a spec, with its icon and its name in its class colour, and two sides:
+Each row is a spec, with its icon and its name in its class color, and two sides:
 
 - **AGAINST YOU**: the **ROUNDS** you faced it, your **W-L** in them, and **YOU WON**, your win rate.
 - **WITH YOU**: the same, for rounds where it was on your team.
@@ -20,7 +20,7 @@ met a spec on one side, the other side says so, such as `never yet alongside you
 
 Click a spec to list the matches you met it in, under **MET IN**, with headings of their own: **MATCH**,
 **WHEN** with the date, **WHERE** with the map beside the six round squares, **ROUNDS**, **CHANGE** in
-colour and **RATING** in its tier colour. Clicking a match opens its window.
+color and **RATING** in its tier color. Clicking a match opens its window.
 
 **YOU WON** is your own win rate in those rounds, not that spec's. The two **ROUNDS** columns don't add
 up to your rounds played, because a spec counts once per round on whichever side it was.

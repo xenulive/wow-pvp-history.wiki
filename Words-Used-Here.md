@@ -15,6 +15,7 @@ The words these pages use, in plain terms. Most are the game's own.
 | Blitz | Battleground Blitz, a rated battleground mode you can queue for alone. Blitz Brawl is the same with no rating. |
 | Duel | A one-on-one fight you ask another player for in the open world. |
 | World PvP | Fighting other players in the open world with War Mode on. |
+| Outing | One stretch of World PvP, from your first kill or death until 15 minutes pass with neither. The **World PvP** tab lists outings where other tabs list matches. |
 | War Mode | The game's switch for fighting other players in the open world. With it off, there's no World PvP to save. |
 | Rated, unrated | A rated match moves your rating. An unrated one doesn't. |
 
@@ -24,7 +25,7 @@ The words these pages use, in plain terms. Most are the game's own.
 | --- | --- |
 | Rating | The number the game gives you for each rated mode. It goes up when you win and down when you lose. |
 | MMR | Matchmaking rating: a hidden number the game uses to pick who you play against. It can be higher or lower than your rating. **MMR GAP** is how far apart the two are. |
-| Tier | The named rating band you're in. Each tier has its own colour, and your rating is drawn in it. |
+| Tier | The named rating band you're in. Each tier has its own color, and your rating is drawn in it. |
 | Peak | The highest rating you've reached. |
 | Season | A stretch of time the game's ratings run for. Ratings reset when a new season starts. |
 

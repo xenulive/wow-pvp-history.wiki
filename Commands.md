@@ -60,7 +60,8 @@ Most players only ever need these. Everything else on this page is optional.
 | `/pvph bests [format]` | Your [bests](Ask#the-bests-view) for each spec on a tab: damage, healing, peak rating and MMR, and fastest win |
 | `/pvph search <text>` | Narrows the [match list](Match-History-Window#searching-and-filtering) to matches whose players, specs or map carry every comma-separated term. `-` or `!` in front of a term leaves it out. With no text, clears it |
 | `/pvph filter result <all\|won\|lost\|even>` | Narrows the match list by result |
-| `/pvph filter spec <spec\|all>` | Narrows it to the spec you played. `/pvph filter` alone prints both choices and the count |
+| `/pvph filter spec <spec\|all>` | Narrows it to the spec you played. `/pvph filter` alone prints the choices and the count |
+| `/pvph filter zone <zone\|all>` | Narrows the [World PvP](World-PvP#the-world-pvp-tab) list and its strip to one zone |
 | `/pvph fold <graph\|details> <open\|shut>` | Folds the graph or the **Details** lines until you log out or reload |
 | `/pvph meter [id]` | How many dispels each player cast in your newest match, or in one match, and round by round in a Solo Shuffle |
 | `/pvph season` | What the game reports about the season, and its count of your rated matches beside the addon's |

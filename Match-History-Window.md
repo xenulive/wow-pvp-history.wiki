@@ -81,22 +81,23 @@ The players window isn't affected by this dropdown.
 
 A strip across the top of **History** shows where you stand on the tab you are on.
 
-- **On All**, each rated format you've played gets a block: its name, your rating in the colour of
+- **On All**, each rated format you've played gets a block: its name, your rating in the color of
   your PvP tier, the change from your newest session beside it, and the tier's name under it. **WIN
   RATE** stands at the right, with your wins and losses under it. Where the blocks don't all fit, the
   ones you are Unranked in give way first.
 - **On a rated tab**, one block shows your rating, its tier and your season high. Beside it, your
-  newest 30 matches stand as bars above and below a centre line, then **MATCHES** with your average
+  newest 30 matches stand as bars above and below a center line, then **MATCHES** with your average
   match length, **MMR GAP** with how far your matchmaking rating is from your rating, and at the right
   **WIN RATE**, or **ROUNDS WON** on Solo Shuffle. In a narrow window **MMR GAP** gives way first, then
   **MATCHES**.
 - **On Duel and Other**, the strip has its own figures, described on
-  [Duels and unfinished matches](Duels-and-Unfinished-Matches).
+  [Duels and unfinished matches](Duels-and-Unfinished-Matches), and **World PvP**'s are described on
+  [World PvP](World-PvP#the-world-pvp-tab).
 - **On a tab with no rating**, it shows your record and win rate and a square for each match.
 
 ![The Skirmish tab: 2-2 and 50% at the left, a square for each match, MATCHES and LAST PLAYED at the right, then this morning's session with its four matches, over made-up matches](images/skirmish-tab.png)
 
-A win rate reads green above 50%, red below and grey at exactly 50%. A drawn match is left out of both
+A win rate reads green above 50%, red below and gray at exactly 50%. A drawn match is left out of both
 the count and the rate, and named apart, such as `66-47, 3 drawn`.
 
 ![The Solo Shuffle tab's History: your rating, tier and season high, your newest matches as bars, MATCHES, MMR GAP and ROUNDS WON, then the list, over made-up matches](images/shuffle-history.png)
@@ -109,11 +110,12 @@ belong to one session. Each session is one line under a fixed row of headings.
 - **SESSION** names when it was: `This afternoon`, `Tonight`, `Yesterday evening`, `Last night`, or an
   older day with its part, such as `Thu 1 Oct, evening`.
 - **TIME** is when it started and ended. In a narrow window it moves under the session's name.
-- **On All**, a column for each rated format you played shows your closing rating in its tier colour
+- **On All**, a column for each rated format you played shows your closing rating in its tier color
   and the session's change. A dot means you didn't play that format in the session.
 - **On a format tab**, **RATING** shows the same for that format, and **ROUNDS** on Solo Shuffle or
-  **RECORD** elsewhere adds up the session. On World PvP, **RECORD** is your kills and deaths.
-- **RESULTS** has a tick for each match, oldest first, in your win or loss colour, grey for a match
+  **RECORD** elsewhere adds up the session. World PvP's sessions show your kills and deaths instead;
+  see [World PvP](World-PvP#the-world-pvp-tab).
+- **RESULTS** has a tick for each match, oldest first, in your win or loss color, gray for a match
   with no winner, and amber for a match you left early.
 - **MATCHES** counts them.
 
@@ -140,11 +142,11 @@ Each match is one line. Which columns show depends on the tab:
   had sides. A result you entered by hand reads `won*`, `lost*` or `draw*`. A Solo Shuffle shows its six
   rounds as small marks under **ROUNDS** instead.
 - **WHERE**, the map
-- **AGAINST**, a small mark for each opponent in their class colour, or **LOBBY** on Solo Shuffle for
+- **AGAINST**, a small mark for each opponent in their class color, or **LOBBY** on Solo Shuffle for
   the other five players
 - **LENGTH**
 - **CHANGE**, your rating change as a small bar and its figure, and **RATING**, your rating after the
-  match in its tier colour. A match that carries a rating but no rating change shows a dash under
+  match in its tier color. A match that carries a rating but no rating change shows a dash under
   **RATING**.
 
 ![The Arena (3v3) tab with yesterday morning's session open: each match's result, map, the three opponents' specs, length, change with its bar and rating, over made-up matches](images/arena3-tab.png)
@@ -161,7 +163,8 @@ matches the list shows. An empty list reads `No matches yet.` before you've play
 
 ### Searching and filtering
 
-Four controls sit at the head of the list on every tab: a search box at the left, and three dropdowns
+Four controls sit at the head of the list on every tab but **World PvP**, which has its own (see
+[World PvP](World-PvP#the-world-pvp-tab)): a search box at the left, and three dropdowns
 at the right, for the spec, the result and the time range, in that order.
 
 **The search box** narrows the list to the matches whose players, specs or map carry every term you
@@ -191,17 +194,17 @@ Right-click a match to get a menu of what you can do with it, without opening it
 
 - **Open**, which reads **Close** while that match's window is up
 - **Write a note**, which opens the match's window with the cursor in its note box
-- **Note this roster**, **Note this duel**, or on a World PvP session **Note who you fought**, which
-  opens the [players window](Players-and-Notes)
+- **Note this roster**, or on a duel **Note this duel**, which opens the
+  [players window](Players-and-Notes)
 - **Print in chat**
 - **Copy talents**, offered where the match saved the build you played, which opens the talent string
   ready to copy
 - **Enter result**, with **win**, **loss** and **draw** under it, offered only where the addon couldn't
   record a result
 
-A Solo Shuffle offers **Enter result** only where its rounds don't settle anything, and a World PvP
-session never does, since it has no winner. A match you left early has its own menu under **WHY YOU
-LEFT** instead.
+A Solo Shuffle offers **Enter result** only where its rounds don't settle anything. A World PvP outing
+offers **Open**, **Note this outing** and **Print in chat**. A match you left early has its own menu
+under **WHY YOU LEFT** instead.
 
 ### The tooltip
 
@@ -209,7 +212,7 @@ Hold `Shift` while the pointer is over a match to see it in a tooltip. Its first
 the format, the map and the rating change. An arena or a Solo Shuffle then lists every player, your
 team first, with their spec, damage, healing and dispels, and a Solo Shuffle adds a line for each
 round. A battleground shows each team's objective totals and then your own line. Without `Shift` nothing
-shows. A duel, a World PvP session and a match you left early have no tooltip.
+shows. A duel, a World PvP outing and a match you left early have no tooltip.
 
 ![The Shift tooltip on a battleground: the result, each team's objective total and your own line, over made-up players](images/shift-tooltip.png)
 
@@ -226,23 +229,24 @@ how long the match lasted and the spec you played.
 
 **On a rated match**, your rating going in, an arrow, your rating coming out and the change sit under
 the map: a Solo Shuffle you went into at 1716 and won 9 on reads `1716`, the arrow, `1725` and `+9`. At
-the right, a chip names the tier you ended in, in its colour, with your matchmaking rating beside it,
+the right, a chip names the tier you ended in, in its color, with your matchmaking rating beside it,
 and the chip reads `reached` when the match took you into a new tier. Under them, a bar shows the tiers
 around you with marks at your rating before and after.
 
 **BUILD**, on the line under that, names the talent loadout and hero tree you played, with an icon for
 each PvP talent; rest the pointer on an icon to see its name. **Copy talents** at the right of the line
 opens the talent string already selected: press Ctrl+C, then paste it into the game's talent import. A
-match saved before the addon kept builds has no **BUILD** line.
+match saved before the addon kept builds has no **BUILD** line, and a build with no saved loadout reads
+`No loadout name` in gray.
 
-For a duel, the heading is your opponent. For a World PvP session, it's the zone, with your kills and
-deaths beside it. See [World PvP](World-PvP).
+For a duel, the heading is your opponent. A World PvP outing's window is described on
+[World PvP](World-PvP#one-outing-in-its-own-window).
 
 **Below that is everyone who played**. A Solo Shuffle shows one table of the players and the rounds,
 described on the [Solo Shuffle](Solo-Shuffle#the-round-table) page, and in the **Match the game**
 appearance a card for each round above it. A battleground, a 2v2, a 3v3 and a Skirmish draw their
 teams as described [below](#battlegrounds-and-arenas). Every other match has one row each: the spec's
-icon, their name in their class colour and realm, spec, role, damage (with a bar comparing it to the top
+icon, their name in their class color and realm, spec, role, damage (with a bar comparing it to the top
 damage in the match), healing, killing blows under **KB**, and under **DISP** how many dispels they cast,
 as the game's own damage meter counted them. **Your team is always listed first.**
 
@@ -269,9 +273,9 @@ and **WON** or **LOST**, so you can see whether you won the objective or the fig
 
 **In a battleground, a 2v2, a 3v3 or a Skirmish**, each team's heading in the roster carries its damage
 and healing totals and **WON** or **LOST**. Every player's row has a spec icon, their name in their
-class colour, an edge in their team's colour, their own objective figures in a battleground, their
-damage and their healing each with a bar in their team's colour, **KB** and **DISP**. Under the table, a
-legend shows your team's colour and theirs, and a line at the right says which order the roster is in,
+class color, an edge in their team's color, their own objective figures in a battleground, their
+damage and their healing each with a bar in their team's color, **KB** and **DISP**. Under the table, a
+legend shows your team's color and theirs, and a line at the right says which order the roster is in,
 such as `sorted by DAMAGE in each team, high to low`. A practice bot's row stays dim and has no icon.
 
 ### Sorting the players
@@ -298,7 +302,8 @@ left blank, because the game reports a made-up one for bots. Bot teams are never
 `Note on this match, then Enter` until you type in it. A note you are part way through typing stays
 while the window redraws, and Escape puts back the note you had. Beside it, **Note this roster** opens
 the [players window](Players-and-Notes) on everyone who played. On a duel it reads **Note this duel**,
-with the box reading `Note on this duel, then Enter`, and on a World PvP session **Note who you fought**. If the addon couldn't record the result, the **win**, **loss** and **draw** buttons on the same
+with the box reading `Note on this duel, then Enter`, and on a World PvP outing it reads
+**Note this outing** and puts the cursor in the box. If the addon couldn't record the result, the **win**, **loss** and **draw** buttons on the same
 line let you enter it. Printed in chat, a result you entered is marked as entered by hand.
 
 Typing `/pvph` followed by a match number prints the same match in chat.
@@ -344,7 +349,7 @@ at once, or type `/pvph window close` to close every match and player window and
 **About** has two halves.
 
 The left half shows the addon's name, version and what it does, who made it under **BY**, the
-**LICENCE**, and the **WEBSITE** with **Copy link**, which opens a small box with the address already
+**LICENSE**, and the **WEBSITE** with **Copy link**, which opens a small box with the address already
 selected: press Ctrl+C to copy it. Under them, **YOUR BESTS** lists your highest rating, your highest
 rank, your longest win streak, the player you've met most, the map you've played most and your longest
 match, each with its format or count and the date.
@@ -364,9 +369,9 @@ on with **Show the newest results on screen** in the **Window** section of the
 
 **PVP HISTORY** heads its left end. Under it is the format of the newest match your logged-in character
 has saved, with your rating and today's change, or on an unrated format today's wins and losses. Beside
-that is a square for each match of that format, newest at the left, in your win colour, your loss colour
-or grey, marked `W`, `L` or `D`, or on Solo Shuffle with the rounds you won. With no matches saved yet it
-reads `No matches yet.`. A World PvP session never becomes the bar's format, since it has no result.
+that is a square for each match of that format, newest at the left, in your win color, your loss color
+or gray, marked `W`, `L` or `D`, or on Solo Shuffle with the rounds you won. With no matches saved yet it
+reads `No matches yet.`. A World PvP outing never becomes the bar's format, since it has no result.
 
 Hover a square to see that match's date, length, season and rating change, click it to open or close
 the match's window, and drag the bar to move it. **Window size and place** in the settings puts it

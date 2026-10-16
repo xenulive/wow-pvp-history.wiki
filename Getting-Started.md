@@ -47,7 +47,7 @@ When you're back out of the instance:
 
 Type `/pvph`, or click the minimap button. This is the [match history window](Match-History-Window).
 
-![The match history window with numbered labels: 1 on the format tabs, 2 on your standing, 3 on the search row, 4 on the list, and 5 on the tabs under the window, over made-up matches](images/start-history-labelled.png)
+![The match history window with numbered labels: 1 on the format tabs, 2 on your standing, 3 on the search row, 4 on the list, and 5 on the tabs under the window, over made-up matches](images/start-history-labeled.png)
 
 What you're looking at:
 

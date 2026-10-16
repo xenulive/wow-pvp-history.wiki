@@ -48,8 +48,8 @@ and your side after **WITH**.
 
 Each player you know is a small panel:
 
-- a stripe down its left edge in the colour of the rep you gave them
-- their name, in their class colour, without the realm
+- a stripe down its left edge in the color of the rep you gave them
+- their name, in their class color, without the realm
 - your record with them, such as `2-0`, or `-` where none of those matches had a result. After **VS**
   it counts the matches they played against you, and after **WITH** the matches they played with you.
 - a gold `N` where you've written a note on them
@@ -153,7 +153,7 @@ name, and `/pvph card` alone hides it.
 its right edge, with this character's record for the season. Where the screen has no room above the
 finder, it sits beside it instead. It's headed **PVP HISTORY** with the season and the character, then
 a row for each format you played this season under **RATING**, **W-L**, **WON** and **LAST**, rated
-formats first and unrated ones under a line. Your rating is in the colour of your tier. On World PvP,
+formats first and unrated ones under a line. Your rating is in the color of your tier. On World PvP,
 **W-L** is your kills and deaths. **Season record beside the group finder**, under **HISTORY** in the
 [settings](Settings-and-Storage), turns it off. `/pvph finder` says what the last look decided, and
 `/pvph finder on` or `off` holds a choice until you log out or reload.
@@ -169,7 +169,7 @@ try either until you log out or reload, and `/pvph finder reset` forgets where y
 
 Hover the minimap button to see today at a glance, for the format you played last: your **Rating** with
 today's change, **Today** with your wins and losses, and your **Last match** in three lines: when it was,
-how it went with the rating change in its colour, and your side in its faction colour beside the map.
+how it went with the rating change in its color, and your side in its faction color beside the map.
 After a format with no rating, such as an unrated battleground, there is no **Rating** line and no
 rating change. Click it to open your history.
 
