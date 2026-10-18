@@ -12,7 +12,8 @@ This page takes you from nothing to your first saved match. It takes about five 
 
 Or install it through the CurseForge app from [its CurseForge page](https://www.curseforge.com/wow/addons/wow-pvp-history),
 or through the Wago app from [its Wago page](https://addons.wago.io/addons/wow-pvp-history). Both carry the
-same zip and keep the addon up to date.
+same zip and keep the addon up to date. Every full release is also on
+[its WoWInterface page](https://www.wowinterface.com/downloads/info27266-PVPHistory.html), as the same zip.
 
 **Check the folder before you start the game.** You should now have
 `_retail_\Interface\AddOns\WowPvpHistory`, and inside it a file called `WowPvpHistory.toc`. If that file
@@ -22,7 +23,7 @@ is one folder deeper, such as `AddOns\WowPvpHistory-0.68.21\WowPvpHistory`, move
 
 ## 2. Start the game and check it loaded
 
-On the character select screen, click **AddOns**. **WoW PvP History** should be in the list with its
+On the character select screen, click **AddOns**. **PvPHistory** should be in the list with its
 box ticked. If it isn't there, go back to the check in step 1.
 
 

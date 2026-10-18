@@ -63,7 +63,7 @@ A line under each table counts the rows that haven't reached it yet, such as `3 
 a map you've lost more than you've won.
 
 **WHAT BEATS ME** and **WHERE I LOSE** only ever name a spec, a class or a map that has beaten you at
-least once. Where nothing has, they read `Nothing has beaten you yet` and `No losses yet`.
+least once. Where nothing has, they read `none yet`.
 
 **A card with nothing ranked yet** shows the row closest to the answer, faint, with how far it is from
 the bar, such as `7 decided, under 8`. A card with no row at all reads `none yet`.
@@ -124,8 +124,10 @@ counted in one line under the table. Click **Builds** again to go back to the ca
 
 **Bests**, beside **Builds**, lists your best match for each spec you played on the tab, under
 **YOUR BESTS, BY SPEC**: top **DAMAGE**, top **HEALING**, **PEAK RATING**, **PEAK MMR** and
-**FASTEST WIN**. The rating columns show only where the tab has rated matches. Click a spec to list the
-matches that hold its bests, under **BESTS SET IN**, and click a match to open its window. Click
+**FASTEST WIN**. The figure columns sit together beside **SPEC**, each as wide as its longest figure,
+and the rating columns show only where the tab has rated matches. Click a figure to open the match it
+was set in. Click a spec to list the matches that hold its bests, under **BESTS SET IN**, and click a
+match to open its window. Click
 **Bests** again to go back to the cards, and `/pvph show <tab> stats bests` opens it for the session.
 `/pvph bests` prints the same table in chat, one line per spec, and a format word picks the tab, such as
 `/pvph bests shuffle`. **Duel** and **World PvP** don't offer it.

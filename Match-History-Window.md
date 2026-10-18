@@ -79,21 +79,27 @@ The players window isn't affected by this dropdown.
 
 ## Your standing, above the list
 
-A strip across the top of **History** shows where you stand on the tab you are on.
+A strip across the top of **History** shows where you stand on the tab you are on. **Stats** opens on
+the same strip.
 
 - **On All**, each rated format you've played gets a block: its name, your rating in the color of
   your PvP tier, the change from your newest session beside it, and the tier's name under it. **WIN
-  RATE** stands at the right, with your wins and losses under it. Where the blocks don't all fit, the
-  ones you are Unranked in give way first.
-- **On a rated tab**, one block shows your rating, its tier and your season high. Beside it, your
-  newest 30 matches stand as bars above and below a center line, then **MATCHES** with your average
-  match length, **MMR GAP** with how far your matchmaking rating is from your rating, and at the right
-  **WIN RATE**, or **ROUNDS WON** on Solo Shuffle. In a narrow window **MMR GAP** gives way first, then
-  **MATCHES**.
+  RATE** stands at the right, with your wins and losses under it, then your average match length.
+  Where the blocks don't all fit, the ones you are
+  Unranked in give way first.
+- **On a rated tab**, one block shows your rating, its tier and your season high, with your peak
+  beside it where it is above your season high. Beside it, your newest 30 matches stand as bars above and below a
+  center line, then **MATCHES** with your average match length, **MMR GAP** with how far your
+  matchmaking rating is from your rating, and at the right **WIN RATE**, or **ROUNDS WON** on Solo
+  Shuffle with your rounds and your matches under it, such as `63-45 rounds, 9-6 matches`. In a narrow
+  window **MMR GAP** gives way first, then **MATCHES**. A bar is never narrower than 3 pixels, so
+  where they don't all fit the oldest are left out.
 - **On Duel and Other**, the strip has its own figures, described on
   [Duels and unfinished matches](Duels-and-Unfinished-Matches), and **World PvP**'s are described on
   [World PvP](World-PvP#the-world-pvp-tab).
-- **On a tab with no rating**, it shows your record and win rate and a square for each match.
+- **On a tab with no rating**, it shows your record and win rate and a square for each match, then
+  **MATCHES** with your average match length and your matchmaking rating where one was read, and
+  **LAST PLAYED**.
 
 ![The Skirmish tab: 2-2 and 50% at the left, a square for each match, MATCHES and LAST PLAYED at the right, then this morning's session with its four matches, over made-up matches](images/skirmish-tab.png)
 
@@ -108,7 +114,9 @@ Under the strip, your matches are grouped into sessions: matches played within a
 belong to one session. Each session is one line under a fixed row of headings.
 
 - **SESSION** names when it was: `This afternoon`, `Tonight`, `Yesterday evening`, `Last night`, or an
-  older day with its part, such as `Thu 1 Oct, evening`.
+  older day with its part, such as `Thu 1 Oct, evening`. A second session in the same part of a day
+  reads `Earlier this afternoon`, or `Thu 1 Oct, earlier evening` on an older day. In a narrow window an
+  older day drops its weekday, such as `1 Oct, evening`, and keeps its part.
 - **TIME** is when it started and ended. In a narrow window it moves under the session's name.
 - **On All**, a column for each rated format you played shows your closing rating in its tier color
   and the session's change. A dot means you didn't play that format in the session.
@@ -333,7 +341,7 @@ the one before, and stays attached to the list: drag the list and they come with
 window and that one comes loose and stays where you put it.
 
 **Clicking a match a second time closes its window**, however you opened it: its row in the list, a
-match listed under **Stats**, the **LAST MATCH** card, `/pvph show` and the match number, or a match in
+match listed under **Stats**, `/pvph show` and the match number, or a match in
 a player's list of encounters. The rows of the matches you have open are marked in the list.
 `/pvph show last` opens your newest match, and `/pvph show last` with a [format word](Commands#format-words)
 opens your newest match of that format. **The link in chat after a match is the exception**: it opens
@@ -387,7 +395,9 @@ settings. `/pvph overlay preview` holds the bar up for this session without savi
 ## Resizing and moving
 
 Drag the grip in the bottom right corner to resize the window, and drag the window itself to move it.
-Both are remembered. The window gets wider and narrower as well as taller and shorter, and everything
+Both are remembered. The grip is the game's own size grabber, the same in every PvPHistory window:
+the pointer turns into the resize arrows over it, and it lights up under the pointer and while you
+hold it, in the window's text color under **Dark panel** and the game's blue under **Match the game**. The window gets wider and narrower as well as taller and shorter, and everything
 in it spreads to the new width.
 
 The window won't shrink past the point where things would start to overlap, and a saved size bigger

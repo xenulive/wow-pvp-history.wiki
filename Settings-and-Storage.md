@@ -51,6 +51,7 @@ indented under it. Hover a row to see what it does.
 - **Chat after a match**
 - **Open the match after it ends**
 - **Mark people you have written about when they appear**
+- **Mark people you have written about in chat**
 
 See [Alerts](Alerts) and [After a match](Match-History-Window#after-a-match). **Chat after a match**
 covers the lines the addon prints after a match or a duel. With it off, the routine lines stay quiet,
@@ -90,6 +91,11 @@ says where it is. **Name the version at login** is the last row.
   every window already open. `/pvph appearance game` or `/pvph appearance dark` tries one out until
   you log out or reload without changing your setting, and `/pvph appearance stored` goes back to the
   one you picked.
+- **Scale**: the minus and the plus draw every PvPHistory window one step smaller or larger, text
+  included, from 70% to 150% in steps of 5, and the figure between them is the size the windows draw at
+  now. It's the same setting as the **Window scale** slider in the game's own settings. The announcement
+  keeps its own size. `/pvph window scale` and a percentage tries a size until you log out or reload
+  without changing your setting, and `/pvph window scale reset` goes back to the one you picked.
 - **Show the newest results on screen**, with **Matches shown**, **Background** and **Hide it in
   combat**, for the [recent results bar](Match-History-Window#the-recent-results-bar)
 - **Window size and place**: **Reset** puts every window the addon has back at its normal size and
@@ -201,7 +207,7 @@ Exit the game, copy the new `WowPvpHistory` folder over the old one in `Interfac
 `/pvph status` says which version loaded.
 
 If you installed it through the CurseForge app or the Wago app, the app updates it for you. It's the
-same zip as the release download.
+same zip as the release download and the one on [its WoWInterface page](https://www.wowinterface.com/downloads/info27266-PVPHistory.html).
 
 ## Removing the addon
 

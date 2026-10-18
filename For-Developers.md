@@ -21,7 +21,8 @@ ones that change a setting hold it only until you log out or reload.
 | `/pvph window menu <id\|last> [open\|note\|roster\|print\|result <win\|loss\|draw>]` | Opens the [right-click menu](Match-History-Window#the-right-click-menu) on a match in the list, or runs one of its entries |
 | `/pvph window hover [<id\|last>]` | Shows the [`Shift` tooltip](Match-History-Window#the-tooltip) on a match in the list. Bare, hides it |
 | `/pvph window dropdown [character\|scope\|result\|spec]` | Opens that dropdown's list: the character, the time range, the result or the spec. Bare, closes it |
-| `/pvph window tile [rate\|matches\|mmr\|length\|last]` | Shows the hover on one of the [figure cards](Summary-and-Rating-Graph#the-figures). Bare, hides it |
+| `/pvph window tile [rate\|matches\|mmr\|length\|last]` | Shows the hover on one of the figure cards, which **Stats** draws in place of the strip only where the strip could not be read. Elsewhere it says the card isn't drawn. Bare, hides it |
+| `/pvph window grip [hover]` | Shows the history window's resize corner as it looks with the pointer over it. Bare, puts it back |
 | `/pvph window round [n]` | Shows the hover over round `n` in your newest match window's [round table](Solo-Shuffle#the-round-table). Bare, hides it |
 | `/pvph window click [players] <name> [shift\|ctrl\|alt\|shift-alt\|ctrl-alt]` | Clicks a player's name in your newest match window, or in the players window with `players`. A modifier [adds the name or spec to the search](Match-History-Window#one-match-in-its-own-window) instead |
 | `/pvph options find [words]` | Types into the settings' find box until you log out or reload. Bare, clears it |

@@ -30,10 +30,11 @@ the [recent results bar](Match-History-Window#the-recent-results-bar).
 Across the top of the tab:
 
 - **WORLD PVP**: your kills and deaths, with how many outings that is under them.
-- A trend with a pair of bars for each outing, oldest at the left: kills rising in green and deaths
-  falling in red.
+- A trend with a pair of bars for each outing, spread across its whole width, oldest at the left:
+  kills rising in green and deaths falling in red.
 - **KILLS PER DEATH**, with your best outing's kills, deaths and zone under it.
-- **TIME OUT**: how long you've spent out, with the average outing under it.
+- **TIME OUT**: how long you've spent out in hours and minutes, such as `1h 19m`, with the average
+  outing under it.
 - **LAST OUT**: when your newest outing was.
 
 Under the strip, your outings are grouped into sessions as on every other tab. Each session's line shows

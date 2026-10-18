@@ -91,8 +91,9 @@ set.
 `/pvph announce opacity` and a percentage from 0 to 100 sets how dark each player's panel is. It starts
 at 85. A change shows at once on a preview you are holding.
 
-Time, size and opacity are also sliders in the game's own settings, and steppers under **ALERTS** in
-the [settings](Settings-and-Storage), as **Time**, **Size** and **Opacity**.
+Time, size and opacity are also sliders in the game's own settings, as **Announcement time**,
+**Announcement size** and **Announcement opacity**, and steppers under **ALERTS** in the
+[settings](Settings-and-Storage), as **Time**, **Size** and **Opacity**.
 
 ### Moving it
 
@@ -119,7 +120,7 @@ your clicks go through it.
 ## When someone you wrote about appears
 
 Outside a battleground or an arena, a player you've rated, tagged, noted or commented on gets a small
-PvP History mark on their nameplate when it appears, and one line in chat names them, `<player> is
+PvPHistory mark on their nameplate when it appears, and one line in chat names them, `<player> is
 here`, followed by your rep, tags and note on them, or how many comments you left. The line comes at
 most once every ten minutes for the same player. Targeting them prints the line too. Your group and
 your own characters are never marked.
@@ -128,10 +129,22 @@ your own characters are never marked.
 [settings](Settings-and-Storage), turns it off, and so does `/pvph sight off`. `/pvph sight` alone says
 whether it's on and how many nameplates carry a mark.
 
+## In chat
+
+When a player you've rated, tagged, noted or commented on talks in chat, a thin bar stands before their
+name, in the color of your rep on them, or a faint one where you wrote about them without a rep. Only
+you see it: nothing is sent to the channel. Your own lines get no bar. The game hides who is talking
+from addons during a match, a dungeon or a raid, so the bar doesn't show there.
+
+**Mark people you have written about in chat**, under **ALERTS** in the
+[settings](Settings-and-Storage), turns it off, and so does `/pvph chatmark off`. It's a switch of its
+own, so you can keep the nameplate mark without the chat bar, or the other way around.
+`/pvph chatmark sample` prints one line in each color the bar takes.
+
 ## On tooltips
 
 Hovering over a player you know adds a block to their tooltip, under a blank line. Its first line reads
-**PvP History**, with your rep on them at the right, or **Not rated**. Under it come **With you**,
+**PvPHistory**, with your rep on them at the right, or **Not rated**. Under it come **With you**,
 **Against** and **Met**, your note, your tags, and **Last seen at** with the rating they had and its
 format. Players the addon knows nothing about get nothing added, and neither do your own characters.
 

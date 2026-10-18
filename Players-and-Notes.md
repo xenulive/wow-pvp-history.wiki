@@ -89,7 +89,8 @@ out or reload. See [Commands](Commands).
 
 The right side of the players window and each player's own window show the same parts:
 
-- **Their name** in their class color, after their spec's icon, with their realm and spec.
+- **Their name** in their class color, after their spec's icon, or a square in their class color where
+  no spec was saved, with their realm and spec.
 - **Copy name** and **murlok.io** each open a small box holding the text, already selected: press Ctrl+C
   to copy it. The murlok.io one is the address of their page there, to paste into a browser.
 - **REP**: five steps, **Bad**, **Negative**, **Neutral**, **Positive** and **Strong**. Click one to set

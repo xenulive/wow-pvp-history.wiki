@@ -1,9 +1,7 @@
 # Summary and rating graph
 
 The figures and the rating graph are at the top of the **Stats** tab, for the format tab you're on.
-The **History** tab has a strip of its own, described under
-[Your standing, above the list](Match-History-Window#your-standing-above-the-list). `/pvph summary`
-prints the same figures in chat.
+`/pvph summary` prints the same figures in chat.
 
 ## The short version
 
@@ -16,46 +14,15 @@ prints the same figures in chat.
 
 ## The figures
 
-**On a rated tab**, your rating stands at the left in large figures, in the color of your PvP tier,
-with what your last match changed it by and your peak under it. Beside it is a row of cards:
-
-- **RATING**: your rating, with the tier's name beside it.
-- **PEAK**: your highest rating, with the day you reached it.
-- **ROUNDS WON**: on Solo Shuffle, the share of rounds you won, with the rounds won and lost.
-- **MATCHES WON**: the share of matches you won, with your wins and losses.
-- **MATCHES**: how many matches the tab holds in the time range you picked, with your average match
-  length.
-- **MMR**: your matchmaking rating, where the game reported one, with how far it is from your rating:
-  `+91`, `-17`, or `0` when they're level.
+**Stats** opens on the same strip as **History** on every tab, so no figure shows twice. It's described
+under [Your standing, above the list](Match-History-Window#your-standing-above-the-list): your rating,
+tier, season high and peak on a rated tab, a block for each rated format on **All**, and on the right
+**WIN RATE**, or **ROUNDS WON** on Solo Shuffle, with **MATCHES** and **MMR GAP** or **LAST PLAYED**
+beside it. **World PvP**'s strip has your kills and deaths; see
+[World PvP](World-PvP#the-world-pvp-tab).
 
 Every rating you see for yourself takes the color of the tier its own number falls in, so a climb
 across a tier's starting rating shows two colors. Other players' ratings keep the normal color.
-
-**On any other tab**, the cards are:
-
-- **WIN RATE**: how often you won.
-- **MATCHES**: how many matches the tab holds in the time range you picked.
-- **MMR**: your matchmaking rating, on a tab where the game reported one.
-- **AVG LENGTH**: how long your matches take, shown only where every match in range has a length.
-- **LAST MATCH**: your newest match on the tab. See below.
-
-**On World PvP**, the top of **Stats** is the same strip as on **History**, with your kills and deaths;
-see [World PvP](World-PvP#the-world-pvp-tab).
-
-Hover over a card for the figures behind it. A figure with nothing to count isn't shown, rather than
-showing zero.
-
-**WIN RATE**, **MATCHES** and **AVG LENGTH** each carry a small picture of how that figure moved over
-your newest twelve weeks on the tab: the win rate and the length as a line, and the matches as one bar
-per week. **WIN RATE** is green above 50%, red below and gray at exactly 50%. In a narrow window the
-picture is what gives way first, and a second figure on a card steps down to a shorter form, such as
-`9-6` for **MATCHES WON** or `7 Sep` for **PEAK**, or is left off, so nothing is cut.
-
-### The last match card
-
-**LAST MATCH** shows the result of your newest match on the tab in your win or loss color, with the
-map, the day and the time. Click it to open that match's window, and click it again to close it. A tab
-with no matches shows a dash.
 
 ### How wins are counted
 

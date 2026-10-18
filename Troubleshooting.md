@@ -31,7 +31,7 @@ still works in the meantime.
 - `/pvph minimap show` shows it, and `/pvph minimap hide` hides it.
 
 You can always open the history with `/pvph`, from the addon menu beside the minimap, or with a key
-binding (**Open the match history**, under **Key Bindings**, **AddOns**, **PvP History**).
+binding (**Open the match history**, under **Key Bindings**, **AddOns**, **PvPHistory**).
 
 ## A window is off the screen or the wrong size
 

@@ -99,6 +99,7 @@ Each of these takes `on` or `off`.
 | `/pvph groupnotes` | Your rep and note on whoever joins your group |
 | `/pvph announce` | Names across the screen at the start of a match, and when somebody you know joins your group |
 | `/pvph sight` | [Marking somebody you wrote about](Alerts#when-someone-you-wrote-about-appears) when they appear. Bare, says whether it's on and how many are marked |
+| `/pvph chatmark` | [The bar before the name](Alerts#in-chat) of somebody you wrote about when they talk in chat. Bare, says whether it's on. `/pvph chatmark sample` prints the colors it draws in |
 | `/pvph postgame` | The lines after a match or a duel. A line reporting a fault still prints |
 | `/pvph aftermatch` | Opening a match's window once you leave it. Bare, says whether it's on and whether a match is waiting |
 | `/pvph overlay` | The [recent results bar](Match-History-Window#the-recent-results-bar). Bare, prints its settings |
@@ -129,6 +130,7 @@ Each of these takes `on` or `off`.
 | `/pvph window size [players] <width> [height]` | Sizes the match history window and the players window, which share one size, until you log out or reload. Each figure is a number, `min`, `max`, `authored` or `same`; one figure sizes both |
 | `/pvph window size match <width> [height]` | Sizes your newest match window, until you log out or reload. It doesn't change the size the next one opens at |
 | `/pvph window size player <width> [height]` | Sizes your newest player window the same way |
+| `/pvph window scale [70-150]` | Draws every window at that percentage until you log out or reload, without changing your **Scale** setting. `reset` goes back to your setting, and bare says the scale they draw at |
 
 ## Backups and moving your history
 
