@@ -13,7 +13,7 @@ happening is counted on one entry rather than written again, so it's fine to lea
 ## Turning it on or off
 
 - `/pvph debug on` or `/pvph debug off`
-- the **Debug ring** checkbox under **DIAGNOSTIC** in the [settings](Settings-and-Storage)
+- the **Debug ring** switch under **DIAGNOSTIC** in the [settings](Settings-and-Storage)
 
 ## Reading it
 

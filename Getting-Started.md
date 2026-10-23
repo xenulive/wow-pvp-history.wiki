@@ -23,8 +23,8 @@ is one folder deeper, such as `AddOns\WowPvpHistory-0.68.21\WowPvpHistory`, move
 
 ## 2. Start the game and check it loaded
 
-On the character select screen, click **AddOns**. **PvPHistory** should be in the list with its
-box ticked. If it isn't there, go back to the check in step 1.
+On the character select screen, click **AddOns**. **PvPHistory** should be in the list under the
+**PvP** heading, with its box ticked. If it isn't there, go back to the check in step 1.
 
 
 Log in. There's nothing to set up: the addon starts recording on its own. To be sure it loaded, type

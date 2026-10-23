@@ -30,7 +30,7 @@ See [Updating the addon](Settings-and-Storage#updating-the-addon).
 
 ## How do I move my history to a new computer?
 
-Use **Export** on the old computer and **Import** on the new one, under **Storage** in the settings. Or
+Use **Export** on the old computer and **Import** on the new one, on the **Data and backups** page of the settings. Or
 copy the saved files across with the game closed. See
 [Where your history is kept](Settings-and-Storage#where-your-history-is-kept).
 
@@ -46,14 +46,15 @@ Each one has its own switch:
 
 | What you see | Turn it off with |
 | --- | --- |
-| A line in chat after every match | **Chat after a match**, or `/pvph postgame off` |
-| The match window opening by itself after a match | **Open the match after it ends**, or `/pvph aftermatch off` |
+| A line in chat after every match | **Chat line after a match**, or `/pvph postgame off` |
+| The match window opening by itself after a match | **Open the match window**, or `/pvph aftermatch off` |
 | Names across your screen at the start of a match | `/pvph announce off` |
 | A line in chat when your group changes | `/pvph alert off` |
-| A mark and a chat line when someone you wrote about appears | **Mark people you have written about when they appear**, or `/pvph sight off` |
+| A mark and a chat line when someone you wrote about appears | **A mark on their nameplate**, or `/pvph sight off` |
 | The addon's lines on player tooltips | `/pvph tooltip off` |
 
-The named switches are under **Alerts** in the [settings](Settings-and-Storage). See [Alerts](Alerts)
+**A mark on their nameplate** is on the **Notes and players** page of the
+[settings](Settings-and-Storage), and the other named switches are on its **Alerts** page. See [Alerts](Alerts)
 for what each one does.
 
 ## Why doesn't it show who killed whom, or interrupts?
@@ -63,7 +64,7 @@ The game doesn't let any addon see those during a match. See
 
 ## How do I start over?
 
-**Erase** under **ERASE EVERYTHING STORED**, at the bottom of **Storage** in the settings. It asks you to
+**Erase** under **ERASE EVERYTHING STORED**, at the bottom of **Data and backups** in the settings. It asks you to
 confirm, and keeps a copy you can bring back. See [Starting over](Settings-and-Storage#starting-over).
 
 ## Where's the full list of commands?

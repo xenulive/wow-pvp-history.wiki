@@ -25,12 +25,13 @@ the [recent results bar](Match-History-Window#the-recent-results-bar).
 
 ## The World PvP tab
 
-![The World PvP tab: the session count and when you last played, then a session reading 3 kills, 1 death, over a made-up session](images/world-tab.png)
+![The World PvP tab: your kills and deaths over seven outings, the trend, KILLS PER DEATH, TIME OUT and LAST OUT, then this afternoon's session open on its three outings, over made-up outings](images/world-tab.png)
 
 Across the top of the tab:
 
 - **WORLD PVP**: your kills and deaths, with how many outings that is under them.
-- A trend with a pair of bars for each outing, spread across its whole width, oldest at the left:
+- A trend with a pair of bars for each of your newest 20 outings, spread across its whole width,
+  oldest at the left:
   kills rising in green and deaths falling in red.
 - **KILLS PER DEATH**, with your best outing's kills, deaths and zone under it.
 - **TIME OUT**: how long you've spent out in hours and minutes, such as `1h 19m`, with the average
@@ -55,9 +56,11 @@ box shows only while a search or a zone narrows the list, such as `2 of 8 outing
 Click an outing to open it. Its title bar reads **Outing** and its number. Under the zone are its start
 and end times, its length and whether War Mode was on, then **KILLS**, **DEATHS** and **K/D**.
 
+![An outing in its own window: the zone, 15:15 to 15:29, 14 minutes with War Mode on, then 3 kills, 1 death and a K/D of 3.00, with Note this outing at the bottom, over a made-up outing](images/world-window.png)
+
 **Note this outing**, at the bottom, puts the cursor in the note box, which reads
 `Note on this outing, then Enter`. Right-clicking an outing in the list offers **Open**,
-**Note this outing** and **Print in chat**.
+**Note this outing**, **Print in chat** and **Compare**.
 
 ## Where you fight
 

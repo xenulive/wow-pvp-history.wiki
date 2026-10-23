@@ -23,8 +23,8 @@ After a match, one line says the match was recorded and how many of its players 
 a link under it opens the match. After a rated match the line names your rating going in and coming out,
 the change and your MMR after, such as `rating 1850 to 1864 (+14), MMR 1902`, and a match that beats one
 of your [bests](Ask#the-bests-view) for that spec adds a line naming it. See
-[Writing a note right after a match](Players-and-Notes#writing-a-note-right-after-a-match). **Chat after
-a match** and `/pvph postgame off` turn those lines off, and a line reporting a fault prints either way.
+[Writing a note right after a match](Players-and-Notes#writing-a-note-right-after-a-match). **Chat line
+after a match** and `/pvph postgame off` turn those lines off, and a line reporting a fault prints either way.
 
 **In a battleground, the line comes at the gates.** The group the game puts you in there is only known
 once the match's players are, so the addon names the people on your side you've played with before at
@@ -64,8 +64,8 @@ through it, unless you unlock it (see below).
 ### Its shape
 
 **Side by side** puts both sides on one line where they fit, with a thin rule between them, and is how
-it starts. **One column** puts each side on a line of its own. Pick one with **Shape** under **ALERTS**
-in the [settings](Settings-and-Storage). In either shape, a side too long for its line carries on under
+it starts. **One column** puts each side on a line of its own. Pick one with **Layout** under **AT THE
+GATES** on the **Alerts** page of the [settings](Settings-and-Storage). In either shape, a side too long for its line carries on under
 it.
 
 ![A crowded start of a match: eight opponents after VS over two lines and seven on your side after WITH, over made-up players](images/announce-full.png)
@@ -92,8 +92,10 @@ set.
 at 85. A change shows at once on a preview you are holding.
 
 Time, size and opacity are also sliders in the game's own settings, as **Announcement time**,
-**Announcement size** and **Announcement opacity**, and steppers under **ALERTS** in the
-[settings](Settings-and-Storage), as **Time**, **Size** and **Opacity**.
+**Announcement size** and **Announcement opacity**, and steppers under **AT THE GATES** on the
+**Alerts** page of the [settings](Settings-and-Storage), as **Shown for**, **Size** and **Opacity**. A
+small picture beside them draws one player for each side at the size of the words beside it, to show
+how the names will look.
 
 ### Moving it
 
@@ -125,7 +127,7 @@ here`, followed by your rep, tags and note on them, or how many comments you lef
 most once every ten minutes for the same player. Targeting them prints the line too. Your group and
 your own characters are never marked.
 
-**Mark people you have written about when they appear**, under **ALERTS** in the
+**A mark on their nameplate**, under **ON NAMEPLATES** on the **Notes and players** page of the
 [settings](Settings-and-Storage), turns it off, and so does `/pvph sight off`. `/pvph sight` alone says
 whether it's on and how many nameplates carry a mark.
 
@@ -136,7 +138,7 @@ name, in the color of your rep on them, or a faint one where you wrote about the
 you see it: nothing is sent to the channel. Your own lines get no bar. The game hides who is talking
 from addons during a match, a dungeon or a raid, so the bar doesn't show there.
 
-**Mark people you have written about in chat**, under **ALERTS** in the
+**A bar before their name**, under **IN CHAT** on the **Notes and players** page of the
 [settings](Settings-and-Storage), turns it off, and so does `/pvph chatmark off`. It's a switch of its
 own, so you can keep the nameplate mark without the chat bar, or the other way around.
 `/pvph chatmark sample` prints one line in each color the bar takes.
@@ -164,15 +166,15 @@ name, and `/pvph card` alone hides it.
 
 **Open the group finder's Player vs. Player tab** and a small panel sits above the finder, lined up with
 its right edge, with this character's record for the season. Where the screen has no room above the
-finder, it sits beside it instead. It's headed **PVP HISTORY** with the season and the character, then
+finder, it sits beside it instead. It's headed **PVPHISTORY** with the season and the character, then
 a row for each format you played this season under **RATING**, **W-L**, **WON** and **LAST**, rated
 formats first and unrated ones under a line. Your rating is in the color of your tier. On World PvP,
-**W-L** is your kills and deaths. **Season record beside the group finder**, under **HISTORY** in the
-[settings](Settings-and-Storage), turns it off. `/pvph finder` says what the last look decided, and
+**W-L** is your kills and deaths. **Season record beside the group finder**, on the **GROUP FINDER** card of the **Recording**
+page in the [settings](Settings-and-Storage), turns it off. `/pvph finder` says what the last look decided, and
 `/pvph finder on` or `off` holds a choice until you log out or reload.
 
-**To put the panel somewhere else**, turn off **Dock the season record to the group finder**, under
-**HISTORY** in the settings. Then drag the panel with the left mouse button, and it opens where you
+**To put the panel somewhere else**, turn off **Dock it to the group finder**, on the same
+**GROUP FINDER** card. Then drag the panel with the left mouse button, and it opens where you
 dropped it each time you open the Player vs. Player tab. `/pvph finder undock` and `/pvph finder dock`
 try either until you log out or reload, and `/pvph finder reset` forgets where you dropped it.
 

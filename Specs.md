@@ -31,8 +31,7 @@ rounds on a side before a card can name it.
 
 ![The spec table on Solo Shuffle: the four cards, then each spec's rounds, W-L and win rate against you and with you, over made-up matches](images/specs-table.png)
 
-Click **Specs** again to go back to the [Ask](Ask) cards. `/pvph ask specs on` and `off` open and
-close it for the session, and `/pvph ask specs sort` and a column sorts it from chat.
+Click **Specs** again to go back to the [Ask](Ask) cards.
 
 ## Narrowing it down
 

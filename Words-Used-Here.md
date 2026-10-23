@@ -24,7 +24,7 @@ The words these pages use, in plain terms. Most are the game's own.
 | Word | What it means |
 | --- | --- |
 | Rating | The number the game gives you for each rated mode. It goes up when you win and down when you lose. |
-| MMR | Matchmaking rating: a hidden number the game uses to pick who you play against. It can be higher or lower than your rating. **MMR GAP** is how far apart the two are. |
+| MMR | Matchmaking rating: a hidden number the game uses to pick who you play against. It can be higher or lower than your rating. **MMR GAP** is how far apart the two are. A team's MMR, such as `1843 v 1910` in the match list, is the game's own figure for the team, or where it gives none, the average of its players' MMR. |
 | Tier | The named rating band you're in. Each tier has its own color, and your rating is drawn in it. |
 | Peak | The highest rating you've reached. |
 | Season | A stretch of time the game's ratings run for. Ratings reset when a new season starts. |

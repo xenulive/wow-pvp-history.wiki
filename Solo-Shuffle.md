@@ -11,7 +11,12 @@ the scoreboard. Where the rounds the addon recorded don't add up to six, it read
 rather than guessing.
 
 In the **Match the game** appearance, a card for each round stands under the top of the window: the
-round, **WON** or **LOST**, and the six players, yours first.
+round, **WON** or **LOST**, and the six players, yours first. Where the round saved who was on your
+team, your side's MMR for that round stands at the right of your own name and the enemy side's at the
+right of the first enemy's name, each the average of the players on that side who had one.
+
+Where the round table can't be drawn, the window shows **ROUND PACING** instead: a bar for each of
+**R1** to **R6** with how long that round took.
 
 ## The round table
 

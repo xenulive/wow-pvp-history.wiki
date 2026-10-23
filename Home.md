@@ -1,4 +1,4 @@
-# wow-pvp-history
+# PvPHistory
 
 A World of Warcraft addon that remembers your PvP matches. Arenas, Solo Shuffle, battlegrounds, Blitz,
 duels and World PvP are all saved, along with everyone who played in them, so you can look back at how
@@ -8,7 +8,7 @@ The game doesn't keep this for you: the scoreboard disappears when you leave the
 your history in the game's own addon files on your computer, and there's nothing else to install or
 sign up for.
 
-These pages describe version **0.68.47**. Each version, with what it changed and its download, is listed on the [releases page](https://github.com/xenulive/wow-pvp-history/releases), newest first.
+These pages describe version **0.70.7**. Each version, with what it changed and its download, is listed on the [releases page](https://github.com/xenulive/wow-pvp-history/releases), newest first.
 
 ## Getting started
 
@@ -21,8 +21,8 @@ saved match. In short:
    - type `/pvph`
    - click the minimap button
    - pick it from the addon menu beside the minimap
-   - set a key for **Open the match history** under **Key Bindings**, in the **AddOns** section, under
-     **PvPHistory**
+   - set a key for **Open the match history** under **Key Bindings**, in the **PvPHistory**
+     section
 
 ## Using it
 
@@ -30,12 +30,12 @@ saved match. In short:
 | --- | --- |
 | [Getting started](Getting-Started) | Installing it, checking it loaded, and your first match, step by step |
 | [Questions](Questions) | Short answers to what people ask most |
-| [Match history window](Match-History-Window) | The main window: your matches, searching them, a window of its own for each one you open, and the recent results bar |
+| [Match history window](Match-History-Window) | The main window: your matches, searching them, a window of its own for each one you open, comparing matches side by side, and the recent results bar |
 | [Summary and rating graph](Summary-and-Rating-Graph) | Your win rate, rating, and the graph, and choosing a time range |
 | [Solo Shuffle](Solo-Shuffle) | Round by round: who was with you, who won, and fixing a missing result |
 | [Compositions](Compositions) | Which teams you struggle against |
 | [Specs](Specs) | Every spec you've met in Solo Shuffle, on your team and against you |
-| [Ask](Ask) | Five questions about your history, answered from what you have played |
+| [Ask](Ask) | Four questions about your history, answered from what you have played |
 | [Players and notes](Players-and-Notes) | Everyone you've played with, and your notes and ratings on them |
 | [Alerts](Alerts) | Being told when you meet someone you've played before, your notes on tooltips and in the group finder, and the minimap button |
 | [Duels and unfinished matches](Duels-and-Unfinished-Matches) | Duels, and matches you left early |

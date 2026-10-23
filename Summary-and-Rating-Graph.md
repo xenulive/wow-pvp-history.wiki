@@ -10,7 +10,7 @@ The figures and the rating graph are at the top of the **Stats** tab, for the fo
   **All time**.
 - The graph needs three matches with a rating before it draws a line.
 
-![The Solo Shuffle tab's rating, its six figures and the rating graph, with the rating and MMR lines](images/summary-graph.png)
+![The Solo Shuffle tab's rating, tier, season high and peak, its newest matches as bars, MATCHES, MMR GAP and ROUNDS WON, then the rating graph with the rating and MMR lines, over made-up matches](images/summary-graph.png)
 
 ## The figures
 
@@ -37,7 +37,8 @@ Shuffle `9-6, 3 at 3-3`. A match that none of these can decide isn't counted eit
 
 **Details**, in the row of controls on **Stats**, opens a few lines under the graph saying what's behind
 each figure: your wins and losses, how far your matchmaking rating is from your rating, your record on
-each side in battlegrounds, and, on tabs with rounds, the share of rounds you won. The last one can be
+each side in battlegrounds, and, on tabs with rounds, the share of rounds you won. On **All** and **Other**, **LEFT EARLY** counts
+the matches you left early, which none of the figures include. The last one can be
 quite different from the win rate: winning about half your rounds but only a quarter of your Solo
 Shuffles means you're often going 3-3. Click **Details** again to close it. On a tab where it's the
 only view, such as **Duel**, the lines show open and there's no **Details** button.
@@ -79,9 +80,10 @@ under it.
 **It needs three matches with a rating to draw a line.** A tab with fewer shows no graph, and the list
 under it takes its room.
 
-**Graph**, in the row of controls, folds it away to a single line with the dates it covers. Click it
-again to bring it back. Your choice is remembered. `/pvph fold` with `graph` or `details` and `open` or
-`shut` folds either one from chat, for that session only.
+**Graph**, in the row of controls, folds it away to a single line. The line is headed by what shows
+under it, such as **SPECS**, **MAPS**, **DETAILS** or the lit card's name, and its dates are the range
+picked in the range menu, up to today. Click it again to bring the graph back. Your choice is
+remembered.
 
 **If the window is short**, the graph keeps its shape and drops the numbers along its side rather than
 squeezing them.
@@ -100,14 +102,17 @@ off the graph and out of the peak, and counted as skipped. Your saved match isn'
 
 ![The Stats tab on All: the figures, the wins and losses chart, and the table of every format](images/ask-view.png)
 
-- **WINS AND LOSSES**: one bar for each day you could have played, from the first day you played in
-  the range to the last, wins rising above the line and losses falling below it. A range longer than
+- **The heading** names the range you picked, such as **THIS SEASON, EVERY FORMAT** or **LAST MONTH,
+  EVERY FORMAT**, with your matches and record on the line under it.
+- **WINS AND LOSSES**: one bar for each day you could have played, from the start of the range you
+  picked to today (from your first match on **All time**), wins rising above the line and losses falling below it. A range longer than
   90 days takes a bar a week, and one longer than 27 weeks a bar a month. A day you didn't play keeps
   its place, empty. The tallest count is written at the left, and the first and last day under the
   chart.
 - **A table of every format**: what you **PLAYED**, how many you **WON**, your **RATING** now, the
   **SEASON** you started at and your peak in it, and your **LAST 20** results, oldest first.
-- **BY WEEK** and **WHEN YOU WIN**, by weekday and hour, in a window tall enough to hold them.
+- **BY WEEK** and **WHEN YOU WIN**, by weekday and hour, in a window tall enough to hold them. When
+  only **BY WEEK** fits, it takes the whole width.
 
 ## Who was fought, on the Duel tab
 

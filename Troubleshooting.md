@@ -31,12 +31,12 @@ still works in the meantime.
 - `/pvph minimap show` shows it, and `/pvph minimap hide` hides it.
 
 You can always open the history with `/pvph`, from the addon menu beside the minimap, or with a key
-binding (**Open the match history**, under **Key Bindings**, **AddOns**, **PvPHistory**).
+binding (**Open the match history**, under **Key Bindings**, in the **PvPHistory** section).
 
 ## A window is off the screen or the wrong size
 
-Type `/pvph window reset`, or click **Reset** on **Window size and place** in the **Window** section of
-the [settings](Settings-and-Storage). Either one puts every window the addon has back in its place,
+Type `/pvph window reset`, or click **Reset all** on **Size and place of every window** on the **General** page
+of the [settings](Settings-and-Storage). Either one puts every window the addon has back in its place,
 match windows included.
 
 ## A map name or other value is cut short
@@ -91,11 +91,12 @@ One of that session's Solo Shuffles has rounds that don't add up, so it's left o
 than guessed. Hover the figure to see how many of the session's matches it covers. See
 [Solo Shuffle](Solo-Shuffle#elsewhere).
 
-## A Stats card is faint, or says `none yet`
+## A Stats card shows a dash
 
-A card only names an answer once enough games are behind it: 20 rounds for a spec, 10 games for a team
-composition, 8 decided matches for a map. Until then it shows the closest row faintly, with how far it
-is from the bar, or `none yet` where there's no row at all. See
+A card only names an answer once enough games are behind it, 20 rounds for a spec, 10 games for a team
+composition and 8 decided matches for a map, and only where the record answers its question: **WORST
+COMP** names a composition you lose to at least as often as you beat, not one you beat. Until a row
+qualifies the card shows a dash; rest the pointer on it to see what a row needs. See
 [Only rows with enough games are ranked](Ask#only-rows-with-enough-games-are-ranked).
 
 ## My World PvP kills aren't being saved
@@ -106,8 +107,8 @@ battleground or an arena. See [World PvP](World-PvP).
 ## Nobody gets a mark on their nameplate
 
 The mark only shows outside battlegrounds and arenas, and only for a player you've rated, tagged,
-noted or commented on. Someone in your group is never marked. Check that **Mark people you have
-written about when they appear** is on, or type `/pvph sight` to see whether it is and how many
+noted or commented on. Someone in your group is never marked. Check that **A mark on their
+nameplate**, under **ON NAMEPLATES** on the **Notes and players** page of the settings, is on, or type `/pvph sight` to see whether it is and how many
 nameplates carry a mark. See [Alerts](Alerts#when-someone-you-wrote-about-appears).
 
 ## The group finder card doesn't show for an applicant
@@ -121,6 +122,11 @@ See [In the group finder](Alerts#in-the-group-finder).
 At logout the addon couldn't read your history, so it kept your previous backup rather than overwrite it. The message says how long this has been happening and how old the kept backup is.
 
 Don't erase anything. `/pvph restore` shows what the kept backup holds without changing anything. If you're not sure what happened, report it as the [Debug log](Debug-Log) page describes.
+
+## The players window shows PLAYERS DID NOT DRAW
+
+The players window hit an error while drawing. Click **Copy a report**, press Ctrl+C, and include the
+text in your report. Closing and opening the window again usually draws it.
 
 ## The addon shows an error
 

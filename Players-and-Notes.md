@@ -32,7 +32,7 @@ The players window and the match history window share one size and place, so swi
 When a match is saved, the addon prints one line saying it was recorded, with the number of players in
 it and how many of them you have met before, and under it a link reading `Open match #<id> to rate and
 note players`. Click the link to open that match's window, then click a player in its list. The link
-opens the window or brings it to the front and never closes it. **Chat after a match**, in the
+opens the window or brings it to the front and never closes it. **Chat line after a match**, in the
 [settings](Settings-and-Storage), turns these lines off, and `/pvph postgame off` does the same.
 
 You can also:
@@ -56,14 +56,18 @@ and click it again to go back.
 **The list has one row per player.** Each row has a stripe in the color of the rep you gave them, their
 spec's icon, the name in their class color with the realm dimmed, their spec, a mark if you've written a
 note, and their first tag. **MET** says how many times you've met them, and **WITH** and **AGAINST** your
-record on each side, in your win or loss color, with `-` where there is none. You and the bots from
+record on each side, in your win or loss color, with `-` where there is none. They count only the rounds
+the game recorded, so a round you typed in yourself doesn't move them. You and the bots from
 practice modes aren't listed.
 
 **Click PLAYER, MET, WITH or AGAINST** to sort the whole list on that column, and click the same heading
 again to turn it around. The sorted heading is drawn in gold. **PLAYER** sorts A to Z, and **MET** is the
 same order as **Most met**. **WITH** and **AGAINST** put your best record on that side first, counting wins
 less losses over rounds and matches together. Players you never met on that side, and players whose
-games on that side all ended without a result, go to the bottom whichever way the column runs. Clicking
+games on that side all ended without a result, go to the bottom whichever way the column runs. A player
+you met only in a Solo Shuffle where no round settled still counts as met, and their WITH YOU and
+AGAINST YOU cards read `met, no round settled`. A sorted list is headed
+with its order, such as `Met most often`, `By name`, `Best with you` or `Worst against you`. Clicking
 **Recent**, **Most met** or **Rep** brings back their grouped lists. The order you pick holds until you log
 out or reload.
 
@@ -76,8 +80,10 @@ out or reload.
 - **With or against**, to list only the players you met on one side
 
 A filter you picked shows as a chip you can remove. Opened on one match, the window shows **Show all**
-to go back to everyone. If nothing is left, the window says why, such as
-`No listed player has a name containing "zzz".`
+to go back to everyone, and a box reading `tag this whole roster, Enter saves`: type a tag and press
+Enter to give it to everyone in that match. Each tag already on the roster shows beside it with how
+many players carry it, such as `duo 3  x`; click it to take that tag off all of them. If nothing is left, the window says why, such as
+`No listed player matches "zzz".`
 
 **Click a player to see them on the right.** A click picks the player and opens nothing; **Open
 window**, at the top right, opens their own window.
@@ -103,7 +109,8 @@ The right side of the players window and each player's own window show the same 
   the note you had. A note you were typing for one player is cleared when you pick another, so it can
   never be saved on the wrong one.
 - The tag row: short labels like `healer` or `duo`. Type one in the box and press Enter, or click one of
-  your most used tags, offered as `+ healer` and so on.
+  your most used tags, offered as `+ healer` and so on. Each tag the player has reads `healer  x`;
+  click it to remove it.
 - A table of the matches you've played with them, with **MATCH**, **WHEN**, **WHERE**,
   **SIDE**, **RESULT** and **CHANGE**. A Solo Shuffle's side is six small marks, filled for the rounds
   they were with you. A line under the table counts the encounters not shown. Click one to open that
@@ -128,7 +135,9 @@ without remembering it.
 Every way into one player opens their window: **Open window**, a name in a match's player list, a name
 link in chat, and the right-click menu. You can have several open at once. Clicking a player's name in
 a match window a second time closes their window; a name link, a menu entry and `/pvph window player`
-bring it to the front instead. Escape closes them all.
+bring it to the front instead. Escape closes them all. Closing the main window closes them too while
+**Close match and player windows with the main window** is on, as it is to start, on the **General** page
+of the [settings](Settings-and-Storage); `/pvph closeall on` and `/pvph closeall off` set it.
 
 Anything you write is kept separate from what the addon recorded, so a note never overwrites match data.
 
@@ -161,10 +170,11 @@ Everything above can also be typed:
   leaving out the value clears it
 - `/pvph tag <name> <tag>` adds tags, and `/pvph untag <name> <tag>` removes them
 - `/pvph roster` followed by a match number, then `tag` or `untag` and the tags, tags everyone from that
-  match at once
+  match at once. `untag confirm` takes every tag off all of them
 - `/pvph players` lists everyone in chat, and `/pvph player <name>` shows one player
 - `/pvph window player <name>` opens that player's window
 
+Typing the same note, rep or tag a player already has says it's already noted and changes nothing.
 A note, rep or tag written from chat shows at once in every window that has that player open.
 
 ## Seeing the windows before you've played

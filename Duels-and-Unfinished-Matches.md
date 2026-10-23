@@ -22,7 +22,7 @@ opponent's name is in their class color where the addon knows who they were. **L
 the addon didn't see the duel being asked for.
 
 **WHO YOU DUEL**, beside the list, ranks the people you've dueled by how often, with your wins and
-losses, your win rate once you've dueled them three times, their realm and the last time you met. Click
+losses, your win rate once you've dueled them three times, the last time you met and their realm. Click
 one to open their window.
 
 `/pvph duel off` stops recording duels and `/pvph duel on` starts again. `/pvph duel` on its own says
@@ -65,10 +65,21 @@ button then reads the reason you picked, and clicking it again lets you change i
 - **Chose to leave**
 - **Kicked**
 
+**Not set**, at the bottom of the list, clears the reason.
+
+### The entry's own window
+
+Click an entry to open it in a window titled `Unfinished #L1` and so on, with what was saved about it.
+Its box at the bottom reads `Note on this entry, then Enter`: type a note and press Enter to keep it.
+
 ## Filling in a missing detail
 
 If a match is missing a detail the addon couldn't read, such as the result, `/pvph edit` followed by the
-match number lets you fill it in. A missing result can also be entered with the **win**, **loss** and
+match number says what can be filled in, and `/pvph edit <id> result win`, `loss` or `draw` fills it in.
+`/pvph edit <id> note` and some text writes a note on the match. For a match you left early,
+`/pvph edit left L1 reason` and a reason, or `note` and some text, does the same as the window, `L1`
+being the number the window shows on it. The reasons are `disconnect`, `crash`, `client-closed`,
+`chose-to-leave` and `kicked`. A missing result can also be entered with the **win**, **loss** and
 **draw** buttons at the bottom of the match's window. Anything you enter is marked as entered by hand,
 and it never replaces something the addon recorded itself. A World PvP outing takes no result, since
 it has no winner.

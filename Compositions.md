@@ -1,8 +1,8 @@
 # Compositions
 
-The composition table shows which team compositions you've faced and how you did against each. Pick a
-rated arena or Solo Shuffle tab, click **Stats** under the window, and light the **WORST COMP** card
-(see [Ask](Ask)). Other tabs have nothing to rank, so they don't offer it.
+The composition table shows which team compositions you've faced and how you did against each. Pick an
+arena tab, **Skirmish** or Solo Shuffle, click **Stats** under the window, and light the **WORST COMP**
+card (see [Ask](Ask)). Other tabs have nothing to rank, so they don't offer it.
 
 For the specs you do well with and against, one at a time, see [Specs](Specs).
 
@@ -14,8 +14,7 @@ For the specs you do well with and against, one at a time, see [Specs](Specs).
 - **In Solo Shuffle**, each round counts once: the three players on the other side that round.
 
 A composition is **ranked** once you have met it ten times. The line under the table counts the ones
-with too few, such as `3 comps under 10 rounds` on Solo Shuffle, and `/pvph ask under on` lists them grayed after the
-ranked ones until you log out or reload.
+with too few, such as `3 comps under 10 rounds` on Solo Shuffle.
 
 A drawn arena match counts as a game you met the comp in, and its record names it after the wins and
 losses, such as `2-3, 1 drawn`. The win rate and the ten that ranking needs count decided games only, so
@@ -36,7 +35,7 @@ Under **THE COMPS YOU MEET**, each row is a team you've faced:
 | **RDS**, or **GAMES** in arena | How many games you've met it in |
 | **W-L** | Your wins and losses against it |
 | **WON** | Your win rate against it |
-| **RATING** | The rating you gained or lost against it, where the game reported a change you can tie to that round |
+| **RATING** | The rating you gained or lost against it, where the game reported a change you can tie to that round. Blank where it reported none |
 | **LEN** | How long those games took |
 
 The hardest ones are at the top: the table is sorted on **WON**, and the sorted heading is drawn in

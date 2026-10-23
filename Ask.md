@@ -57,18 +57,22 @@ A row is ranked once it has enough games behind it to mean something:
 - a map, once it's had **8 decided matches**
 
 A line under each table counts the rows that haven't reached it yet, such as `3 specs under 20 rounds`.
-`/pvph ask under on` lists them after the ranked rows, grayed, until you log out or reload.
 
-**WHERE I LOSE** names a map only where at least two maps have enough matches, and the one it names is
-a map you've lost more than you've won.
+**A card only names a row that answers its question.** **WORST COMP**, **WHAT BEATS ME** and **WHERE I
+LOSE** name a composition, spec, class or map you've lost to at least as often as you've beaten it, and
+**WHAT BEATS ME** and **WHERE I LOSE** also need it to have beaten you at least once. **BEST TEAMMATE**
+names a spec you've won more with than lost. **WHERE I LOSE** can name a map even when it's the only one
+with enough matches.
 
-**WHAT BEATS ME** and **WHERE I LOSE** only ever name a spec, a class or a map that has beaten you at
-least once. Where nothing has, they read `none yet`.
-
-**A card with nothing ranked yet** shows the row closest to the answer, faint, with how far it is from
-the bar, such as `7 decided, under 8`. A card with no row at all reads `none yet`.
+**Where nothing qualifies, the card shows a dash.** Rest the pointer on it to see how many rounds or
+matches a row needs to be ranked, such as `Comps met in 10 or more rounds are ranked`, and, where rows
+are ranked but none fits, a line saying so. The table under it still lists every ranked row.
 
 ## The answer table
+
+Each table is headed with what it ranks: **THE SPECS YOU MEET** for **WHAT BEATS ME**, **THE SPECS
+BESIDE YOU** for **BEST TEAMMATE**, **THE COMPS YOU MEET** for **WORST COMP**, **WHERE YOU PLAY** for
+**WHERE I LOSE**, and **EVERY MAP** on the Maps view.
 
 | Column | What it shows |
 | --- | --- |
@@ -80,8 +84,7 @@ the bar, such as `7 decided, under 8`. A card with no row at all reads `none yet
 **YOU WON** is your own win rate over those games, not that spec's.
 
 **Click a column heading to sort by it**, and click it again to turn the order around. Each question
-starts with its answer at the top. A sort lasts until you log out or reload. `/pvph ask sort` does the same from chat; see
-[Commands](Commands).
+starts with its answer at the top. A sort lasts until you log out or reload.
 
 ## The matches behind a row
 
@@ -91,7 +94,7 @@ Click a row to list the matches it was counted over, under the table, headed **M
 squares and the rounds you won, such as `4 of 6`, your rating change in color and your rating in its
 tier color. Click a match to open its window, and you stay on the
 question you asked. Click the row again to close the list. Changing the question, the tab or the time
-range closes it too. `/pvph ask open` and a row number does the same from chat, and bare closes it.
+range closes it too.
 
 ## The Maps view
 
