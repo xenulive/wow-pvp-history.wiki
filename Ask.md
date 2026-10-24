@@ -42,6 +42,7 @@ Which questions a tab shows:
 | Solo Shuffle, the arena tabs and **Skirmish** | All four. On **Skirmish**, **WORST COMP** ranks the teams you meet there |
 | The battleground and Blitz tabs | **WHAT BEATS ME**, **BEST TEAMMATE** and **WHERE I LOSE** |
 | **Shuffle Brawl** | **WHERE I LOSE** |
+| **Other** | All four, though only **WHERE I LOSE** fills: the other three stay empty there |
 | **Duel** | **WHAT BEATS ME**, ranking the classes you duel under **THE CLASSES YOU MEET**, and **WHERE I LOSE** |
 
 On Solo Shuffle a spec is counted on each side round by round. On every other tab it's counted once per
@@ -106,14 +107,15 @@ the cards: **MAP**, **DECIDED**, **W-L** and **YOU WON**, best first. A map with
 matches sorts after the others, grayed, and a map with no decided match at all has a dash for its rate.
 Click a heading to sort by it. While it's showing, **Maps** is the one control lit in that row. Click
 **Maps** again to go back to the cards. Your choice is remembered after a reload, and
-`/pvph show <tab> stats maps` opens it for the session. On **Duel**, **World PvP** and **Other**,
-**Maps** shows only where the tab holds two maps or more.
+`/pvph show <tab> stats maps` opens it for the session. On **Duel** and **Other**,
+**Maps** shows only where the tab holds two maps or more, and **World PvP** doesn't offer it.
 
 ![The Maps view on Solo Shuffle: each map with its decided matches, W-L and win rate, best first, over made-up matches](images/maps-view.png)
 
 ## The Builds view
 
-**Builds** lists each talent build you played on the tab in place of the cards, under **YOUR BUILDS**:
+**Builds** lists each talent build you played on the tab in place of the cards, under **YOUR BUILDS**,
+or **YOUR BUILDS, BY SPEC** where you played more than one spec there:
 **BUILD**, named by its saved loadout and hero tree with your PvP talent icons after it, from the newest
 match you played it in, then **MATCHES**, **W-L** and **YOU WON**, the build you played most first.
 Where the tab holds more than one of your specs, each build names its spec too. Two builds with the same
@@ -141,7 +143,7 @@ After a match that beats one of your bests for that spec, a line in chat names i
 ## When a question has nothing to say
 
 The table is empty and the note under it reads `none yet`. If an answer couldn't be worked out at all,
-it reads `this couldn't be read: try /reload`. `/pvph ask` says in chat why a question has nothing.
+it shows a dash. `/pvph ask` says in chat why a question has nothing.
 
 ## In chat
 

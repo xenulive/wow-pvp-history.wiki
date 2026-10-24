@@ -1,7 +1,8 @@
 # Commands
 
 Type `/pvph help` or `/pvph commands` in game to list these. `/pvphistory` and `/wowpvphistory` work
-the same as `/pvph`. A mistyped command suggests the nearest one.
+the same as `/pvph`. A mistyped command suggests the nearest one, and a word a command doesn't take,
+such as `/pvph players <name>`, is named in the reply and nothing is done.
 
 In the tables, `<id>` is a match number, `<name>` is a player's name, and anything in `[brackets]` is
 optional.
@@ -51,6 +52,7 @@ Most players only ever need these. Everything else on this page is optional.
 | `/pvph summary [format]` | Your win rate, rating, match length and counts |
 | `/pvph summary <format> <season>` | The same, for one season |
 | `/pvph comps [format] [row]` | The [compositions](Compositions) you've faced, hardest first. Add a row number to see the games behind it |
+| `/pvph comps pairs [format] [row]` | The enemy [healer pairs](Compositions#trios-and-pairs) you've faced, hardest first, and the window on **Pairs** for this session. `/pvph comps trios` goes back. Neither changes the switch's saved choice |
 | `/pvph ask [format]` | The four questions the [Ask](Ask) cards answer, over the time range you picked |
 | `/pvph bests [format]` | Your [bests](Ask#the-bests-view) for each spec on a tab: damage, healing, peak rating and MMR, and fastest win |
 | `/pvph search <text>` | Narrows the [match list](Match-History-Window#searching-and-filtering) to matches whose players, specs or map carry every comma-separated term. `-` or `!` in front of a term leaves it out. With no text, clears it |
@@ -157,14 +159,15 @@ otherwise.
 
 `/pvph debug sandbox` sets your history aside for the rest of the session and shows an empty one in its
 place, so you can fill it with made-up matches and players and look around. Your own history is
-untouched, and a `/reload` or a match starting puts it back. Restoring, importing and erasing are
-refused while the sandbox is up.
+untouched, and a `/reload`, a match starting, a finished duel or your first counted kill or death in
+World PvP puts it back. Restoring, importing, exporting and erasing are refused while the sandbox is up,
+and the made-up matches below are added only inside it.
 
 | Command | What it does |
 | --- | --- |
 | `/pvph debug sandbox` | Starts the sandbox |
-| `/pvph debug fixture [n]` | Adds made-up matches, so you can see the windows before you've played |
-| `/pvph debug fixture clear` | Shows what removing them would do. `confirm` removes them and keeps your notes |
+| `/pvph debug fixture [n]` | Inside the sandbox, adds made-up matches, so you can see the windows before you've played |
+| `/pvph debug fixture clear` | Inside the sandbox, shows what removing them would do, counting any made-up left-early entries. `confirm` removes them and keeps your notes |
 
 ## For developers
 
@@ -173,8 +176,8 @@ Commands for working on the addon or testing it are on their own page,
 
 ## Format words
 
-Commands that take a format use these words. A word you have no matches in is refused, and the reply
-names the formats you do have.
+Commands that take a format use these words. A word you have no matches in is refused, and
+`/pvph list` names the formats you do have.
 
 | Word | Format |
 | --- | --- |

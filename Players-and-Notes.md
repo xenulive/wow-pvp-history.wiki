@@ -181,5 +181,6 @@ A note, rep or tag written from chat shows at once in every window that has that
 
 `/pvph debug sandbox` lets you try the windows on made-up matches without touching your history: for
 the rest of that session the addon reads an empty history, and `/pvph debug fixture` fills it with
-made-up matches and players. A `/reload` or a match starting puts your own history back.
-Restoring, importing and erasing are refused while it's up. See [Commands](Commands#trying-the-windows-on-made-up-matches).
+made-up matches and players. A `/reload`, a match starting, a finished duel or your first counted kill
+or death in World PvP puts your own history back.
+Restoring, importing, exporting and erasing are refused while it's up. See [Commands](Commands#trying-the-windows-on-made-up-matches).

@@ -34,7 +34,7 @@ Across the top of the tab:
   oldest at the left:
   kills rising in green and deaths falling in red.
 - **KILLS PER DEATH**, with your best outing's kills, deaths and zone under it.
-- **TIME OUT**: how long you've spent out in hours and minutes, such as `1h 19m`, with the average
+- **TIME OUT**: how long you've been out in hours and minutes, such as `1h 19m`, with the average
   outing under it.
 - **LAST OUT**: when your newest outing was.
 

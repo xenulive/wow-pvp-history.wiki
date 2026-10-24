@@ -26,8 +26,9 @@ ones that change a setting hold it only until you log out or reload.
 | --- | --- |
 | `/pvph window menu <id\|last\|draw\|typed\|short> [open\|note\|roster\|print\|compare\|talents\|result <win\|loss\|draw>]` | Opens the [right-click menu](Match-History-Window#the-right-click-menu) on a match in the list, or runs one of its entries. `compare` picks the match or takes it out, as the **Compare** entry does |
 | `/pvph window menu close` | Closes an open right-click menu, as a click away from it does |
+| `/pvph compare box <id\|last [n]>` | Presses a match row's pick box, as a click on it does, a refused one included; `last n` is the `n`th newest row of the newest match's type |
 | `/pvph compare add last [n]` | Picks the newest match the list shows for [comparing](Match-History-Window#comparing-matches), after its search and filters, or the `n`th newest |
-| `/pvph compare` | Says how many matches are picked, their format, which one is the base, and each match number in the window's order |
+| `/pvph compare` | Says how many matches are picked, their format, which one is the base, each match number in the window's order, and how many picked, empty and faint boxes the list last drew |
 | `/pvph compare add <id>` | Picks a match |
 | `/pvph compare remove <id>` | Takes a picked match out |
 | `/pvph compare clear` | Takes every picked match out |
@@ -43,7 +44,7 @@ ones that change a setting hold it only until you log out or reload.
 | `/pvph fold <graph\|details> <open\|shut>` | Folds the graph or the **Details** lines until you log out or reload |
 | `/pvph overlay preview [format]` | Holds the bar up for this session, on one format if you name it. `preview off` takes it down, and `preview opacity <0-100>` tries a background |
 | `/pvph appearance game`, `dark` or `stored` | Tries a window appearance until you log out or reload. `stored` goes back to your setting |
-| `/pvph window hover [<id\|last>]` | Shows the [`Shift` tooltip](Match-History-Window#the-tooltip) on a match in the list. Bare, hides it |
+| `/pvph window hover [<id\|last\|left>]` | Shows the [`Shift` tooltip](Match-History-Window#the-tooltip) on a match in the list, or with `left` on the newest match left early. Bare, hides it |
 | `/pvph window dropdown [character\|scope\|result\|spec]` | Opens that dropdown's list: the character, the time range, the result or the spec. Bare, closes it |
 | `/pvph window tile [rate\|matches\|mmr\|length\|last]` | Shows the hover on one of the figure cards, which **Stats** draws in place of the strip only where the strip could not be read. Elsewhere it says the card isn't drawn. Bare, hides it |
 | `/pvph window grip [hover]` | Shows the history window's resize corner as it looks with the pointer over it. Bare, puts it back |

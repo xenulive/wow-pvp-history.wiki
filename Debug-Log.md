@@ -40,7 +40,8 @@ The log has four parts:
   backup, and the players list. It only appears while the log is on. `/pvph window store` opens the
   same panel.
 - **Debug detail on screen** (or `/pvph debug text on`) adds technical details to each match in the
-  history window. Turn it off with `/pvph debug text off`.
+  history window. Turn it off with `/pvph debug text off`. The switch shows only while the log is on;
+  the typed word works either way.
 
 ## Reporting a problem
 

@@ -12,7 +12,8 @@ straight to one match, type `/pvph show` and the match number.
 - Click a session to open it, then click a match to see everything about it in its own window.
 - The tabs pick which kind of match you see. The search box and the dropdowns beside it narrow the list
   further.
-- `Ctrl`-click up to four matches of one format to [compare them side by side](#comparing-matches).
+- Click the box at the left of a match row, or `Ctrl`-click the row, to pick up to four matches of one
+  format to [compare them side by side](#comparing-matches).
 - If the window ends up off the screen, type `/pvph window reset`.
 
 The rest of this page goes through every part of the window.
@@ -225,8 +226,8 @@ Right-click a match to get a menu of what you can do with it, without opening it
 - **Print in chat**
 - **Compare**, which picks the match for [comparing](#comparing-matches), or **Remove from compare**
   once it is picked. **Compare** is grayed where the match can't join the ones you picked, and resting
-  the pointer on it says why: `Holds Solo Shuffles` (or whichever format you picked) for a match of
-  another format, or `Four is the most` once four are picked.
+  the pointer on it says why: `Must be the same match type` for a match of another format, or
+  `Four is the most` once four are picked.
 - **Copy talents**, offered where the match saved the build you played, which opens the talent string
   ready to copy
 - **Enter result**, with **win**, **loss** and **draw** under it, offered only where the addon couldn't
@@ -296,7 +297,7 @@ to close it. A modified click puts that player into the match list's search inst
 
 The list narrows at once, and the history window comes up if it was hidden. Clicking the same term twice
 doesn't add it twice, and clicking it with the opposite key flips it. A player with no recorded spec
-adds nothing on `Ctrl`, and the click says so.
+adds nothing on `Ctrl`.
 
 ### Battlegrounds and arenas
 
@@ -326,7 +327,7 @@ goes to the bottom of their team whichever way it runs.
 A battleground, a 2v2, a 3v3 and a Skirmish open sorted by **DAMAGE**, and every other match by name. The order you pick holds for
 every match window you open until you log out or reload. `/pvph scoreboard sort` with `name`, `damage`,
 `healing`, `kb`, `dispels` or `objective`, and `up` or `down`, sets it from chat, and `/pvph scoreboard`
-alone says which order each table is in. A Solo Shuffle's table sorts the same way; see
+alone says which order each table is in. A Solo Shuffle's table sorts the same way, and keeps the order you pick after a reload and a logout; see
 [Solo Shuffle](Solo-Shuffle#the-round-table).
 
 **If one team was bots**, as in some practice modes, its heading says how many were bots. Their role is
@@ -384,13 +385,18 @@ leave the list up.
 
 You can set up to four matches of one format side by side.
 
-**Picking them.** Hold `Ctrl` and click a match in the list, or right-click it and choose **Compare**.
-A picked match shows a gold check box in a space of its own at the left of its row, before the spec
-icon, and while the pointer is over a row that can be picked, an empty box shows there. Nothing else in
-the row moves when a box shows. `Ctrl`-click a picked match again, or choose **Remove from
-compare**, to take it out. Once you've picked one, the others you pick have to be the same format, and
-four is the most. A match that can't join stays as it is when you `Ctrl`-click it, and its **Compare**
-entry is grayed with the reason.
+**Picking them.** Click the box at the left of a match row, hold `Ctrl` and click anywhere on the row,
+or right-click it and choose **Compare**. Before anything is picked, the empty box shows while the
+pointer is over a row that can be picked; clicking it picks the match and opens no match window. A
+picked match shows a gold check box in a space of its own at the left of its row, before the spec icon,
+and nothing else in the row moves when a box shows. Click the gold box again, `Ctrl`-click the row, or
+choose **Remove from compare**, to take it out.
+
+Once you've picked one, the others you pick have to be the same format, and four is the most. From the
+first pick, every match row shows its box: an empty one on each match that can join, and a faint one on
+each that can't. Resting the pointer on a faint box says why, `Must be the same match type` or `Four is
+the most`, and clicking it does nothing. Its **Compare** entry in the right-click menu is grayed with
+the same reason.
 
 While at least one match is picked, a bar under the list says how many and of which format, such as `1 Solo Shuffle picked` or
 `3 Solo Shuffles picked`, with

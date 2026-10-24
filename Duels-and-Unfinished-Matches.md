@@ -41,6 +41,9 @@ had been played, and whether it was rated. The game doesn't reveal the list of p
 finishes, so the addon can't save it. The format is saved where the addon could read it during the
 match. A short entry here is what every match left early looks like, not a sign of a problem.
 
+Clicking one keeps it on a single line. Hold `Shift` over it to see when it ended, when it opened and how
+long it ran, whether rating was at stake, the rounds played and the reason, if you set one.
+
 ### The Other tab
 
 ![The Other tab: the figures across the top, and a session holding a match left early with its Set a reason button](images/other-tab.png)

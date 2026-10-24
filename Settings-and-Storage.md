@@ -237,8 +237,9 @@ installing the addon again later brings everything back. To remove your history 
 
 ## Diagnostic
 
-**Diagnostic** is the dim word at the foot of the page list. Under **DIAGNOSTIC**: **Debug ring** and
-**Debug detail on screen**, then **Copy** on **The ring** and **Open** on **Read the state of the store**.
+**Diagnostic** is the dim word at the foot of the page list. Under **DIAGNOSTIC**: **Debug ring**, and while it's on,
+**Debug detail on screen**, **Copy** on **The ring** and **Open** on **Read the state of the store**. With the
+log off, **Copy** shows only while the log still holds entries.
 These are for reporting problems. See [Debug log](Debug-Log).
 
 ![The settings window on its Diagnostic section: Debug ring on, Debug detail on screen off, Copy on The ring and Open on Read the state of the store](images/settings-diagnostic.png)
