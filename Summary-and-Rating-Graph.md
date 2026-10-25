@@ -111,8 +111,8 @@ off the graph and out of the peak, and counted as skipped. Your saved match isn'
   chart.
 - **A table of every format**: what you **PLAYED**, how many you **WON**, your **RATING** now, the
   **SEASON** you started at and your peak in it, and your **LAST 20** results, oldest first.
-- **BY WEEK** and **WHEN YOU WIN**, by weekday and hour, in a window tall enough to hold them. When
-  only **BY WEEK** fits, it takes the whole width.
+- **BY WEEK**, then **WHEN YOU WIN** under it, by weekday and hour. When the page is taller than the
+  window, a scroll bar shows at its right, and the mouse wheel or the bar takes you down to the grid.
 
 ## Who was fought, on the Duel tab
 

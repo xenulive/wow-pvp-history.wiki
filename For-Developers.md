@@ -15,7 +15,7 @@ window's layout and on how much of each frame the addon takes.
 | `/pvph perf trace` | How long one debug log write takes; typed again after a switch, how many writes the switch made |
 | `/pvph repaint full` or `lean` | Whether switching between views skips work it doesn't need. `lean` is the normal way; bare prints how long the last switch took |
 | `/pvph window rect compare` or `menu` | Where the [Compare window](Match-History-Window#comparing-matches), or the open right-click menu on a match row, sits on screen, in pixels |
-| `/pvph compare rows` | Prints each row the Compare window draws: every match's value with its difference from the base, `(0)` where it equals the base, and which matches are best, then the rows left out |
+| `/pvph compare rows` | Prints each row the Compare window's **Figures** tab draws: every match's value with its difference from the base, `(0)` where it equals the base, and which matches are best, then the rows left out and the `SAME IN ALL` line. With the second tab open it also prints each match's rounds, each spec's row of the lobby table and the **shared with base** line |
 
 ## Driving the windows by typing
 
@@ -28,14 +28,16 @@ ones that change a setting hold it only until you log out or reload.
 | `/pvph window menu close` | Closes an open right-click menu, as a click away from it does |
 | `/pvph compare box <id\|last [n]>` | Presses a match row's pick box, as a click on it does, a refused one included; `last n` is the `n`th newest row of the newest match's type |
 | `/pvph compare add last [n]` | Picks the newest match the list shows for [comparing](Match-History-Window#comparing-matches), after its search and filters, or the `n`th newest |
-| `/pvph compare` | Says how many matches are picked, their format, which one is the base, each match number in the window's order, and how many picked, empty and faint boxes the list last drew |
+| `/pvph compare` | Says how many matches are picked, their format, which one is the base, each match number in the window's order, which tab the Compare window shows, and how many picked, empty and faint boxes the list last drew |
 | `/pvph compare add <id>` | Picks a match |
 | `/pvph compare remove <id>` | Takes a picked match out |
 | `/pvph compare clear` | Takes every picked match out |
 | `/pvph compare open` | Opens the Compare window. It needs two picked matches |
 | `/pvph compare base <id>` | Makes a picked match the base, the leftmost column |
+| `/pvph compare tab <figures\|rounds>` | Opens the Compare window's **Figures** tab, or with `rounds` its second tab, **Rounds and lobby** or **Lobby**. A duel or a World PvP outing has no second tab, and the word says so |
 | `/pvph compare close` | Closes the Compare window and keeps your picks |
 | `/pvph window scroll top` | Scrolls the match list back to the top |
+| `/pvph window scroll overview [top\|bottom]` | Moves the All tab's Stats page to its top or its bottom, or with no place prints where it is scrolled to. Off that page it says so and moves nothing |
 | `/pvph session [<n> <open\|shut>]` | Lists the sessions in the match list. With a number, counting from the newest, opens or folds that session until you log out or reload |
 | `/pvph ask sort <question> <met\|won\|default>` | Sorts one of the Ask tables, as clicking its heading does. The questions are `beats`, `where`, `worth` and `comp` |
 | `/pvph ask open [n]` | Opens row `n` of the lit card's table. With no number, closes it |
@@ -48,7 +50,7 @@ ones that change a setting hold it only until you log out or reload.
 | `/pvph window dropdown [character\|scope\|result\|spec]` | Opens that dropdown's list: the character, the time range, the result or the spec. Bare, closes it |
 | `/pvph window tile [rate\|matches\|mmr\|length\|last]` | Shows the hover on one of the figure cards, which **Stats** draws in place of the strip only where the strip could not be read. Elsewhere it says the card isn't drawn. Bare, hides it |
 | `/pvph window grip [hover]` | Shows the history window's resize corner as it looks with the pointer over it. Bare, puts it back |
-| `/pvph window round [n]` | Shows the hover over round `n` in your newest match window's [round table](Solo-Shuffle#the-round-table). Bare, hides it |
+| `/pvph window round [n]` | Shows the hover over round `n`'s card in your newest match window, as on the [Solo Shuffle](Solo-Shuffle#at-the-top) page. Bare, hides it |
 | `/pvph window click [players] <name> [shift\|ctrl\|alt\|shift-alt\|ctrl-alt]` | Clicks a player's name in your newest match window, or in the players window with `players`. A modifier [adds the name or spec to the search](Match-History-Window#one-match-in-its-own-window) instead |
 | `/pvph options find [words]` | Types into the settings' find box until you log out or reload. Bare, clears it |
 | `/pvph options slot <latest\|pinned>` | Chooses which copy the backup card reads, until you log out or reload |
@@ -64,7 +66,7 @@ These shape the made-up matches and show what the alerts would do with them.
 
 | Command | What it does |
 | --- | --- |
-| `/pvph debug fixture healer` | Makes the made-up Solo Shuffles from a healer's point of view. `damage` is the usual one |
+| `/pvph debug fixture healer` | Makes the made-up Solo Shuffles from a healer's seat, played by the second made-up character in Holy, since the first is a Demonology Warlock. `damage` is the usual one |
 | `/pvph debug fixture samespec` | Puts two players on the same spec in the made-up Solo Shuffles |
 | `/pvph debug fixture unrated` | Adds only made-up matches that move no rating |
 | `/pvph debug fixture winning` | Wins every round of the made-up Solo Shuffles |

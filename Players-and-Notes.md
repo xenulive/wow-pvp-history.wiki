@@ -47,56 +47,62 @@ You can also:
 ![The players window: the figures across the top, the list on the left and the selected player on the right, over made-up players](images/players-window.png)
 
 **Across the top** are your figures: **PLAYERS MET**, with how many encounters that was; **YOUR REP**,
-one bar split by how many players you've given each rep, with **Bad**, **Negative**, **Neutral**,
-**Positive** and **Strong** under it; **MET AGAIN**, how many you've met more than once; **NOTES**, how
-many players you've written on; and the players from your newest session, headed **TODAY** or
-**TONIGHT** for a session today. Click a step on the rep bar, or its name, to list only those players,
-and click it again to go back.
+one bar over everyone you've met, split by how many players you've given each rep, with the players you
+haven't rated as the gray rest, and a key under it of **Bad**, **Negative**, **Neutral**, **Positive**,
+**Strong** and **Not rated**, each with its count; **MET AGAIN**, how many you've met more than once;
+**NOTES**, how many players you've written on; and the players from your newest session, headed
+**TODAY** or **TONIGHT** for a session today. Click a part of the rep bar, or its name in the key, to
+list only those players, and click it again to go back. **Not rated** lists the players you haven't
+given a rep.
 
 **The list has one row per player.** Each row has a stripe in the color of the rep you gave them, their
 spec's icon, the name in their class color with the realm dimmed, their spec, a mark if you've written a
-note, and their first tag. **MET** says how many times you've met them, and **WITH** and **AGAINST** your
-record on each side, in your win or loss color, with `-` where there is none. They count only the rounds
-the game recorded, so a round you typed in yourself doesn't move them. You and the bots from
+note, and their first tag. **MET** says how many times you've met them, and **RECORD** your record with
+them, in your win or loss color: `1-0 with` for the games they were on your side, `1-0 vs` for the games
+they were against you, or both, such as `2-1 with, 0-1 vs`, with `-` where there is none. It counts only
+the rounds the game recorded, so a round you typed in yourself doesn't move it. You and the bots from
 practice modes aren't listed.
 
-**Click PLAYER, MET, WITH or AGAINST** to sort the whole list on that column, and click the same heading
-again to turn it around. The sorted heading is drawn in gold. **PLAYER** sorts A to Z, and **MET** is the
-same order as **Most met**. **WITH** and **AGAINST** put your best record on that side first, counting wins
-less losses over rounds and matches together. Players you never met on that side, and players whose
-games on that side all ended without a result, go to the bottom whichever way the column runs. A player
-you met only in a Solo Shuffle where no round settled still counts as met, and their WITH YOU and
-AGAINST YOU cards read `met, no round settled`. A sorted list is headed
-with its order, such as `Met most often`, `By name`, `Best with you` or `Worst against you`. Clicking
-**Recent**, **Most met** or **Rep** brings back their grouped lists. The order you pick holds until you log
-out or reload.
+**Click PLAYER, MET or RECORD** to sort the whole list on that column, and click the same heading again
+to turn it around. The sorted heading is drawn in gold. **PLAYER** sorts A to Z, and **MET** is the same
+order as **Most met**. **RECORD** puts your best record first, counting wins less losses over rounds and
+matches and over both sides together; `/pvph notes sort record` does the same from chat, and
+`/pvph notes sort with` or `/pvph notes sort against` sorts on one side alone. Players with no game
+behind their record, and players whose games all ended without a result, go to the bottom whichever way
+the column runs. A player you met only in a Solo Shuffle where no round settled still counts as met,
+and their WITH YOU and AGAINST YOU cards read `met, no round settled`. A sorted list is headed with its
+order, such as `Met most often`, `By name`, `Best record` or `Worst against you`. Clicking **Recent**,
+**Most met** or **Rep** brings back their grouped lists. The order you pick holds until you log out or
+reload.
 
-**Above the list**:
+**Above the list**, on one row, are a search box, which finds players by name, realm, spec, class, note
+or tag, and two filters: **Every format**, to list only the players you met in one format, and **With or
+against**, to list only the players you met on one side. Under them are the orders:
 
-- a search box, which finds players by name, realm, spec, class, note or tag
-- **Recent**, which groups the list under your newest session, then **This week** and **Earlier**;
-  **Most met**; and **Rep**, worst first with players you haven't rated last
-- **Every format**, to list only the players you met in one format
-- **With or against**, to list only the players you met on one side
+- **Recent**, which groups the list under your newest session, then **This week** and **Earlier**
+- **Most met**
+- **Rep**, worst first with players you haven't rated last
 
-A filter you picked shows as a chip you can remove. Opened on one match, the window shows **Show all**
+A rep you picked shows as a chip you can remove at the right end of that row. The list's scroll arrow
+sits under the column headings. Opened on one match, the window shows **Show all**
 to go back to everyone, and a box reading `tag this whole roster, Enter saves`: type a tag and press
 Enter to give it to everyone in that match. Each tag already on the roster shows beside it with how
 many players carry it, such as `duo 3  x`; click it to take that tag off all of them. If nothing is left, the window says why, such as
 `No listed player matches "zzz".`
 
 **Click a player to see them on the right.** A click picks the player and opens nothing; **Open
-window**, at the top right, opens their own window.
+window**, at the top right, opens their own window, which lists the matches you've played with them.
 
 `/pvph notes sort`, `rep`, `format`, `side` and `search` set the same controls from chat, until you log
 out or reload. See [Commands](Commands).
 
 ## One player
 
-The right side of the players window and each player's own window show the same parts:
+The right side of the players window and each player's own window show the same parts, and only the
+player's own window has the table of matches and the comments:
 
 - **Their name** in their class color, after their spec's icon, or a square in their class color where
-  no spec was saved, with their realm and spec.
+  no spec was saved, with their realm in gray beside it and their spec under it.
 - **Copy name** and **murlok.io** each open a small box holding the text, already selected: press Ctrl+C
   to copy it. The murlok.io one is the address of their page there, to paste into a browser.
 - **REP**: five steps, **Bad**, **Negative**, **Neutral**, **Positive** and **Strong**. Click one to set
@@ -111,20 +117,24 @@ The right side of the players window and each player's own window show the same 
 - The tag row: short labels like `healer` or `duo`. Type one in the box and press Enter, or click one of
   your most used tags, offered as `+ healer` and so on. Each tag the player has reads `healer  x`;
   click it to remove it.
-- A table of the matches you've played with them, with **MATCH**, **WHEN**, **WHERE**,
-  **SIDE**, **RESULT** and **CHANGE**. A Solo Shuffle's side is six small marks, filled for the rounds
-  they were with you. A line under the table counts the encounters not shown. Click one to open that
-  match's window, and click it again to close it.
+- In the player's own window, a table of the matches you've played with them, with **MATCH**, **WHEN**,
+  **WHERE**, **SIDE**, **RESULT** and **CHANGE**. A Solo Shuffle's side is six small marks, filled for the
+  rounds they were with you, and the column is headed **ROUNDS** where every match listed is a Solo
+  Shuffle, or **SIDE / ROUNDS** where the list mixes formats. A line under the table counts the
+  encounters not shown. Click one to open that match's window, and click it again to close it.
 
 ![A player's own window opened from a Solo Shuffle: the match's rounds across the top, the rep, the record cards, the note and tags, the encounter and the comments, over a made-up player](images/player-window.png)
 
-**A player's own window** also has **Comments**: a dated list, newest first. Type one in the box and
-press Enter or click **Add**. Each comment has an **x** that removes it. A player can hold fifty
-comments.
+**A player's own window** is titled **Player**, and it also has **COMMENTS**: the box to type one sits
+right under the heading, with the dated list under it, newest first. Type a comment and press Enter or
+click **Add**. Each comment shows its date, such as `Sat 24 Oct 07:01`, and has an **x** that removes
+it. A player can hold fifty comments.
 
-**Opened from a match**, a player's window starts with a strip for that match: its map and result, six
-round boxes marked **WITH** or **VS** on a Solo Shuffle, and your record with and against them in it.
-That match is highlighted among the encounters. **In Players** picks the player in the players window,
+**Opened from a match**, a player's window starts with a strip for that match: its map, its format and
+your result, and on a Solo Shuffle six round boxes marked **WITH** or **VS**. A Solo Shuffle reads by
+its result, such as `Solo Shuffle, you won 4 of 6`, `Solo Shuffle, you lost, won 2 of 6` or
+`Solo Shuffle, a draw, 3 of 6`. Your
+record with and against them is on the cards under it. That match is highlighted among the encounters. **In Players** picks the player in the players window,
 and clears any filter or search that would have hidden their row.
 
 Drag the grip in the bottom right corner of a player's own window to make it wider and taller. The extra
@@ -133,7 +143,9 @@ width goes to the **WHERE** column, and the next player window you open uses the
 without remembering it.
 
 Every way into one player opens their window: **Open window**, a name in a match's player list, a name
-link in chat, and the right-click menu. You can have several open at once. Clicking a player's name in
+link in chat, and the right-click menu. One opened from a match's player list opens beside that match
+window; any other opens where you last left a player's window, or in the middle of the screen the
+first time. You can have several open at once. Clicking a player's name in
 a match window a second time closes their window; a name link, a menu entry and `/pvph window player`
 bring it to the front instead. Escape closes them all. Closing the main window closes them too while
 **Close match and player windows with the main window** is on, as it is to start, on the **General** page

@@ -7,7 +7,8 @@ This page takes you from nothing to your first saved match. It takes about five 
 1. Close the game.
 2. On the [releases page](https://github.com/xenulive/wow-pvp-history/releases), download the zip under
    the newest release.
-3. Open your World of Warcraft folder, then `_retail_`, then `Interface`, then `AddOns`.
+3. Open your World of Warcraft folder, then `_retail_` (`_forever_` on the Forever client), then
+   `Interface`, then `AddOns`.
 4. Unzip the download into `AddOns`. The zip holds one folder, `WowPvpHistory`.
 
 Or install it through the CurseForge app from [its CurseForge page](https://www.curseforge.com/wow/addons/wow-pvp-history),
@@ -16,7 +17,8 @@ same zip and keep the addon up to date. Every full release is also on
 [its WoWInterface page](https://www.wowinterface.com/downloads/info27266-PVPHistory.html), as the same zip.
 
 **Check the folder before you start the game.** You should now have
-`_retail_\Interface\AddOns\WowPvpHistory`, and inside it a file called `WowPvpHistory.toc`. If that file
+`_retail_\Interface\AddOns\WowPvpHistory`, or `_forever_\Interface\AddOns\WowPvpHistory` on the Forever
+client, and inside it a file called `WowPvpHistory.toc`. If that file
 is one folder deeper, such as `AddOns\WowPvpHistory-0.68.21\WowPvpHistory`, move the inner
 `WowPvpHistory` folder up into `AddOns`. The game only looks one folder down.
 

@@ -75,7 +75,8 @@ page of the word after it, as in `/pvph options all storage`.
   on to start, which while on closes every match window and player window whenever you close the main
   window (`/pvph closeall on` and `/pvph closeall off` do the same); and **Reset all** on **Size and
   place of every window**, which puts every window the addon has back at its normal size and place,
-  puts any match windows back beside the match list, and puts the results bar back. **Game settings
+  puts any open match windows back in the middle of the screen, forgets where you left match and
+  player windows, and puts the results bar back. **Game settings
   panel** on the card's title row opens the addon's page in the game's own settings.
 
 Every card on **General** fits the window at its normal size, with nothing to scroll.
@@ -210,7 +211,7 @@ to do and needs a second click.
 
 ## Where your history is kept
 
-Your history isn't inside the addon's folder. The game keeps it in its `WTF` folder, inside `_retail_`:
+Your history isn't inside the addon's folder. The game keeps it in its `WTF` folder, inside `_retail_`, or `_forever_` on the Forever client:
 
 - `WTF\Account\<your account>\SavedVariables\WowPvpHistory.lua` holds your matches, players, notes and
   settings, shared by every character on the account.

@@ -78,8 +78,8 @@ Most players only ever need these. Everything else on this page is optional.
 | `/pvph untag <name> [tag ...]` | Removes tags. Leave out the tags to remove all of them |
 | `/pvph tags` | Every tag you've used, most used first, and how many players carry one |
 | `/pvph roster <id> tag <tag> [tag ...]` | Tags everyone from one match at once. `untag` and the tags removes them, and `untag confirm` removes every tag |
-| `/pvph notes sort <recent\|met\|rep\|player\|with\|against> [up\|down]` | Sorts the players list, as clicking a heading does, until you log out or reload. `up` or `down` sets the direction |
-| `/pvph notes rep <bad\|negative\|neutral\|positive\|strong\|none\|off>` | Lists only the players with one rep. `off` lists everyone again |
+| `/pvph notes sort <recent\|met\|rep\|player\|record\|with\|against> [up\|down]` | Sorts the players list, as clicking a heading does, until you log out or reload. `record` is the **RECORD** column's order, and `with` or `against` sorts on one side of it. `up` or `down` sets the direction |
+| `/pvph notes rep <bad\|negative\|neutral\|positive\|strong\|none\|off>` | Lists only the players with one rep, or with `none` the players you haven't rated, as **Not rated** does. `off` lists everyone again |
 | `/pvph notes format <format\|all>` | Lists only the players you met in one format |
 | `/pvph notes side <with\|against\|all>` | Lists only the players you met on one side |
 | `/pvph notes search [text]` | Searches the players list, as its search box does. With no text, clears it |

@@ -25,7 +25,7 @@ the [recent results bar](Match-History-Window#the-recent-results-bar).
 
 ## The World PvP tab
 
-![The World PvP tab: your kills and deaths over seven outings, the trend, KILLS PER DEATH, TIME OUT and LAST OUT, then this afternoon's session open on its three outings, over made-up outings](images/world-tab.png)
+![The World PvP tab: your kills and deaths over seven outings, the trend, KILLS PER DEATH, TIME OUT and LAST OUT, then an afternoon session open on its three outings, over made-up outings](images/world-tab.png)
 
 Across the top of the tab:
 
@@ -36,7 +36,7 @@ Across the top of the tab:
 - **KILLS PER DEATH**, with your best outing's kills, deaths and zone under it.
 - **TIME OUT**: how long you've been out in hours and minutes, such as `1h 19m`, with the average
   outing under it.
-- **LAST OUT**: when your newest outing was.
+- **LAST OUT**: the day of your newest outing, such as `Sat 24 Oct`.
 
 Under the strip, your outings are grouped into sessions as on every other tab. Each session's line shows
 its **TIME**, its **KILLS AND DEATHS** as a green mark for each kill and a red mark for each death with

@@ -62,7 +62,7 @@ Each tab shows how many matches it holds.
 The window opens on whichever tab you used last. Type `/pvph tab all` to have it always open on **All**,
 or `/pvph tab remember` to go back.
 
-![The Battleground Blitz tab: your rating, tier and season high, MATCHES, MMR GAP and WIN RATE, then yesterday afternoon's session open on five matches of 8 against 8, over made-up matches](images/blitz-tab.png)
+![The Battleground Blitz tab: your rating, tier and season high, MATCHES, MMR GAP and WIN RATE, then an afternoon session open on five matches of 8 against 8, over made-up matches](images/blitz-tab.png)
 
 ## Showing one character
 
@@ -104,7 +104,7 @@ the same strip.
   **MATCHES** with your average match length and your matchmaking rating where one was read, and
   **LAST PLAYED**.
 
-![The Skirmish tab: 2-2 and 50% at the left, a square for each match, MATCHES and LAST PLAYED at the right, then this afternoon's session with its four matches, over made-up matches](images/skirmish-tab.png)
+![The Skirmish tab: 2-2 and 50% at the left, a square for each match, MATCHES and LAST PLAYED at the right, then an afternoon session with its four matches, over made-up matches](images/skirmish-tab.png)
 
 A win rate reads green above 50%, red below and gray at exactly 50%. A drawn match is left out of both
 the count and the rate, and named apart, such as `66-47, 3 drawn`.
@@ -116,10 +116,10 @@ the count and the rate, and named apart, such as `66-47, 3 drawn`.
 Under the strip, your matches are grouped into sessions: matches played within an hour of each other
 belong to one session. Each session is one line under a fixed row of headings.
 
-- **SESSION** names when it was: `This afternoon`, `Tonight`, `Yesterday evening`, `Last night`, or an
-  older day with its part, such as `Thu 1 Oct, evening`. A second session in the same part of a day
-  reads `Earlier this afternoon`, or `Thu 1 Oct, earlier evening` on an older day. In a narrow window an
-  older day drops its weekday, such as `1 Oct, evening`, and keeps its part.
+- **SESSION** names the day and the part of it, such as `Sat 24 Oct, evening`. The parts are morning,
+  afternoon, evening and night, and a session after midnight counts as the night of the day before. A
+  second session in the same part of a day reads `Sat 24 Oct, earlier evening`. In a narrow window the
+  day drops its weekday, such as `24 Oct, evening`, and keeps its part.
 - **TIME** is when it started and ended. In a narrow window it moves under the session's name.
 - **On All**, a column for each rated format you played shows your closing rating in its tier color
   and the session's change, or the rating alone when it didn't move. A dot means you didn't play that format in the session. Rest the pointer
@@ -174,7 +174,7 @@ Each match is one line. Which columns show depends on the tab:
   Arena shows it on matches recorded from version 0.69.4, since the game gives no MMR for the players
   there and the team figure can only be read during the match.
 
-![The Arena (3v3) tab with yesterday morning's session open: each match's result, map, the three opponents' specs, length, change with its bar and rating, over made-up matches](images/arena3-tab.png)
+![The Arena (3v3) tab with a morning session open: each match's result, map, the three opponents' specs, length, change with its bar and rating, over made-up matches](images/arena3-tab.png)
 
 A Solo Shuffle you won three rounds of reads `3 of 6`. The **Skirmish** tab, and any tab where nothing
 moves a rating, has no **CHANGE** or **RATING** column.
@@ -250,23 +250,24 @@ shows. A duel, a World PvP outing and a match you left early have no tooltip.
 ## One match, in its own window
 
 Click a match to open it in a window of its own. Its title bar names the match number, the format, and
-the date and time it started.
+the date and time it started, such as `Sat 24 Oct 07:01`.
 
-![A Solo Shuffle match in its own window: the result and the ratings at the top, a card for each round, then the table of players and rounds, over made-up players](images/match-window.png)
+![A Solo Shuffle match in its own window: the result and the ratings at the top, a card for each round, then the table of players, over made-up players](images/match-window.png)
 
-**At the top**, the result is in large letters at the right: `WON`, `LOST` or `DRAW`, or on a Solo
-Shuffle the rounds, such as `WON 4 OF 6`, `LOST, WON 2 OF 6` or `DRAW 3 OF 6`. At the left is the map, and under it
-how long the match lasted and the spec you played.
+**At the top**, the result leads in large letters: `WON`, `LOST` or `DRAW`, or on a Solo Shuffle the
+rounds, such as `WON 4 OF 6`, `LOST, WON 2 OF 6` or `DRAW 3 OF 6`. The map is under it, with how long
+the match lasted and the spec you played.
 
-**On a rated match**, your rating going in, an arrow, your rating coming out and the change sit under
-the map: a Solo Shuffle you went into at 1716 and won 9 on reads `1716`, the arrow, `1725` and `+9`. At
-the right, a chip names the tier you ended in, in its color, with your matchmaking rating beside it,
-and the chip reads `reached` when the match took you into a new tier. Under them, a bar shows the tiers
-around you with marks at your rating before and after.
+**On a rated match**, your rating going in, an arrow, your rating coming out and the change sit beside
+the result: a Solo Shuffle you went into at 1716 and won 9 on reads `1716`, the arrow, `1725` and `+9`.
+At the right, a chip names the tier you ended in, in its color, with your matchmaking rating beside it,
+and the chip reads `reached` when the match took you into a new tier. In a narrow window your ratings
+give way before the result does. Under them, a bar shows the tiers around you with marks at your
+rating before and after.
 
 **BUILD**, on the line under that, names the talent loadout and hero tree you played, with an icon for
-each PvP talent; rest the pointer on an icon to see its name. **Copy talents** at the right of the line
-opens the talent string already selected: press Ctrl+C, then paste it into the game's talent import. A
+each PvP talent; rest the pointer on an icon to see its name. The **Copy talents** button at the right
+of the line opens the talent string already selected: press Ctrl+C, then paste it into the game's talent import. A
 match saved before the addon kept builds has no **BUILD** line, and a build with no saved loadout reads
 `No loadout name` in gray.
 
@@ -275,9 +276,8 @@ For a duel, the heading is your opponent. A World PvP outing's window is describ
 `Unfinished #L1` and so on, with what was saved and a box for a note; see
 [Duels and unfinished matches](Duels-and-Unfinished-Matches#matches-you-left-early).
 
-**Below that is everyone who played**. A Solo Shuffle shows one table of the players and the rounds,
-described on the [Solo Shuffle](Solo-Shuffle#the-round-table) page, and in the **Match the game**
-appearance a card for each round above it. A battleground, a 2v2, a 3v3 and a Skirmish draw their
+**Below that is everyone who played**. A Solo Shuffle shows one table of the players, described on the
+[Solo Shuffle](Solo-Shuffle#the-round-table) page, and a card for each round above it. Click a round's card to type a result the addon couldn't record. A battleground, a 2v2, a 3v3 and a Skirmish draw their
 teams as described [below](#battlegrounds-and-arenas). Every other match has one row each: the spec's
 icon, their name in their class color and realm, spec, role, damage (with a bar comparing it to the top
 damage in the match), healing, killing blows under **KB**, and under **DISP** how many dispels they cast,
@@ -364,9 +364,10 @@ until you log out or reload, without changing the size the next one opens at.
 
 ### Several at once
 
-You can have several match windows open. Each new one opens beside the match list, a step down from
-the one before, and stays attached to the list: drag the list and they come with it. Drag a match
-window and that one comes loose and stays where you put it.
+You can have several match windows open. A match window opens where you last left one, or in the
+middle of the screen the first time, and each new one opens a step down and to the right of the one
+before. Moving the main window leaves the match windows where they are. Drag a match window and the
+next one opens where you put it.
 
 **Clicking a match a second time closes its window**, however you opened it: its row in the list, a
 match listed under **Stats**, `/pvph show` and the match number, or a match in
@@ -408,37 +409,66 @@ and closes the Compare window.
 ### The Compare window
 
 The window's title names the matches, such as `Compare 3 Solo Shuffles`. Each match is a column, headed
-by a card with its match number, map and day, edged in your win or loss color. **The leftmost match is
-the base**, marked **BASE** on its card, and every other column is set against it. Rest the pointer on
-**BASE** to see what the `+N` figures mean.
+by a card edged in your win or loss color. Down its left the card shows the match number, the map and
+the day with the time, such as `Mon 19 Oct 08:35`. Down its right it shows **WON**, **LOST** or **DRAW** in
+large letters, then the score on a Solo Shuffle, such as `4-2`, and the rating change on a rated format.
+**The leftmost match is the base**, marked **BASE** on its card under a faint gold outline, and every
+other column is set against it. Rest the pointer on **BASE** to see what the `+N` figures mean.
 
 - **Drag a match's card to the left edge**, over the base card, to make it the base.
 - **Click the x at the top right of a card** to take that match out. The base has no x.
 
-The rows stand under three headings, and a row only shows where at least one match has a figure for it:
+Under the cards are two tabs: **Figures**, and **Rounds and lobby** on a Solo Shuffle or **Lobby** on
+any other match type. The open tab is gold and underlined. A duel and a World PvP outing have only the
+figures, with no tabs. The window opens on **Figures**, and switching tabs keeps its size.
+
+#### Figures
+
+The rows stand under two headings, and a row only shows where at least one match has a figure for it:
 
 - **RESULT**: **Rounds won** on a Solo Shuffle, then **Rating change**, **Rating after** and **MMR** on a
   rated format, and **Length**.
-- **YOU**: **Build**, then **Damage**, **Healing** and **Killing blows**, each objective you scored on
-  a battleground or Blitz, and on a Solo Shuffle **Swing**, the largest **SWING** in the match's
-  [round table](Solo-Shuffle#the-round-table), with that player's spec icon.
-- **LOBBY**: **Specs met**, an icon for each spec the other players were on, and **In common**, the
-  icons of those the base match also had. The base column reads `base` there.
+- **YOU**: **Build**, then **Damage**, **Healing** and **Killing blows**, and each objective you scored
+  on a battleground or Blitz.
 
-A duel and a World PvP outing have no **Damage**, **Healing**, **Killing blows** or **LOBBY** rows.
+A duel and a World PvP outing have no **Damage**, **Healing** or **Killing blows** rows. The base's
+column is faintly tinted.
 
 Beside each figure in a column other than the base, its difference from the base follows right after
-it, such as `4 of 6 +1`; a figure equal to the base's shows nothing after it. On the rows where higher is better (**Rounds won**, **Rating change**,
-**Damage**, **Healing**, **Killing blows** and each objective), the highest figure is drawn in gold,
-every one of them where two tie, and a difference reads green where it is higher and red where it is
-lower. **Rating after**, **MMR**, **Length** and **Swing** have no gold, and their differences are drawn
-gray. Two lengths are only compared where the addon started recording both at the same point in the
-match.
+it, such as `4 of 6 +1`; a figure equal to the base's shows nothing after it. On the rows where higher
+is better (**Rounds won**, **Rating change**, **Damage**, **Healing**, **Killing blows** and each
+objective), the difference sits on a small green chip where it is higher and a red one where it is
+lower, and the highest figure is gold with a gold edge on its left, every one of them where two tie.
+**Rating after**, **MMR** and **Length** have no gold, and their differences are gray with no chip. Two
+lengths are only compared where the addon started recording both at the same point in the match.
+
+**Build** and **Length** fold into one line under the last heading where every match reads the same,
+such as `SAME IN ALL 3  Length 10:00 · Build Arena`. A row where one match has no figure stays a row.
+
+#### Rounds and lobby, and Lobby
+
+On a Solo Shuffle each match has a line of six round cards, one per round: `R1` to `R6`, **W** or
+**L** in the win or loss color under a colored top edge, and the spec icons of the two players on your
+side that round. A round with no known winner shows a gray `-`.
+
+Under the rounds, a table lists every spec you met in any of the matches, the specs met in the most
+matches first, with a column for each match:
+
+- On a Solo Shuffle each cell is that spec's **SWING** in that match, your win rate with that spec less
+  your win rate against it, green where it is above nought and red where it is below. Rest the pointer
+  on **SWING** to see what it means. Where one match had two players of that spec, the cell shows the
+  one further from nought, and resting the pointer on it lists both. Under the table, **shared with
+  base** says how many of each match's specs the base match also met.
+- On any other match type each cell counts the players of that spec in that match. A battleground has
+  no **shared with base** line.
+
+A cell is blank where that match did not meet the spec. Past twelve specs the table scrolls with the
+mouse wheel.
 
 At the bottom, **Add a match** brings up the match list so you can pick another, and **Open each
 window** opens each picked match in its own window. Press Escape or click the window's close button to
-close it; your picks stay. The window is as tall as its rows. Drag its corner grip to resize it, and
-from then on it keeps the size you gave it.
+close it; your picks stay. The window is as tall as the taller of its two tabs. Drag its corner grip to
+resize it, and from then on it keeps the size you gave it.
 
 `/pvph compare` and the words after it do the same from chat; see [For developers](For-Developers).
 

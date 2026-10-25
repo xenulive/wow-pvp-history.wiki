@@ -5,15 +5,16 @@ long it took.
 
 ## At the top
 
-The result is in large letters at the right of the match's window: **WON 4 OF 6** in your win color,
+The result leads the top of the match's window in large letters: **WON 4 OF 6** in your win color,
 **LOST, WON 2 OF 6** in your loss color, or **DRAW 3 OF 6** in gray. This is the game's own count from
 the scoreboard. Where the rounds the addon recorded don't add up to six, it reads **RESULT NOT KNOWN**
 rather than guessing.
 
-In the **Match the game** appearance, a card for each round stands under the top of the window: the
-round, **WON** or **LOST**, and the six players, yours first. Where the round saved who was on your
-team, your side's MMR for that round stands at the right of your own name and the enemy side's at the
-right of the first enemy's name, each the average of the players on that side who had one.
+A card for each round stands under the top of the window, in either appearance: the
+round, **WON** or **LOST**, your side with you first, a **VS** line, then the other side. Where the
+round saved who was on your team, your side's MMR for that round stands at the right of your own name
+and the other side's at the right of the first enemy's name, such as `avg MMR 1750`, each the average
+of the players on that side who had one.
 
 Where the round table can't be drawn, the window shows **ROUND PACING** instead: a bar for each of
 **R1** to **R6** with how long that round took.
@@ -23,29 +24,29 @@ Where the round table can't be drawn, the window shows **ROUND PACING** instead:
 Below that is one table of everyone in the match, the other five players first and your own row last.
 Its first column is headed **ROSTER 6**.
 
-![A Solo Shuffle's table: a card per round, then each player's side in every round, your record with and against them, their figures, and your own row last, over made-up players](images/shuffle-rounds.png)
+![A Solo Shuffle's table: a card per round, then your record with and against each player, their figures, and your own row last, over made-up players](images/shuffle-rounds.png)
 
 | Column | What it shows |
 | --- | --- |
 | Name and **SPEC** | The player, with their spec's icon and their name in their class color |
-| **R1** to **R6**, under **ROUNDS** | A filled square where that player was on your side in the round, green if you won it and red if you lost it, and an empty square where they were against you |
-| **W-L**, under **WITH** | How you did in the rounds they were on your team |
-| **W-L**, under **VS** | How you did in the rounds they were on the other team |
+| **WITH** | How you did in the rounds they were on your team, such as `2-1` |
+| **VS** | How you did in the rounds they were on the other team |
 | **SWING** | The difference between the two: who you did best with |
 | **DAMAGE**, **WINS**, **KB** and **DISP** | Their damage, the rounds they won on the scoreboard, their killing blows and their dispels |
 
-A line under the table explains the three squares. The table starts sorted by **SWING**, and the note
-at the bottom right says how it's sorted. Click **SWING**, **DAMAGE**, **WINS**, **KB** or **DISP** to
+The round cards show who was on your side in each round, so the table has no column per round. The
+table starts sorted by **SWING**, and the line at the bottom right says how it's sorted. Click **SWING**, **DAMAGE**, **WINS**, **KB** or **DISP** to
 sort on that column, and click it again to turn it around. `/pvph scoreboard sort` with `swing`,
 `damage`, `wins`, `kb` or `dispels`, and `up` or `down`, sorts it from chat until you log out or
 reload. Two players on the same spec each keep their own row and their own figures.
 
-Your own row shows whether you won or lost each round, and your figures. A round with no known result
-is drawn as not known. `/pvph` and the match number prints the same match in chat, with each player's
-role and win rates as well.
+Your own row shows your figures, and each round card shows whether you won or lost that round. A round
+with no known result is drawn as not known. `/pvph` and the match number prints the same match in chat,
+round by round, with each player's role and win rates as well.
 
-Hover over a round to see how many dispels that player cast in it, under **DISPELS**. Round 6's figure is
-worked out from the match's totals, and `/pvph meter` with the match number marks it `(worked out)`.
+Rest the pointer on a round card to see how many dispels you cast in that round, under **DISPELS**.
+Round 6's figure is worked out from the match's totals, and `/pvph meter` with the match number marks it
+`(worked out)`.
 
 ## How the addon knows who won each round
 
@@ -62,9 +63,9 @@ totals alone.
 
 ## Filling in a missing round
 
-If a round has no result, you can fill it in yourself in your own row:
+If a round has no result, you can fill it in yourself on its round card:
 
-- **Left-click** the round to mark it won.
+- **Left-click** the round's card to mark it won.
 - **Right-click** to mark it lost.
 - **Click it again** to clear it.
 
@@ -73,7 +74,7 @@ A result you entered shows an asterisk, like **WON\***. Rounds the addon already
 The addon won't let you enter a result that can't be true given the scoreboard totals, and tells you in
 chat if you try. Sometimes entering one round settles several others.
 
-Results you enter show up in this match's table, but they don't change the headline (the game's own
+Results you enter show up on this match's round cards and in its table, but they don't change the headline (the game's own
 count) or your [compositions](Compositions), which only use results the addon recorded itself.
 
 ## Elsewhere
