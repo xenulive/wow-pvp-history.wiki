@@ -2,7 +2,9 @@
 
 Type `/pvph help` or `/pvph commands` in game to list these. `/pvphistory` and `/wowpvphistory` work
 the same as `/pvph`. A mistyped command suggests the nearest one, and a word a command doesn't take,
-such as `/pvph players <name>`, is named in the reply and nothing is done.
+such as `/pvph players <name>`, is named in the reply and nothing is done. A setting typed with a
+word after its value, such as `/pvph alert on off`, is refused the same way, and so is a number typed in
+hexadecimal or exponent form, such as `0x64` or `1e2`.
 
 In the tables, `<id>` is a match number, `<name>` is a player's name, and anything in `[brackets]` is
 optional.

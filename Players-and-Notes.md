@@ -112,7 +112,7 @@ player's own window has the table of matches and the comments:
   rounds and every
   other format counts matches, so a record covering both reads like `2-3 rds, 1-0`.
 - **NOTE**: type anything and press Enter to keep it. The box counts down what's left. Escape puts back
-  the note you had. A note you were typing for one player is cleared when you pick another, so it can
+  the note you had, and emptying the box and pressing Enter removes the note. A note you were typing for one player is cleared when you pick another, so it can
   never be saved on the wrong one.
 - The tag row: short labels like `healer` or `duo`. Type one in the box and press Enter, or click one of
   your most used tags, offered as `+ healer` and so on. Each tag the player has reads `healer  x`;

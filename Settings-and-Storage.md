@@ -203,7 +203,7 @@ list, your notes and your unfinished matches, and puts the settings back to thei
 It asks you to confirm first, and it keeps a copy before erasing: the **Pinned** copy under **BACK UP
 AND RESTORE**. The confirm window says what will happen to the pinned copy before you click **Erase all of it**, which
 then reads `Click again to erase`.
-Where an older pinned copy is larger, it's kept rather than overwritten, and the window says so. `/pvph restore pinned` followed by `confirm` brings the pinned copy
+Where an older pinned copy is larger, it's kept rather than overwritten, and the window says so. Where a recent backup is larger still, that backup becomes the pinned copy instead, so the largest copy you had is the one kept. `/pvph restore pinned` followed by `confirm` brings the pinned copy
 back, as long as your character's saved file hasn't been deleted.
 
 Restore, Import and Erase all replace or remove your whole history, so each one shows you what it's about

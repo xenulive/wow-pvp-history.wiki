@@ -336,7 +336,9 @@ left blank, because the game reports a made-up one for bots. Bot teams are never
 
 **At the bottom**, always in the same place, is a box for a note on the match, which reads
 `Note on this match, then Enter` until you type in it. A note you are part way through typing stays
-while the window redraws, and Escape puts back the note you had. Beside it, **Note this roster** opens
+while the window redraws, and Escape puts back the note you had. If you close the window without pressing
+Enter, what you typed is dropped and the window shows the saved note when you open it again. To remove a
+note, empty the box and press Enter. Beside it, **Note this roster** opens
 the [players window](Players-and-Notes) on everyone who played. On a duel it reads **Note this duel**,
 with the box reading `Note on this duel, then Enter`, and on a World PvP outing it reads
 **Note this outing** and puts the cursor in the box. If the addon couldn't record the result, the **win**, **loss** and **draw** buttons on the same
@@ -432,7 +434,8 @@ The rows stand under two headings, and a row only shows where at least one match
   on a battleground or Blitz.
 
 A duel and a World PvP outing have no **Damage**, **Healing** or **Killing blows** rows. The base's
-column is faintly tinted.
+column is faintly tinted. A match with no figure for a row, such as one where the game gave no rating,
+shows a dash there, and nothing is set against the base on that row.
 
 Beside each figure in a column other than the base, its difference from the base follows right after
 it, such as `4 of 6 +1`; a figure equal to the base's shows nothing after it. On the rows where higher
