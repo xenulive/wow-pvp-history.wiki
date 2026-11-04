@@ -7,6 +7,12 @@ Short answers to what people ask most. Each one links to the page with the full 
 No. Once it's installed, it records every match on its own, whether or not you ever open the window.
 See [Getting started](Getting-Started).
 
+## Can I stop it recording for a while?
+
+Yes, without turning the addon off. On the **Recording** page of the settings, **Pause an hour** stops
+it on every character for an hour, **Record on this character** stops it on one character, and
+**Record World PvP** stops World PvP alone. See [What's on each page](Settings-and-Storage#whats-on-each-page).
+
 ## Can other players see my notes or reps?
 
 No. Your notes, reps, tags and comments are only ever shown to you. The addon never sends anything to a
@@ -48,14 +54,15 @@ Each one has its own switch:
 | --- | --- |
 | A line in chat after every match | **Chat line after a match**, or `/pvph postgame off` |
 | The match window opening by itself after a match | **Open the match window**, or `/pvph aftermatch off` |
+| A card with the result rising after a match | **Result card after a match**, or `/pvph toast off` |
 | Names across your screen at the start of a match | `/pvph announce off` |
 | A line in chat when your group changes | `/pvph alert off` |
 | A mark and a chat line when someone you wrote about appears | **A mark on their nameplate**, or `/pvph sight off` |
 | The addon's lines on player tooltips | `/pvph tooltip off` |
 
-**A mark on their nameplate** is on the **Notes and players** page of the
-[settings](Settings-and-Storage), and the other named switches are on its **Alerts** page. See [Alerts](Alerts)
-for what each one does.
+**Chat line after a match**, **Open the match window** and **Result card after a match** are on the
+**After a match** page of the [settings](Settings-and-Storage), and **A mark on their nameplate** is on
+its **Notes and players** page. See [Alerts](Alerts) for what each one does.
 
 ## Why doesn't it show who killed whom, or interrupts?
 

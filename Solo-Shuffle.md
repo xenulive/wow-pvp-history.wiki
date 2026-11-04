@@ -11,9 +11,10 @@ the scoreboard. Where the rounds the addon recorded don't add up to six, it read
 rather than guessing.
 
 A card for each round stands under the top of the window, in either appearance: the
-round, **WON** or **LOST**, your side with you first, a **VS** line, then the other side. Where the
+round, **WON** or **LOST**, your side with you first, a **VS** line, then the other side. Each side's
+healer has a small cross after their name. Where the
 round saved who was on your team, your side's MMR for that round stands at the right of your own name
-and the other side's at the right of the first enemy's name, such as `avg MMR 1750`, each the average
+and the other side's at the right end of the **VS** line, such as `avg MMR 1750`, each the average
 of the players on that side who had one.
 
 Where the round table can't be drawn, the window shows **ROUND PACING** instead: a bar for each of
@@ -32,13 +33,15 @@ Its first column is headed **ROSTER 6**.
 | **WITH** | How you did in the rounds they were on your team, such as `2-1` |
 | **VS** | How you did in the rounds they were on the other team |
 | **SWING** | The difference between the two: who you did best with |
-| **DAMAGE**, **WINS**, **KB** and **DISP** | Their damage, the rounds they won on the scoreboard, their killing blows and their dispels |
+| **DAMAGE**, **WINS**, **KB**, **DISP** and **HONOR** | Their damage, the rounds they won on the scoreboard, their killing blows, their dispels and their honor level |
 
 The round cards show who was on your side in each round, so the table has no column per round. The
-table starts sorted by **SWING**, and the line at the bottom right says how it's sorted. Click **SWING**, **DAMAGE**, **WINS**, **KB** or **DISP** to
+table starts sorted by **SWING**, and the line at the bottom right says how it's sorted. Click **SWING**, **DAMAGE**, **WINS**, **KB**, **DISP** or **HONOR** to
 sort on that column, and click it again to turn it around. `/pvph scoreboard sort` with `swing`,
-`damage`, `wins`, `kb` or `dispels`, and `up` or `down`, sorts it from chat until you log out or
+`damage`, `wins`, `kb`, `dispels` or `honor`, and `up` or `down`, sorts it from chat until you log out or
 reload. Two players on the same spec each keep their own row and their own figures.
+
+A player you rated carries a stripe at the left of their row, in the color of your skill rating on them or of their attitude where it is one of the two lowest steps.
 
 Your own row shows your figures, and each round card shows whether you won or lost that round. A round
 with no known result is drawn as not known. `/pvph` and the match number prints the same match in chat,
@@ -78,6 +81,9 @@ Results you enter show up on this match's round cards and in its table, but they
 count) or your [compositions](Compositions), which only use results the addon recorded itself.
 
 ## Elsewhere
+
+During a Solo Shuffle a strip at the top of the screen counts the rounds as they end; see
+[In a Solo Shuffle](Alerts#in-a-solo-shuffle).
 
 - **Win rate**: a Solo Shuffle counts as a win if you won most of its rounds, and 3-3 is a draw, left
   out of the rate. See [Summary and rating graph](Summary-and-Rating-Graph).

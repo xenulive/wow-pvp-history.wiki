@@ -90,13 +90,17 @@ the same strip.
   Where the blocks don't all fit, the ones you are
   Unranked in give way first.
 - **On a rated tab**, one block shows your rating, its tier and your season high, with your peak
-  beside it where it is above your season high. Beside it, your newest 30 matches stand as bars above and below a
+  beside it where it is above your season high. Beside it stand **NEXT TIER**, how many points you are
+  below the next tier, and **STREAK**, your current run such as `W3` with your best run this season
+  under it. Then your newest 30 matches stand as bars above and below a
   center line, then **MATCHES** with your average match length, **MMR GAP** with how far your
   matchmaking rating is from your rating and your matchmaking rating under it, such as `MMR 1812`
-  (a dash over `no MMR read` where the game gave none), and at the right **WIN RATE**, or **ROUNDS WON** on Solo
+  (a dash over `no MMR read` where the game gave none), and, where you set a
+  [weekly goal](Settings-and-Storage#whats-on-each-page), **THIS WEEK'S GOAL** with the matches played
+  and won against it and the day it resets. At the right stands **WIN RATE**, or **ROUNDS WON** on Solo
   Shuffle with your rounds and your matches under it, such as `63-45 rounds, 9-6 matches`. In a narrow
-  window **MMR GAP** gives way first, then **MATCHES**. A bar is never narrower than 3 pixels, so
-  where they don't all fit the oldest are left out.
+  window the goal gives way first, then **MMR GAP**, **STREAK**, **NEXT TIER** and **MATCHES**. A bar is
+  never narrower than 3 pixels, so where they don't all fit the oldest are left out.
 - **On Duel and Other**, the strip has its own figures, described on
   [Duels and unfinished matches](Duels-and-Unfinished-Matches), and **World PvP**'s are described on
   [World PvP](World-PvP#the-world-pvp-tab).
@@ -150,6 +154,36 @@ under one row of headings, with **WHEN** saying the day.
 
 **A season line stands between two seasons**, so you can see where one ended.
 
+### Your session so far
+
+While your newest session is open and holds two or more matches, a card over the list sums it up
+under the day it ended, such as `TONIGHT` (`TODAY` before 5 in the afternoon): **RECORD**, **RATING** going in and coming out,
+**BEST WIN**, **WORST COMP MET** (a team you met at least twice in the session) and **PLAYED MOST
+WITH** (a player on your side in two or more of its matches). Fold the session and the card goes.
+BEST WIN and WORST COMP MET show the other team as spec icons, one per player, with each spec name
+beside its icon in full, in a short form, or not at all where the card has no room, never cut partway;
+hover either to list the specs by name. In a narrow window the last two
+give way first. It isn't drawn on **World PvP** or **Other**.
+`/pvph session recap` prints the same in chat, and `/pvph session recap 2v2` and the like pick a tab.
+
+### PARTNERS
+
+On **Arena (2v2)**, **Arena (3v3)**, **Arena** and **Skirmish**, a **PARTNERS** panel beside the
+list names the people you queued with, the one you played with most first: **WITH**, your record
+together under **W-L**, what those matches did to your rating under **RATING**, and **LAST**, the
+day you last played together. Ten show, with a count of the rest. Click a name to open that player.
+In a narrow window the panel gives way to the list. `/pvph partners` prints the same in chat, and
+`/pvph partners 3v3` and the like pick a tab.
+
+### Using the keys
+
+With the history list showing, the up and down arrows walk a gold outline down the list, over
+sessions and matches alike. **Enter** opens the match, or folds a session, and **Left** and
+**Right** fold and open the session the outline is in. **Page Up**, **Page Down**, **Home** and
+**End** jump. Every other key still reaches the game, so you can move with the window open. A line
+under the list shows the keys. In combat the keys go back to the game, and the line hides until
+the fight ends. While you are typing in the search box the keys type there.
+
 ### Each match
 
 Each match is one line. Which columns show depends on the tab:
@@ -182,6 +216,10 @@ moves a rating, has no **CHANGE** or **RATING** column.
 The columns spread across the whole width of the window. In a narrow window a long value, such as a
 long map name, is cut short; the column headings never are.
 
+**Dense rows**, on the **Appearance** page of the [settings](Settings-and-Storage), draws the rows two
+thirds as tall so more matches show at once, and **Large text** draws the words and figures in the lists
+one size larger.
+
 The time range you pick (see [Summary and rating graph](Summary-and-Rating-Graph)) also decides which
 matches the list shows. An empty list reads `No matches yet.` before you've played anything, and
 `No matches.` when the tab or the time range leaves nothing to show.
@@ -195,24 +233,36 @@ at the right, for the spec, the result and the time range, in that order.
 **The search box** narrows the list to the matches whose players, specs or map carry every term you
 type. Separate terms with commas. A spec is read together with its class, so `Frost Mage` finds a Frost
 Mage and not a Frost Death Knight. Start a term with `-` or `!` to leave out the matches that carry it.
-Accented letters and Cyrillic match whatever case you type them in. `/pvph search` and some text does
+Accented letters and Cyrillic match whatever case you type them in. Rest the pointer on the question
+mark just right of the box to see what the search takes. `/pvph search` and some text does
 the same from chat, and `/pvph search` alone clears it.
 
 **The spec dropdown** reads **All specs** until you pick one of the specs you played. It lists each
 spec you played on the tab you are on, with how many matches that is, the one you played most first.
 
-**The result dropdown** reads **All results** until you pick **Won**, **Lost** or **Even**. **Even**
-covers a match with no winner, such as a Solo Shuffle you won three rounds of six.
+**The result dropdown** reads **All results** until you pick **Won**, **Lost**, **Even** or **Starred**.
+**Even** covers a match with no winner, such as a Solo Shuffle you won three rounds of six, and
+**Starred** the matches you starred from the [right-click menu](#the-right-click-menu). In the search
+box, `*` finds starred matches and `-*` leaves them out, so `*, Frost Mage` finds your starred matches
+with a Frost Mage in them.
 
 **The time range dropdown** is the same one as on **Stats**: pick a range in either place and both
 follow. See [Choosing a time range](Summary-and-Rating-Graph#choosing-a-time-range).
 
-While a search, a spec or a result narrows the list, a count beside the search box says how many of
+While a search, a spec or a result narrows the list, a count beside the question mark says how many of
 the tab's matches are showing, such as `12 of 80 matches`. A filter that leaves nothing says so, such
 as `No won matches as Frost Mage.` The figures, the graph
-and **Stats** read the whole tab in the time range you picked. Your search and your spec and result
-choices last until you log out or reload, and aren't saved; the time range is saved.
-`/pvph filter result` with `all`, `won`, `lost` or `even`, and `/pvph filter spec` with a spec or `all`,
+and **Stats** read the whole tab in the time range you picked, unless you turn on the **figures follow**
+pill beside the count: while it's lit, they read only the matches your search and filters leave, and
+**Stats** names the filter in its heading. It's off to start, and `/pvph filter follow on` and
+`/pvph filter follow off` do the same. Where the search box would be squeezed under one name, as on a
+2v2 or 3v3 tab beside **PARTNERS**, the pill and then the count give way so the box stays whole.
+Your search and your spec and result
+choices are kept when you log out or reload. When they are still in force from before, the count says
+since when, such as `12 of 80 matches, kept since Thursday`; clear the box or pick **All** and it goes.
+Turn this off with **Remember the search and filters** on the **General** settings page, or
+`/pvph filter remember off`.
+`/pvph filter result` with `all`, `won`, `lost`, `even` or `starred`, and `/pvph filter spec` with a spec or `all`,
 set the dropdowns from chat, and `/pvph filter` alone prints both choices and the count.
 
 ### The right-click menu
@@ -221,6 +271,9 @@ Right-click a match to get a menu of what you can do with it, without opening it
 
 - **Open**, which reads **Close** while that match's window is up
 - **Write a note**, which opens the match's window with the cursor in its note box
+- **Star**, which puts a gold star at the left of the row so you can find the match again, and reads
+  **Unstar** on a starred match. `/pvph star` and a match number does the same, and `/pvph star` alone
+  lists your starred matches
 - **Note this roster**, or on a duel **Note this duel**, which opens the
   [players window](Players-and-Notes)
 - **Print in chat**
@@ -252,6 +305,11 @@ shows. A duel, a World PvP outing and a match you left early have no tooltip.
 Click a match to open it in a window of its own. Its title bar names the match number, the format, and
 the date and time it started, such as `Sat 24 Oct 07:01`.
 
+**The two arrows at the left of the title bar** step the window to the previous and next match of the
+same session, and so do **Page Up** and **Page Down** while the window is in front. The window keeps its
+place and size. An arrow is dim at the session's first or last match, and in combat the keys go back to
+the game.
+
 ![A Solo Shuffle match in its own window: the result and the ratings at the top, a card for each round, then the table of players, over made-up players](images/match-window.png)
 
 **At the top**, the result leads in large letters: `WON`, `LOST` or `DRAW`, or on a Solo Shuffle the
@@ -265,11 +323,24 @@ and the chip reads `reached` when the match took you into a new tier. In a narro
 give way before the result does. Under them, a bar shows the tiers around you with marks at your
 rating before and after.
 
-**BUILD**, on the line under that, names the talent loadout and hero tree you played, with an icon for
-each PvP talent; rest the pointer on an icon to see its name. The **Copy talents** button at the right
-of the line opens the talent string already selected: press Ctrl+C, then paste it into the game's talent import. A
-match saved before the addon kept builds has no **BUILD** line, and a build with no saved loadout reads
-`No loadout name` in gray.
+Under that, your build sits on a framed card of its own, its edge gold under **Match the game**. Its top
+line reads **BUILD**. Its second line names the talent loadout you played in larger type, then the hero
+tree in gray, then an icon for each PvP talent; rest the pointer on an icon to see its name. The
+**Copy talents** button sits at the right of that line and opens the talent string already selected:
+press Ctrl+C, then paste it into the game's talent import. **Load this build**, just left of it, puts
+that build on you in one click: if one of your loadouts already holds it, the game switches to that
+loadout; otherwise the build is saved as a loadout named **PvPHistory Build** and you switch to it, and a
+later click replaces that loadout rather than adding another. It works out of combat, on the spec the
+match was played on; rest the pointer on the button to see which spec that is. If every loadout slot is
+taken, delete one in the talent window first. A very long loadout name is cut short with an ellipsis
+before the buttons. A match saved before the
+addon kept builds has no build card, and a build with no saved loadout reads `No loadout name` in gray.
+
+**YOUR LINE**, a band between the ratings and the build card, ranks your own figures in the lobby: your **DAMAGE**, or
+your **HEALING** as a healer, with your place such as `2nd of 6`; your share of your side under **OF
+YOUR SIDE** (**OF THE LOBBY** where the match had no sides); your **KILLING BLOWS** with their place;
+and your **HONOR LEVEL**. A figure the match didn't save reads `-`. A duel and a World PvP outing have no
+band. `/pvph` and the match number prints the same line in chat.
 
 For a duel, the heading is your opponent. A World PvP outing's window is described on
 [World PvP](World-PvP#one-outing-in-its-own-window). A match you left early opens a window titled
@@ -281,8 +352,10 @@ For a duel, the heading is your opponent. A World PvP outing's window is describ
 teams as described [below](#battlegrounds-and-arenas). Every other match has one row each: the spec's
 icon, their name in their class color and realm, spec, role, damage (with a bar comparing it to the top
 damage in the match), healing, killing blows under **KB**, and under **DISP** how many dispels they cast,
-as the game's own damage meter counted them. **Your team is always listed first.** Your own row is
-marked `YOU`, and your group's leader `LEAD`.
+as the game's own damage meter counted them, and under **HONOR** their honor level, or a dash where
+the match didn't save one. **Your team is always listed first.** Your own row is marked `YOU`, and your
+group's leader `LEAD`. A player you rated carries a stripe at the left of their
+row, in the color of your skill rating on them or of their attitude where it is one of the two lowest steps, in every match's table.
 
 A dash under **DISP** means there is no figure for that player, which is every player in a match saved
 before version 0.13.0. A duel has no **DISP** column. `/pvph meter` and a match number prints the same
@@ -310,13 +383,13 @@ one. A rated arena match recorded from version 0.69.4 shows these cards too, car
 **In a battleground, a 2v2, a 3v3 or a Skirmish**, each team's heading in the roster carries its damage
 and healing totals, its MMR where the game gave one, and **WON** or **LOST**. Every player's row has a spec icon, their name in their
 class color, an edge in their team's color, their own objective figures in a battleground, their
-damage and their healing each with a bar in their team's color, **KB** and **DISP**. Under the table, a
+damage and their healing each with a bar in their team's color, **KB**, **DISP** and **HONOR**. Under the table, a
 legend shows your team's color and theirs, and a line at the right says which order the roster is in,
 such as `sorted by DAMAGE in each team, high to low`. A practice bot's row stays dim and has no icon.
 
 ### Sorting the players
 
-Click **DAMAGE**, **HEALING**, **KB** or **DISP** over the roster, or an objective column such as
+Click **DAMAGE**, **HEALING**, **KB**, **DISP** or **HONOR** over the roster, or an objective column such as
 **CAPS** where the map has one, to sort each team on it, highest first. Click the same heading again to
 turn it around. Click the heading over the names to sort by name, and again to turn that around. The
 sorted heading is drawn in gold.
@@ -326,7 +399,7 @@ goes to the bottom of their team whichever way it runs.
 
 A battleground, a 2v2, a 3v3 and a Skirmish open sorted by **DAMAGE**, and every other match by name. The order you pick holds for
 every match window you open until you log out or reload. `/pvph scoreboard sort` with `name`, `damage`,
-`healing`, `kb`, `dispels` or `objective`, and `up` or `down`, sets it from chat, and `/pvph scoreboard`
+`healing`, `kb`, `honor`, `dispels` or `objective`, and `up` or `down`, sets it from chat, and `/pvph scoreboard`
 alone says which order each table is in. A Solo Shuffle's table sorts the same way, and keeps the order you pick after a reload and a logout; see
 [Solo Shuffle](Solo-Shuffle#the-round-table).
 
@@ -348,11 +421,13 @@ Typing `/pvph` followed by a match number prints the same match in chat.
 
 ### After a match
 
-When you leave a match the addon has just saved, its window opens by itself once you are out of the
-instance and out of combat. A duel, a match you left early and a match that wasn't saved open nothing. If
+When you leave a match the addon has just saved, its window opens by itself once the loading screen has
+cleared and you are out of combat. A duel, a match you left early and a match that wasn't saved open nothing. If
 two matches were saved before you got out, only the newer one opens. Turn it off with **Open the match
-window** in the [settings](Settings-and-Storage), or `/pvph aftermatch off`; `/pvph aftermatch`
-alone says whether it's on and whether a match is waiting.
+window** on the **After a match** page of the [settings](Settings-and-Storage), or
+`/pvph aftermatch off`; `/pvph aftermatch` alone says whether it's on and whether a match is waiting.
+For a lighter reminder, the [result card](Alerts#after-a-match) rises for a few seconds and opens the
+match when you click it.
 
 ### Making a match window bigger
 
@@ -452,7 +527,8 @@ such as `SAME IN ALL 3  Length 10:00 · Build Arena`. A row where one match has 
 
 On a Solo Shuffle each match has a line of six round cards, one per round: `R1` to `R6`, **W** or
 **L** in the win or loss color under a colored top edge, and the spec icons of the two players on your
-side that round. A round with no known winner shows a gray `-`.
+side that round. A round with no known winner shows a gray `-`, and a round you typed shows an asterisk after its letter,
+such as **W\***.
 
 Under the rounds, a table lists every spec you met in any of the matches, the specs met in the most
 matches first, with a column for each match:
@@ -506,8 +582,12 @@ that is a square for each match of that format, newest at the left, in your win 
 or gray, marked `W`, `L` or `D`, or on Solo Shuffle with the rounds you won. With no matches saved yet it
 reads `No matches yet.`. A World PvP outing never becomes the bar's format, since it has no result.
 
+**Second format**, under **Show the newest results**, adds a second row under the first when you played
+another format today, with its rating, today's change and its newest results. `/pvph overlay two on`
+and `/pvph overlay two off` do the same.
+
 Hover a square to see that match's date, length, season and rating change, click it to open or close
-the match's window, and drag the bar to move it. **Reset all** on the **Size and place of every window**
+the match's window, and drag the bar to move it. **Reset all** on the **Place of every announcement**
 row of the settings puts it back. The settings also let you pick how many matches it shows (4 to 10, under **Matches shown**), how
 dark its background is (**Background**), and whether it hides in combat (**Hide in combat**, on by
 default).
@@ -524,12 +604,13 @@ the pointer turns into the resize arrows over it, and it lights up under the poi
 hold it, in the window's text color under **Dark panel** and the game's blue under **Match the game**. The window gets wider and narrower as well as taller and shorter, and everything
 in it spreads to the new width.
 
-The window won't shrink past the point where things would start to overlap, and a saved size bigger
-than your screen is fitted inside it.
+The window won't shrink past the point where things would start to overlap, 907 wide, and a saved size bigger than your screen is fitted inside it.
 
 If the window ends up somewhere you can't reach, type `/pvph window reset`, or click **Reset all** on
 **Size and place of every window** on the **General** page of the [settings](Settings-and-Storage). Either
-one puts every window and the recent results bar back in its place.
+one puts every window back in its place. The recent results bar, the round tally, the result card and
+the roster banner have their own **Reset all** on **Place of every announcement**, or
+`/pvph window reset announcements`.
 
 ## Using it alongside the game's windows
 

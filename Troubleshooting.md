@@ -135,4 +135,6 @@ text in your report. Closing and opening the window again usually draws it.
 ## Running out of room
 
 `/pvph size` shows how much space your history uses and how much is left before the game can't load the
-file. If it's getting full, export a copy (see [Settings and storage](Settings-and-Storage)).
+file. If it's getting full, export a copy (see [Settings and storage](Settings-and-Storage)). Past 90%,
+the **MAKE ROOM** card on the **Data and backups** page moves your older seasons into a text copy; see
+[How much room is left](Settings-and-Storage#how-much-room-is-left).

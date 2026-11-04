@@ -44,7 +44,9 @@ gold. Click **RDS**, **GAMES** or **WON** to sort on it.
 
 Click a row to see the games behind it under that row, under **MET IN**: a grid of **MATCH**,
 **YOUR SIDE** and **RESULT**, with a **ROUND** column where the games have rounds, **WON** in green and
-**LOST** in red, each line opening its match window. A second click on the row puts the list away. In
+**LOST** in red, each line opening its match window. Under an enemy pair, **YOUR SIDE** and **ENEMY COMP**
+draw each spec's full name where they fit, short names where they don't, and icons alone where even those
+don't, the same on every line; hover a line of icons to read the specs. A second click on the row puts the list away. In
 Solo Shuffle each line names the round and the specs of the two players who were on your team, which tells you whether it's the composition beating you or a
 particular partner you keep losing with. Clicking a row never narrows the
 [match list](Match-History-Window#the-match-list).

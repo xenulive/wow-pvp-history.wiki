@@ -35,7 +35,8 @@ The words these pages use, in plain terms. Most are the game's own.
 | --- | --- |
 | Spec | A class's specialization, such as Frost Mage or Holy Paladin. |
 | Comp | Short for team composition: the specs on one team, such as two damage dealers and a healer. |
-| Rep | The rating you give a player yourself, from **Bad** to **Strong**. Only you see it. |
+| Skill | The rating you give a player for how well they play, from **Weak** to **Strong**. Only you see it. |
+| Attitude | The rating you give a player for how they behave, from **Toxic** to **Great**. Only you see it. |
 | Tag | A short label you put on a player, such as `healer` or `duo`. |
 | Note | Anything you write about a player or a match. Only you see it. |
 

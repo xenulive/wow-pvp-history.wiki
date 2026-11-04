@@ -43,10 +43,10 @@ ones that change a setting hold it only until you log out or reload.
 | `/pvph ask open [n]` | Opens row `n` of the lit card's table. With no number, closes it |
 | `/pvph ask under <on\|off>` | Lists the rows that haven't reached the bar after the ranked ones, until you log out or reload |
 | `/pvph ask specs <on\|off>` | Shows the [spec table](Specs) in place of the cards, until you log out or reload. `/pvph ask specs sort` with `spec`, `rounds-against`, `wl-against`, `won-against`, `rounds-with`, `wl-with`, `won-with` or `default` sorts it |
-| `/pvph fold <graph\|details> <open\|shut>` | Folds the graph or the **Details** lines until you log out or reload |
+| `/pvph fold <graph\|details> <open\|shut>` | Folds the graph or the **Details** lines until you log out or reload. A click on a tab or on **Stats** ends a graph fold typed this way |
 | `/pvph overlay preview [format]` | Holds the bar up for this session, on one format if you name it. `preview off` takes it down, and `preview opacity <0-100>` tries a background |
 | `/pvph appearance game`, `dark` or `stored` | Tries a window appearance until you log out or reload. `stored` goes back to your setting |
-| `/pvph window hover [<id\|last\|left>]` | Shows the [`Shift` tooltip](Match-History-Window#the-tooltip) on a match in the list, or with `left` on the newest match left early. Bare, hides it |
+| `/pvph window hover [<id\|last\|draw\|typed\|short\|left>]` | Shows the [`Shift` tooltip](Match-History-Window#the-tooltip) on a match in the list. `draw`, `typed` and `short` pick the newest match that is a draw, carries a result you typed, or is a Solo Shuffle with fewer than six rounds; `left` picks the newest match left early. Bare, hides it |
 | `/pvph window dropdown [character\|scope\|result\|spec]` | Opens that dropdown's list: the character, the time range, the result or the spec. Bare, closes it |
 | `/pvph window tile [rate\|matches\|mmr\|length\|last]` | Shows the hover on one of the figure cards, which **Stats** draws in place of the strip only where the strip could not be read. Elsewhere it says the card isn't drawn. Bare, hides it |
 | `/pvph window grip [hover]` | Shows the history window's resize corner as it looks with the pointer over it. Bare, puts it back |
@@ -74,6 +74,7 @@ These shape the made-up matches and show what the alerts would do with them.
 | `/pvph debug tooltip [name]` | In the sandbox, shows that player's tooltip lines. Bare, hides them |
 | `/pvph debug group <name> [name ...]` | In the sandbox, prints the group alert as if those players had joined |
 | `/pvph debug gates <id\|last>` | In the sandbox, prints the line for your side at the start of that match |
+| `/pvph debug ceiling <n\|clear>` | In the sandbox, measures the room against `n` values instead of the file's limit, so the **MAKE ROOM** card can be tried. `clear` goes back to the file's limit |
 
 Outside the sandbox, `/pvph debug fixture` works only while the [debug log](Debug-Log) is on, and adds
 the made-up matches to your own history.

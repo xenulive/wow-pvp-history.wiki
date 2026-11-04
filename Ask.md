@@ -105,6 +105,8 @@ The row of controls on **Stats** keeps one order on every tab: **Graph**, **Spec
 **Maps** lists every map you've played on the tab in place of
 the cards: **MAP**, **DECIDED**, **W-L** and **YOU WON**, best first. A map with fewer than 8 decided
 matches sorts after the others, grayed, and a map with no decided match at all has a dash for its rate.
+The note under the table names the order shown: best first, then the rest most played first, or most
+played first alone when no map has 8 decided matches.
 Click a heading to sort by it. While it's showing, **Maps** is the one control lit in that row. Click
 **Maps** again to go back to the cards. Your choice is remembered after a reload, and
 `/pvph show <tab> stats maps` opens it for the session. On **Duel** and **Other**,
@@ -121,9 +123,23 @@ match you played it in, then **MATCHES**, **W-L** and **YOU WON**, the build you
 Where the tab holds more than one of your specs, each build names its spec too. Two builds with the same
 loadout name and hero tree are numbered, the second reading such as `Arena 2, Herald of the Sun`. A build
 with no saved loadout reads `No loadout name` in gray. Click a build to list the matches you played it in, under
-**PLAYED WITH**, and click a match to open its window. Matches saved before the addon kept builds are
-counted in one line under the table. Click **Builds** again to go back to the cards, and
+**PLAYED WITH**, across the whole width of the view, and click a match to open its window. Each build
+row is as tall as a row of the match list. Matches saved before the addon kept builds, and
+matches whose build did not read, are counted in one line under the table, as `from before builds were
+saved` and `whose build did not read`. A tab where no build could be read shows that line where it would
+otherwise say `no matches here yet`. Click **Builds** again to go back to the cards, and
 `/pvph show <tab> stats builds` opens it for the session. **Duel** and **World PvP** don't offer it.
+
+**The same builds open over the game's talent window.** Open it (N) on the **Talents** tab and click the
+**PvPHistory Builds** button, which stands on the same row as Raider.IO's Talent Builds button when you have it.
+A window in the game's own look opens over the middle of the talent window, listing the builds you played on the spec you are on: each
+build's share of your matches on that spec, such as `71% (24)`, its win rate and wins and losses, the
+rating it gained or lost, and your PvP talent icons. A star and **Recommended** mark the build with the best
+win rate among those with at least 10 matches won or lost, **Active** marks the one you have on, and
+**Load** loads a build so you can press **Apply Changes**. Pick the bracket and the season at the window's
+top; both reset when you log out. Drag the window by its title bar; it centers again each time it opens.
+Escape or the close button shuts it and leaves the talent window open, though in combat Escape closes both. The button opens it again. The window keeps the game's look under
+either appearance setting. `/pvph builds` prints what the window shows.
 
 ## The Bests view
 

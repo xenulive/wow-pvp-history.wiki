@@ -29,8 +29,10 @@ On the character select screen, click **AddOns**. **PvPHistory** should be in th
 **PvP** heading, with its box ticked. If it isn't there, go back to the check in step 1.
 
 
-Log in. There's nothing to set up: the addon starts recording on its own. To be sure it loaded, type
-`/pvph status` in chat. It answers with the version.
+Log in. There's nothing to set up: the addon starts recording on its own. The first time, a card titled
+**PvPHistory is recording** says so. **Show me a sample** fills the window with made-up matches to look
+around, until a `/reload` or your next match, and **Close** puts the card away. It shows only once. To be
+sure the addon loaded, type `/pvph status` in chat. It answers with the version.
 
 ## 3. Play a match
 
@@ -42,7 +44,8 @@ the addon reading the scoreboard. It turns to `Saved` and then lets go, and you 
 
 When you're back out of the instance:
 
-- a line in chat says the match was recorded, with a link under it to open the match
+- a line in chat says the match was recorded, with links under it to open the match and rate its players
+- a card with the result rises for a few seconds; click it to open the match
 - the match opens in its own window by itself
 
 

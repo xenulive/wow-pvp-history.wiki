@@ -18,7 +18,7 @@ The figures and the rating graph are at the top of the **Stats** tab, for the fo
 under [Your standing, above the list](Match-History-Window#your-standing-above-the-list): your rating,
 tier, season high and peak on a rated tab, a block for each rated format on **All**, and on the right
 **WIN RATE**, or **ROUNDS WON** on Solo Shuffle, with **MATCHES** and **MMR GAP** or **LAST PLAYED**
-beside it. **World PvP**'s strip has your kills and deaths; see
+beside it. A rated tab adds **NEXT TIER**, **STREAK** and, where you set one, your weekly goal. **World PvP**'s strip has your kills and deaths; see
 [World PvP](World-PvP#the-world-pvp-tab).
 
 Every rating you see for yourself takes the color of the tier its own number falls in, so a climb
@@ -41,7 +41,25 @@ each side in battlegrounds, and, on tabs with rounds, the share of rounds you wo
 the matches you left early, which none of the figures include. The last one can be
 quite different from the win rate: winning about half your rounds but only a quarter of your Solo
 Shuffles means you're often going 3-3. Click **Details** again to close it. On a tab where it's the
-only view, such as **Duel**, the lines show open and there's no **Details** button.
+only view, such as **Duel**, the lines show open and there's no **Details** button. With the graph open
+beside **Details**, the lines past the fourth scroll inside their block with the mouse wheel, so the
+graph keeps its height.
+
+**Details** also adds, where there are enough matches behind them:
+
+- **ROUNDS BY POSITION**, on Solo Shuffle: your win rate and record in each round, `R1` to `R6`.
+- **HEALERS IN THE LOBBY**, on rated Solo Shuffle: your record in lobbies with two healers, one, or none.
+- **HOW LONG**: how long your wins and your losses last, and whether you tend to win fast and lose
+  long, or the other way around.
+- **AGAINST LAST SEASON**, on a rated tab: your rating after this many matches this season, set
+  against where you stood after the same number last season.
+
+A line with too few matches behind it reads `-`.
+
+**The figures follow pill**, in the row of controls, makes the strip, the graph and **Stats** read only
+the matches your search and filters on **History** leave, and the heading names the filter. It's off to
+start, and the same pill stands beside the count on **History**; see
+[Searching and filtering](Match-History-Window#searching-and-filtering).
 
 ## Choosing a time range
 
@@ -83,14 +101,24 @@ under it takes its room.
 **Graph**, in the row of controls, folds it away to a single line. The line is headed by what shows
 under it, such as **SPECS**, **MAPS**, **DETAILS** or the lit card's name, and its dates are the range
 picked in the range menu, up to today. Click it again to bring the graph back. Your choice is
-remembered.
+remembered, and only that click folds it: every time you open **Stats** the graph is drawn open unless
+you folded it.
 
 **If the window is short**, the graph keeps its shape and drops the numbers along its side rather than
 squeezing them.
 
 **Your matchmaking rating is drawn as a gray second line**, labeled **MMR**, wherever it differs from
 your rating and enough of your matches in a row recorded one. Where too few in a row did, there's no
-second line, because it would join matches that weren't next to each other.
+second line, because it would join matches that weren't next to each other. The **MMR line** pill, in
+the row of controls, turns it off and on, as does **MMR line on the graph** on the **Appearance** page
+of the [settings](Settings-and-Storage). `/pvph graph mmr on` and `/pvph graph mmr off` do the same.
+
+**Pick an ended season** in the time range on a rated tab and a **YOUR SEASON** card stands above the graph: your
+matches, record and win rate, your rating from start to end with its peak, your longest streak, the
+player you met most, your best and worst comp, and when you win most. **Copy as text** opens it in a
+box ready to copy. The graph stays open under the card; where the window is short, the **Details** lines
+fold to make room. `/pvph season card` and the season number, then a [format word](Commands#format-words)
+if you like, prints the same in chat.
 
 **A rating that looks wrong is left off.** If a match's rating is more than 1,000 away from where the
 previous match ended, it's almost certainly a bad reading from the game, not a real result. It's left
