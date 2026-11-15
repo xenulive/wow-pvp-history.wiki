@@ -87,6 +87,10 @@ the same strip.
 - **On All**, each rated format you've played gets a block: its name, your rating in the color of
   your PvP tier, the change from your newest session beside it (nothing when it didn't move), and the tier's name under it. **WIN
   RATE** stands at the right, with your wins and losses under it, then your average match length.
+  World PvP outings are counted apart from matches, such as `3 matches, 7 outings`, and never count toward
+  the average length. Where the line is too long for its box, the average length is left out first, then
+  the number of draws. Where the range holds outings and no won or lost match, **KILLS AND DEATHS** from
+  those outings stands there in place of the win rate, over `1 outing` and the like.
   Where the blocks don't all fit, the ones you are
   Unranked in give way first.
 - **On a rated tab**, one block shows your rating, its tier and your season high, with your peak
@@ -95,11 +99,16 @@ the same strip.
   under it. Then your newest 30 matches stand as bars above and below a
   center line, then **MATCHES** with your average match length, **MMR GAP** with how far your
   matchmaking rating is from your rating and your matchmaking rating under it, such as `MMR 1812`
-  (a dash over `no MMR read` where the game gave none), and, where you set a
+  (a dash over `no MMR read` where the game gave none), then **LAST WEEK**, and, where you set a
   [weekly goal](Settings-and-Storage#whats-on-each-page), **THIS WEEK'S GOAL** with the matches played
-  and won against it and the day it resets. At the right stands **WIN RATE**, or **ROUNDS WON** on Solo
-  Shuffle with your rounds and your matches under it, such as `63-45 rounds, 9-6 matches`. In a narrow
-  window the goal gives way first, then **MMR GAP**, **STREAK**, **NEXT TIER** and **MATCHES**. A bar is
+  and won against it and the day it resets. **LAST WEEK** counts what the character you are logged in on
+  played the week before the game's last weekly reset: your rated matches played and won, such as
+  `4 rated, 3 won`, or your unrated ones where the week held no rated match, and under it your World PvP
+  outings, kills and deaths, with a dash for a week with nothing in it. See
+  [Last week](Alerts#last-week) for the line in chat at login. At the right stands **WIN RATE**, or
+  **ROUNDS WON** on Solo Shuffle with your rounds and your matches under it, such as
+  `63-45 rounds, 9-6 matches`. In a narrow window **LAST WEEK** gives way first, then the goal,
+  **MMR GAP**, **STREAK**, **NEXT TIER** and **MATCHES**. A bar is
   never narrower than 3 pixels, so where they don't all fit the oldest are left out.
 - **On Duel and Other**, the strip has its own figures, described on
   [Duels and unfinished matches](Duels-and-Unfinished-Matches), and **World PvP**'s are described on
@@ -113,7 +122,7 @@ the same strip.
 A win rate reads green above 50%, red below and gray at exactly 50%. A drawn match is left out of both
 the count and the rate, and named apart, such as `66-47, 3 drawn`.
 
-![The Solo Shuffle tab's History: your rating, tier and season high, your newest matches as bars, MATCHES, MMR GAP and ROUNDS WON, then the list, over made-up matches](images/shuffle-history.png)
+![The Solo Shuffle tab's History: your rating, tier and season high, your newest matches as bars, NEXT TIER, MATCHES and ROUNDS WON, today's figures, then the list, over made-up matches](images/shuffle-history.png)
 
 ## The match list
 
@@ -164,6 +173,12 @@ BEST WIN and WORST COMP MET show the other team as spec icons, one per player, w
 beside its icon in full, in a short form, or not at all where the card has no room, never cut partway;
 hover either to list the specs by name. In a narrow window the last two
 give way first. It isn't drawn on **World PvP** or **Other**.
+
+On the Forever client the card shows **RECORD**, **KILLING BLOWS** (the session's total, with the most
+in one match beside it, such as `13, best 7`), **BEST MATCH** (the win with the most killing blows and
+its map; hover it to see which match), **PVP RANK** (your rank's title at the newest match, with how far
+it moved during the session) and **PLAYED MOST WITH**. In a narrow window PLAYED MOST WITH gives way
+first, then BEST MATCH.
 `/pvph session recap` prints the same in chat, and `/pvph session recap 2v2` and the like pick a tab.
 
 ### PARTNERS
@@ -180,8 +195,9 @@ In a narrow window the panel gives way to the list. `/pvph partners` prints the 
 With the history list showing, the up and down arrows walk a gold outline down the list, over
 sessions and matches alike. **Enter** opens the match, or folds a session, and **Left** and
 **Right** fold and open the session the outline is in. **Page Up**, **Page Down**, **Home** and
-**End** jump. Every other key still reaches the game, so you can move with the window open. A line
-under the list shows the keys. In combat the keys go back to the game, and the line hides until
+**End** jump. Every other key still reaches the game, so you can move with the window open, and so does
+a key the list has nothing to do with: with no outline on the list, **Enter** opens chat. A line under
+the list shows the keys while it holds a match. In combat the keys go back to the game, and the line hides until
 the fight ends. While you are typing in the search box the keys type there.
 
 ### Each match
@@ -221,8 +237,9 @@ thirds as tall so more matches show at once, and **Large text** draws the words 
 one size larger.
 
 The time range you pick (see [Summary and rating graph](Summary-and-Rating-Graph)) also decides which
-matches the list shows. An empty list reads `No matches yet.` before you've played anything, and
-`No matches.` when the tab or the time range leaves nothing to show.
+matches the list shows. Before you've played anything the list shows a tile for each kind of match you can
+play, each at 0, and a **Show me a sample** button, and all of it goes away at your first match. Otherwise
+an empty list reads `No matches.` when the tab or the time range leaves nothing to show.
 
 ### Searching and filtering
 
@@ -239,6 +256,8 @@ the same from chat, and `/pvph search` alone clears it.
 
 **The spec dropdown** reads **All specs** until you pick one of the specs you played. It lists each
 spec you played on the tab you are on, with how many matches that is, the one you played most first.
+On the Forever client, where each class has one spec named after it, it reads **All classes** and
+lists classes.
 
 **The result dropdown** reads **All results** until you pick **Won**, **Lost**, **Even** or **Starred**.
 **Even** covers a match with no winner, such as a Solo Shuffle you won three rounds of six, and
@@ -298,7 +317,7 @@ team first, with their spec, damage, healing and dispels, and a Solo Shuffle add
 round. A battleground shows each team's objective totals and then your own line. Without `Shift` nothing
 shows. A duel, a World PvP outing and a match you left early have no tooltip.
 
-![The Shift tooltip on a battleground: the result, each team's objective total and your own line, over made-up players](images/shift-tooltip.png)
+![The Shift tooltip on a match row, over made-up players](images/shift-tooltip.png)
 
 ## One match, in its own window
 
@@ -339,8 +358,9 @@ addon kept builds has no build card, and a build with no saved loadout reads `No
 **YOUR LINE**, a band between the ratings and the build card, ranks your own figures in the lobby: your **DAMAGE**, or
 your **HEALING** as a healer, with your place such as `2nd of 6`; your share of your side under **OF
 YOUR SIDE** (**OF THE LOBBY** where the match had no sides); your **KILLING BLOWS** with their place;
-and your **HONOR LEVEL**. A figure the match didn't save reads `-`. A duel and a World PvP outing have no
-band. `/pvph` and the match number prints the same line in chat.
+and your **HONOR LEVEL**. On the Forever client that last cell is **PVP RANK** and shows your rank's title,
+such as `General`, or `Rank 12` where the title is too long to fit. A figure the match didn't save reads `-`.
+A duel and a World PvP outing have no band. `/pvph` and the match number prints the same line in chat.
 
 For a duel, the heading is your opponent. A World PvP outing's window is described on
 [World PvP](World-PvP#one-outing-in-its-own-window). A match you left early opens a window titled
@@ -353,7 +373,9 @@ teams as described [below](#battlegrounds-and-arenas). Every other match has one
 icon, their name in their class color and realm, spec, role, damage (with a bar comparing it to the top
 damage in the match), healing, killing blows under **KB**, and under **DISP** how many dispels they cast,
 as the game's own damage meter counted them, and under **HONOR** their honor level, or a dash where
-the match didn't save one. **Your team is always listed first.** Your own row is marked `YOU`, and your
+the match didn't save one. On the Forever client that column is **RANK** and shows their PvP rank, a dash
+for no rank, and pointing at the row names the rank's title, such as `Rank 14 - Grand Marshal`. On the Forever client there is no
+spec column either, since each spec is named after its class, and the names get its room. **Your team is always listed first.** Your own row is marked `YOU`, and your
 group's leader `LEAD`. A player you rated carries a stripe at the left of their
 row, in the color of your skill rating on them or of their attitude where it is one of the two lowest steps, in every match's table.
 
@@ -604,7 +626,7 @@ the pointer turns into the resize arrows over it, and it lights up under the poi
 hold it, in the window's text color under **Dark panel** and the game's blue under **Match the game**. The window gets wider and narrower as well as taller and shorter, and everything
 in it spreads to the new width.
 
-The window won't shrink past the point where things would start to overlap, 907 wide, and a saved size bigger than your screen is fitted inside it.
+The window won't shrink past the point where things would start to overlap, and a saved size bigger than your screen is fitted inside it.
 
 If the window ends up somewhere you can't reach, type `/pvph window reset`, or click **Reset all** on
 **Size and place of every window** on the **General** page of the [settings](Settings-and-Storage). Either

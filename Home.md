@@ -8,7 +8,7 @@ The game doesn't keep this for you: the scoreboard disappears when you leave the
 your history in the game's own addon files on your computer, and there's nothing else to install or
 sign up for.
 
-These pages describe version **0.75.26**. Each version, with what it changed and its download, is listed on the [releases page](https://github.com/xenulive/wow-pvp-history/releases), newest first.
+These pages describe version **0.75.68**. Each version, with what it changed and its download, is listed on the [releases page](https://github.com/xenulive/wow-pvp-history/releases), newest first.
 
 ## Getting started
 
@@ -39,7 +39,7 @@ saved match. In short:
 | [Players and notes](Players-and-Notes) | Everyone you've played with, and your notes and ratings on them |
 | [Alerts](Alerts) | Being told when you meet someone you've played before, your notes on tooltips and in the group finder, and the minimap button |
 | [Duels and unfinished matches](Duels-and-Unfinished-Matches) | Duels, and matches you left early |
-| [World PvP](World-PvP) | Your kills and deaths in the open world with War Mode on |
+| [World PvP](World-PvP) | Your kills and deaths in the open world with War Mode on, or flagged for PvP where there's no War Mode |
 | [Settings and storage](Settings-and-Storage) | Settings, backups, moving your history, and starting over |
 | [Commands](Commands) | Every `/pvph` command |
 | [Words used here](Words-Used-Here) | What the words on these pages mean, such as MMR, comp and spec |

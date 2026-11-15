@@ -23,7 +23,9 @@ After a match, one line says the match was recorded and how many of its players 
 the line under it carries two links: **Open match** opens the match, and **Rate players** opens the
 players window on everyone in it. After a rated match the line names your rating going in and coming out,
 the change and your MMR after, such as `rating 1850 to 1864 (+14), MMR 1902`, and a match that beats one
-of your [bests](Ask#the-bests-view) for that spec adds a line naming it. Once two results in a row are the
+of your [bests](Ask#the-bests-view) for that spec adds a line naming it. A match that sets one of your
+[milestones](Ask#milestones), such as your 50th Solo Shuffle, is named on that line too, after
+`milestone:`. Once two results in a row are the
 same, the line ends on your streak, such as `W3` or `3 losses in a row`. See
 [Writing a note right after a match](Players-and-Notes#writing-a-note-right-after-a-match). **Chat line
 after a match** and `/pvph postgame off` turn those lines off, and a line reporting a fault prints either way.
@@ -65,7 +67,7 @@ The whole note is in the [player's window](Players-and-Notes#one-player).
 
 **A crowded lobby is one line instead.** Where you know more players than **Headline above** allows, six
 to start, the card becomes a single line naming the two that matter most on each side, notes and the
-worst reps first, and counting the rest: `ENEMIES 8: Name, Name and 6 more | ALLIES 7: ...`. Set
+lowest skill or attitude first, and counting the rest: `ENEMIES 8: Name, Name and 6 more | ALLIES 7: ...`. Set
 **Headline above** under **AT THE GATES**, or type `/pvph announce crowd` and a number from 2 to 15. At 15
 the card is always drawn.
 
@@ -169,6 +171,28 @@ your own characters are never marked.
 [settings](Settings-and-Storage), turns it off, and so does `/pvph sight off`. `/pvph sight` alone says
 whether it's on and how many nameplates carry a mark.
 
+## Rivals
+
+A player you have met three or more times on the other side is a rival, whether or not you wrote
+anything about them. Made-up matches from the sandbox don't count toward it.
+
+Outside a battleground or an arena, a rival's nameplate carries a mark of its own when it appears: the
+same PvPHistory mark, in your loss color. One line in chat names them, ending on how often you have met
+them on the other side and your record against them, such as `rival, 5 meetings against you, 3-2`. The
+line comes at most once every ten minutes for the same player, as it does for somebody you wrote about.
+A rival you also wrote about keeps the mark for what you wrote and gets one line naming both. Your
+group and your own characters are never marked.
+
+**Mark rivals**, under **ON NAMEPLATES** on the **Notes and players** page of the
+[settings](Settings-and-Storage), turns off the mark, the chat line and the [tooltip line](#on-tooltips),
+and so does `/pvph rivals off`; `/pvph rivals on` turns them back on. The mark and the chat line also need
+**A mark on their nameplate** on, and the tooltip line needs **Unit tooltip lines** on, as the
+setting's tooltip says.
+
+`/pvph rivals` alone says how many rivals your history holds and lists the ten you have met most, with
+the switch off or on, and names either of the other two settings that is off. The **Rivals** button in the [players list](Players-and-Notes#the-list)
+lists every one of them.
+
 ## In chat
 
 When a player you've rated, tagged, noted or commented on talks in chat, a thin bar stands before their
@@ -186,7 +210,9 @@ own, so you can keep the nameplate mark without the chat bar, or the other way a
 Hovering over a player you know adds a block to their tooltip, under a blank line. Its first line reads
 **PvPHistory**, with your skill and attitude on them at the right, or **Not rated**. Under it come **With you**,
 **Against** and **Met**, your note, your tags, and **Last seen at** with the rating they had and its
-format. Players the addon knows nothing about get nothing added, and neither do your own characters.
+format. A [rival](#rivals) gets a **Rival** line at the end, in your loss color, with how often you have
+met on the other side and your record against them, such as `5 meetings against you, 3-2`. Players the
+addon knows nothing about get nothing added, and neither do your own characters.
 
 ![The block a player's tooltip gains: your skill and attitude on them, With you, Against, Met, your note and your tags, over a made-up player](images/unit-tooltip.png)
 
@@ -319,3 +345,16 @@ buried. A match you left in your last session is mentioned too.
 The first time you log in after a session of two or more matches has ended, one line under the
 version line sums it up, such as `Last session: 9-6, +41 Solo Shuffle, Fri evening`. It prints once.
 Turning off **Chat line after a match** turns it off too.
+
+### Last week
+
+The first time you log in on a character after the game's weekly reset, one line recaps what that
+character played the week before: rated matches played and won, the rating change in each rated
+format, unrated matches played and won, and your World PvP outings, kills and deaths, such as
+`last week: 14 rated, 9 won, Arena (2v2) +38, 3 outings 11 kills 4 deaths`. A week with nothing
+recorded prints nothing, and each rating change leaves out the same readings the strip above the match
+list leaves out, so the two agree. **Last week's recap at login**, on the **After a match** page of the
+[settings](Settings-and-Storage), turns the line off. `/pvph lastweek` prints it whenever you like.
+
+The same week shows in the **LAST WEEK** cell on the
+[strip above the match list](Match-History-Window#your-standing-above-the-list), with the line on or off.

@@ -11,7 +11,11 @@ come from the game rather than from a setting, so there's nothing to turn on for
   stopped by a stun or a fear, so a player who stops casts with crowd control would read zero. The addon
   doesn't save them rather than show that zero. Dispels are saved, in the **DISP** column of a
   [match's window](Match-History-Window#one-match-in-its-own-window).
-- **World PvP with War Mode off.** The open world has no PvP to count without it. See
+- **Some practice matches against bots.** Where the game reports nothing about the match itself, only
+  who was in it, the addon doesn't save it, and the chat line after it starts `match not recorded`.
+  Practice matches the game does report are saved, with the bots' team marked.
+- **World PvP with War Mode off,** on a realm that has War Mode. The open world has no PvP to count
+  without it there. See
   [World PvP](World-PvP).
 
 ## Saved, with less detail

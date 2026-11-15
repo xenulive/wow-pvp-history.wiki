@@ -13,9 +13,9 @@ Yes, without turning the addon off. On the **Recording** page of the settings, *
 it on every character for an hour, **Record on this character** stops it on one character, and
 **Record World PvP** stops World PvP alone. See [What's on each page](Settings-and-Storage#whats-on-each-page).
 
-## Can other players see my notes or reps?
+## Can other players see my notes or skill ratings?
 
-No. Your notes, reps, tags and comments are only ever shown to you. The addon never sends anything to a
+No. Your notes, skill and attitude ratings, tags and comments are only ever shown to you. The addon never sends anything to a
 chat channel or to another player.
 
 ## Does it send my history anywhere?
@@ -58,11 +58,15 @@ Each one has its own switch:
 | Names across your screen at the start of a match | `/pvph announce off` |
 | A line in chat when your group changes | `/pvph alert off` |
 | A mark and a chat line when someone you wrote about appears | **A mark on their nameplate**, or `/pvph sight off` |
+| A mark, a chat line and a tooltip line for a rival | **Mark rivals**, or `/pvph rivals off` |
+| A line in chat after you kill a player in the open world | **Chat line after a world kill** |
+| A line in chat recapping last week at your first login after the reset | **Last week's recap at login** |
 | The addon's lines on player tooltips | `/pvph tooltip off` |
 
-**Chat line after a match**, **Open the match window** and **Result card after a match** are on the
-**After a match** page of the [settings](Settings-and-Storage), and **A mark on their nameplate** is on
-its **Notes and players** page. See [Alerts](Alerts) for what each one does.
+**Chat line after a match**, **Open the match window**, **Result card after a match** and **Last week's
+recap at login** are on the **After a match** page of the [settings](Settings-and-Storage), **A mark on
+their nameplate** and **Mark rivals** are on its **Notes and players** page, and **Chat line after a world
+kill** is on its **Alerts** page. See [Alerts](Alerts) for what each one does.
 
 ## Why doesn't it show who killed whom, or interrupts?
 

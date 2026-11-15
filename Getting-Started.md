@@ -31,8 +31,11 @@ On the character select screen, click **AddOns**. **PvPHistory** should be in th
 
 Log in. There's nothing to set up: the addon starts recording on its own. The first time, a card titled
 **PvPHistory is recording** says so. **Show me a sample** fills the window with made-up matches to look
-around, until a `/reload` or your next match, and **Close** puts the card away. It shows only once. To be
-sure the addon loaded, type `/pvph status` in chat. It answers with the version.
+around, until a `/reload` or your next match, and **Close** puts the card away. It shows only once, but
+until your first match the History list keeps the same **Show me a sample** button, under a tile for each
+kind of match you can play. On the Forever client the sample holds only what Forever has: battlegrounds,
+duels and World PvP. To be sure the addon loaded, type `/pvph status` in chat. It answers with the
+version.
 
 ## 3. Play a match
 
@@ -53,7 +56,7 @@ When you're back out of the instance:
 
 Type `/pvph`, or click the minimap button. This is the [match history window](Match-History-Window).
 
-![The match history window with numbered labels: 1 on the format tabs, 2 on your standing, 3 on the search row, 4 on the list, and 5 on the tabs under the window, over made-up matches](images/start-history-labeled.png)
+![The match history window over made-up matches](images/history-window.png)
 
 What you're looking at:
 

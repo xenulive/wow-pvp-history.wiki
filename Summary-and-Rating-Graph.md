@@ -18,7 +18,7 @@ The figures and the rating graph are at the top of the **Stats** tab, for the fo
 under [Your standing, above the list](Match-History-Window#your-standing-above-the-list): your rating,
 tier, season high and peak on a rated tab, a block for each rated format on **All**, and on the right
 **WIN RATE**, or **ROUNDS WON** on Solo Shuffle, with **MATCHES** and **MMR GAP** or **LAST PLAYED**
-beside it. A rated tab adds **NEXT TIER**, **STREAK** and, where you set one, your weekly goal. **World PvP**'s strip has your kills and deaths; see
+beside it. A rated tab adds **NEXT TIER**, **STREAK**, **LAST WEEK** and, where you set one, your weekly goal. **World PvP**'s strip has your kills and deaths; see
 [World PvP](World-PvP#the-world-pvp-tab).
 
 Every rating you see for yourself takes the color of the tier its own number falls in, so a climb
@@ -77,7 +77,8 @@ The figures, the graph, the match list, the [compositions](Compositions), the [s
 [Ask](Ask) answers all follow it, and your choice is remembered, an earlier season included.
 
 **This season** only appears on rated tabs, since unrated matches, skirmishes and duels don't have
-seasons. Those tabs show **All time** unless you pick a range. An earlier season is listed only where
+seasons. On the Forever client it doesn't appear while your history holds a single season, and the
+dropdown opens on **All time**; the season entries come back once your history holds two. Those tabs show **All time** unless you pick a range. An earlier season is listed only where
 the tab holds matches from it, so picking one never opens an empty view. `/pvph show` with `season<n>`
 opens the window on one.
 
@@ -131,7 +132,8 @@ off the graph and out of the peak, and counted as skipped. Your saved match isn'
 ![The Stats tab on All: the figures, the wins and losses chart, and the table of every format](images/ask-view.png)
 
 - **The heading** names the range you picked, such as **THIS SEASON, EVERY FORMAT** or **LAST MONTH,
-  EVERY FORMAT**, with your matches and record on the line under it.
+  EVERY FORMAT**, with your matches, any World PvP outings counted apart from them, and your record on
+  the line under it, such as `27 matches, 7 outings, 14-12 decided, 54%`.
 - **WINS AND LOSSES**: one bar for each day you could have played, from the start of the range you
   picked to today (from your first match on **All time**), wins rising above the line and losses falling below it. A range longer than
   90 days takes a bar a week, and one longer than 27 weeks a bar a month. A day you didn't play keeps

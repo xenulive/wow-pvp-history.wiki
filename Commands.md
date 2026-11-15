@@ -40,7 +40,7 @@ Most players only ever need these. Everything else on this page is optional.
 | `/pvph scoreboard` | Says which order the match window's roster and the Solo Shuffle table are in |
 | `/pvph scoreboard sort <word> [up\|down]` | Sorts the match window's tables, as clicking a heading does, until you log out or reload. The words are `name`, `damage`, `healing`, `kb`, `honor`, `dispels`, `objective`, `swing` and `wins` |
 | `/pvph options` | Opens the [settings](Settings-and-Storage), or closes the window if they are already showing |
-| `/pvph options <page>` | Opens them on one page: `general`, `appearance`, `alerts`, `aftermatch`, `notes`, `recording`, `data` or `diagnostic`. The older words still work: `window` and `minimap` open **General**, `history` opens **Recording**, `storage` opens **Data and backups**, and `all` opens **General** or the page of the word after it |
+| `/pvph options <page>` | Opens them on one page: `general`, `appearance`, `alerts`, `aftermatch`, `notes`, `skill`, `recording`, `data` or `diagnostic`. The older words still work: `window` and `minimap` open **General**, `history` opens **Recording**, `storage` opens **Data and backups**, and `all` opens **General** or the page of the word after it |
 | `/pvph options client` | Opens the addon's page in the game's own settings |
 | `/pvph about` | Opens the window on **About**. `/pvph about copy` also opens the website's copy box |
 | `/pvph card [name]` | Shows the [group finder's card](Alerts#in-the-group-finder) for a name. Bare, hides it |
@@ -61,6 +61,9 @@ Most players only ever need these. Everything else on this page is optional.
 | `/pvph partners [format]` | The people you queued with on an arena tab, as [PARTNERS](Match-History-Window#partners) shows them |
 | `/pvph star [number]` | Stars or unstars a match. Alone, lists your starred matches, newest first |
 | `/pvph bests [format]` | Your [bests](Ask#the-bests-view) for each spec on a tab: damage, healing, peak rating and MMR, and fastest win |
+| `/pvph milestones [format]` | Your [milestones](Ask#milestones) on a tab, newest first, each with its match number: round match counts, longest win streaks and first wins against a comp |
+| `/pvph lastweek` | [Last week](Alerts#last-week) on the character you're logged in on: rated and unrated matches, rating changes and World PvP outings |
+| `/pvph chat` | Which chat tab PvPHistory's lines print in, and every tab you can pick. **Messages print in** on the **General** page of the [settings](Settings-and-Storage#whats-on-each-page) picks it |
 | `/pvph search <text>` | Narrows the [match list](Match-History-Window#searching-and-filtering) to matches whose players, specs or map carry every comma-separated term. `-` or `!` in front of a term leaves it out, and `*` finds starred matches. With no text, clears it |
 | `/pvph filter result <all\|won\|lost\|even\|starred>` | Narrows the match list by result, or to your starred matches |
 | `/pvph filter remember <on\|off>` | Whether the search and the dropdowns are kept when you log out or reload |
@@ -79,7 +82,7 @@ Most players only ever need these. Everything else on this page is optional.
 | `/pvph status` | The addon's version, how much it holds, and your last match |
 | `/pvph size` | How much space your history uses and how much is left |
 
-## Notes, reps and tags
+## Notes, ratings and tags
 
 | Command | What it does |
 | --- | --- |
@@ -97,6 +100,7 @@ Most players only ever need these. Everything else on this page is optional.
 | `/pvph notes attitude <toxic\|rude\|neutral\|friendly\|great\|none\|off>` | The same for attitude. Use your own words here if you've replaced them |
 | `/pvph notes format <format\|all>` | Lists only the players you met in one format |
 | `/pvph notes side <with\|against\|all>` | Lists only the players you met on one side |
+| `/pvph notes rivals <on\|off>` | Lists only your [rivals](Alerts#rivals), most met first, as the **Rivals** button does, until you log out or reload. `off` stops narrowing to rivals, while any other filter you set stays |
 | `/pvph notes search [text]` | Searches the players list, as its search box does. With no text, clears it |
 | `/pvph undo` | Puts back the note, skill, attitude, tag or comment you last removed in a window, within five seconds. See [Players and notes](Players-and-Notes#one-player) |
 | `/pvph tidy` | Counts the players you met once, over a year ago, and wrote nothing about. `/pvph tidy confirm` drops them from the players list. See [Tidying the players list](Players-and-Notes#tidying-the-players-list) |
@@ -119,6 +123,7 @@ otherwise.
 | `/pvph announce rematch` | The line saying when the other team played you earlier this sitting |
 | `/pvph tally` | The [round strip](Alerts#in-a-solo-shuffle) in a Solo Shuffle. Bare, says whether it's on |
 | `/pvph sight` | [Marking somebody you wrote about](Alerts#when-someone-you-wrote-about-appears) when they appear. Bare, says whether it's on and how many are marked |
+| `/pvph rivals` | [Marking your rivals](Alerts#rivals) when they appear, and the **Rival** line on their tooltip. `/pvph rivals on` turns it on and `/pvph rivals off` turns it off; bare, says how many rivals you have and lists the ten you've met most, naming either other setting the mark needs that is off |
 | `/pvph chatmark` | [The bar before the name](Alerts#in-chat) of somebody you wrote about when they talk in chat. Bare, says whether it's on. `/pvph chatmark sample` prints the colors it draws in |
 | `/pvph postgame` | The lines after a match or a duel. A line reporting a fault still prints |
 | `/pvph toast` | The [result card](Alerts#after-a-match) after a match. Bare, says whether it's on and where it sits |

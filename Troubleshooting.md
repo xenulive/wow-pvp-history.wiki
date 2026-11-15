@@ -65,6 +65,12 @@ says in chat when combat is the reason.
 - **Did you leave before the end?** Matches left early are under the **Other** tab. See
   [Duels and unfinished matches](Duels-and-Unfinished-Matches).
 - **Was it a duel?** A duel is only saved when the game prints its result in chat.
+- **Was recording off or paused?** `/pvph record` names every character that isn't recorded, and
+  `/pvph pause` says whether a pause is running. Both are under **Recording** in the
+  [settings](Settings-and-Storage).
+- **Was it a practice match against bots?** Some aren't saved, because the game reports nothing about the
+  match itself. The chat line after one starts `match not recorded`. See
+  [What it cannot record](What-It-Cannot-Record).
 - **Did the game crash or get closed from outside?** The game only saves addon data to disk when you log
   out, type `/reload`, or exit normally. Matches played since the last save can be lost if it crashes.
 - **Still missing?** `/pvph status` shows whether the addon had to skip any matches, and the [Debug log](Debug-Log) page says what to include in a report.
@@ -101,7 +107,7 @@ qualifies the card shows a dash; rest the pointer on it to see what a row needs.
 
 ## My World PvP kills aren't being saved
 
-War Mode has to be on, and only kills and deaths in the open world count, never inside a dungeon, a
+War Mode has to be on, or on a realm with no War Mode you have to be flagged for PvP, and only kills and deaths in the open world count, never inside a dungeon, a
 battleground or an arena. See [World PvP](World-PvP).
 
 ## Nobody gets a mark on their nameplate

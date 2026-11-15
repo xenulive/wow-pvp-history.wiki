@@ -14,7 +14,7 @@ window's layout and on how much of each frame the addon takes.
 | `/pvph faults verbose` | The same check as `/pvph faults`, naming every family it checked even when none fails |
 | `/pvph perf trace` | How long one debug log write takes; typed again after a switch, how many writes the switch made |
 | `/pvph repaint full` or `lean` | Whether switching between views skips work it doesn't need. `lean` is the normal way; bare prints how long the last switch took |
-| `/pvph window rect compare` or `menu` | Where the [Compare window](Match-History-Window#comparing-matches), or the open right-click menu on a match row, sits on screen, in pixels |
+| `/pvph window rect <surface>` | Where one window or part of one sits on screen, as left, top, width and height in pixels. The surfaces are `history`, `summary` (the headline, cards and graph at the top of the history window), `players`, `match` and `table` (the newest match window, and its table of players), `player` (the newest player window), `banner` (the announcement), `overlay` and `overlaytile` (the recent results bar, and its first tile), `tooltip`, `finder` (the season record in the group finder), `card` (the group finder's card on an applicant), `hold` (the stand-in the leave-button preview covers), `grip` (a 64-pixel square at the history window's bottom right corner), `compare` (the [Compare window](Match-History-Window#comparing-matches)) and `menu` (the open right-click menu on a match row). Typed alone, it lists them; a surface that isn't up says `not shown` |
 | `/pvph compare rows` | Prints each row the Compare window's **Figures** tab draws: every match's value with its difference from the base, `(0)` where it equals the base, and which matches are best, then the rows left out and the `SAME IN ALL` line. With the second tab open it also prints each match's rounds, each spec's row of the lobby table and the **shared with base** line |
 
 ## Driving the windows by typing
@@ -24,7 +24,7 @@ ones that change a setting hold it only until you log out or reload.
 
 | Command | What it does |
 | --- | --- |
-| `/pvph window menu <id\|last\|draw\|typed\|short> [open\|note\|roster\|print\|compare\|talents\|result <win\|loss\|draw>]` | Opens the [right-click menu](Match-History-Window#the-right-click-menu) on a match in the list, or runs one of its entries. `compare` picks the match or takes it out, as the **Compare** entry does |
+| `/pvph window menu <id\|last\|draw\|typed\|short> [open\|note\|star\|roster\|print\|compare\|talents\|result <win\|loss\|draw>]` | Opens the [right-click menu](Match-History-Window#the-right-click-menu) on a match in the list, or runs one of its entries. `compare` picks the match or takes it out, as the **Compare** entry does |
 | `/pvph window menu close` | Closes an open right-click menu, as a click away from it does |
 | `/pvph compare box <id\|last [n]>` | Presses a match row's pick box, as a click on it does, a refused one included; `last n` is the `n`th newest row of the newest match's type |
 | `/pvph compare add last [n]` | Picks the newest match the list shows for [comparing](Match-History-Window#comparing-matches), after its search and filters, or the `n`th newest |
@@ -43,7 +43,7 @@ ones that change a setting hold it only until you log out or reload.
 | `/pvph ask open [n]` | Opens row `n` of the lit card's table. With no number, closes it |
 | `/pvph ask under <on\|off>` | Lists the rows that haven't reached the bar after the ranked ones, until you log out or reload |
 | `/pvph ask specs <on\|off>` | Shows the [spec table](Specs) in place of the cards, until you log out or reload. `/pvph ask specs sort` with `spec`, `rounds-against`, `wl-against`, `won-against`, `rounds-with`, `wl-with`, `won-with` or `default` sorts it |
-| `/pvph fold <graph\|details> <open\|shut>` | Folds the graph or the **Details** lines until you log out or reload. A click on a tab or on **Stats** ends a graph fold typed this way |
+| `/pvph fold <graph\|details> <open\|shut>` | Folds the graph or the **Details** lines until you log out or reload. A click on a tab or on **Stats**, or `/pvph fold graph stored`, ends a graph fold typed this way and goes back to your saved fold |
 | `/pvph overlay preview [format]` | Holds the bar up for this session, on one format if you name it. `preview off` takes it down, and `preview opacity <0-100>` tries a background |
 | `/pvph appearance game`, `dark` or `stored` | Tries a window appearance until you log out or reload. `stored` goes back to your setting |
 | `/pvph window hover [<id\|last\|draw\|typed\|short\|left>]` | Shows the [`Shift` tooltip](Match-History-Window#the-tooltip) on a match in the list. `draw`, `typed` and `short` pick the newest match that is a draw, carries a result you typed, or is a Solo Shuffle with fewer than six rounds; `left` picks the newest match left early. Bare, hides it |
@@ -56,7 +56,7 @@ ones that change a setting hold it only until you log out or reload.
 | `/pvph options slot <latest\|pinned>` | Chooses which copy the backup card reads, until you log out or reload |
 | `/pvph options close` | Closes the window from the settings, as Escape does |
 | `/pvph overlay hover <n>` | Shows the tooltip of square `n` on the recent results bar. `hover off` hides it |
-| `/pvph announce shape side`, `column` or `stored` | Tries a shape for the names at the start of a match until you log out or reload. `stored` goes back to the one set in the settings |
+| `/pvph announce shape card`, `headline`, `side`, `column` or `stored` | Tries a shape for the names at the start of a match until you log out or reload. `stored` goes back to the one set in the settings |
 | `/pvph announce unlock`, `lock` or `lock stored` | Unlocks or locks those names for dragging until you log out or reload. `lock stored` goes back to the setting |
 
 ## Test data

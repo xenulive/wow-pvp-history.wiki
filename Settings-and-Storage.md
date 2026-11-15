@@ -18,8 +18,8 @@ the settings are already showing.
 
 Most of the same switches are also in the game's own settings, under **Options**, **AddOns**. The
 debug switches, the announcement's **Layout** and **Lock**, the results bar's **Second format**,
-**Matches shown**, **Background** and **Hide in combat**, the weekly goal, **Pause an hour** and **Tidy**
-are only in the addon's window. To get there, click **Game settings
+**Matches shown**, **Background** and **Hide in combat**, the weekly goal, **Make a PvPHistory tab**,
+**Pause an hour** and **Tidy** are only in the addon's window. To get there, click **Game settings
 panel** on the **WINDOWS** card of the **General** page, or type `/pvph options client`. The game won't
 open its settings during combat, so the addon tells you when that's why nothing happened.
 
@@ -31,7 +31,7 @@ all change the same thing.
 ![The settings window on its Alerts section](images/settings-alerts.png)
 
 The pages are listed down the left: **General**, **Appearance**, **Alerts**, **After a match**, **Notes
-and players**, **Recording** and **Data and backups**, with **Diagnostic** as a dim word at the foot of
+and players**, **Skill and attitude**, **Recording** and **Data and backups**, with **Diagnostic** as a dim word at the foot of
 the list. Click one to show it; its
 name heads the pane beside the list. Each page is a few cards with a title such as **RESULTS ON SCREEN**,
 and each setting is a row on a card with its switch at the right.
@@ -47,15 +47,13 @@ found row that depends on a switch showing with its switch above it. Clearing th
 brings the page back.
 
 `/pvph options` followed by a page's word opens the window on that page: `general`, `appearance`,
-`alerts`, `aftermatch`, `notes`, `recording`, `data` or `diagnostic`. The older words still work: `window` and `minimap` open **General**,
+`alerts`, `aftermatch`, `notes`, `skill`, `recording`, `data` or `diagnostic`. The older words still work: `window` and `minimap` open **General**,
 `history` opens **Recording**, `storage` opens **Data and backups**, and `all` opens **General**, or the
 page of the word after it, as in `/pvph options all storage`.
 
 ## What's on each page
 
 **General**:
-
-![The settings window on its Window section](images/settings-window.png)
 
 - **RESULTS ON SCREEN**: **Show the newest results**, with **Second format**, **Matches shown**,
   **Background** and **Hide in combat** under it, for the
@@ -64,27 +62,26 @@ page of the word after it, as in `/pvph options all storage`.
   it puts it back, beside a note of where it sits around the minimap in whole degrees, such as `243°`.
   Drag the button to move it around the minimap's edge, or hold `Shift` while you drag to put it
   anywhere on the screen. A plain drag on a button you placed freely puts it back on the edge.
-  `/pvph minimap where` says where it is, in the same degrees. **Name the version at login** is the
-  last row.
-- **GOAL**: a weekly goal of rated matches, **Rated matches to play** and **Of them to win**, each
-  reading **Off** at its lowest step. The goal shows on the
-  [strip above the list](Match-History-Window#your-standing-above-the-list) and on the minimap button's
-  tooltip, and starts again at the game's weekly reset. `/pvph goal 10 6` sets it to play 10 and win 6,
-  `/pvph goal off` removes it, and `/pvph goal` alone says what it is and this week's count.
+  `/pvph minimap where` says where it is, in the same degrees. Then come **Name the version at login**
+  and **Messages print in**, which picks the chat tab PvPHistory's lines print in on this character:
+  **Main chat**, or any other chat tab you have open, by its name. Each character keeps its own pick,
+  since each lays out its own chat tabs. The Combat Log isn't offered, since the game clears what prints
+  there. **Make a PvPHistory tab** beside it opens a chat tab named PvPHistory that carries PvPHistory's
+  lines and none of your other chat, and picks it, or picks the one you already have. If you close the
+  tab you picked, the lines go back to the main chat. `/pvph chat` says where they print now and lists
+  the tabs you can pick.
 - **WINDOWS**: **Remember the selected tab**; **Remember the search and filters**, on to start, which
   keeps the match list's search box and dropdowns through a logout or a reload; **Close match and player windows with the main window**,
   on to start, which while on closes every match window and player window whenever you close the main
   window (`/pvph closeall on` and `/pvph closeall off` do the same); **Reset all** on **Size and
   place of every window**, which puts every window the addon has back at its normal size and place,
-  puts any open match windows back in the middle of the screen, and forgets where you left match and
-  player windows; and **Reset all** on **Place of every announcement**, which puts the roster banner,
+  puts any open match windows back in the middle of the screen, forgets where you left match and
+  player windows, and docks the season record back on the group finder; and **Reset all** on **Place of every announcement**, which puts the roster banner,
   the round tally, the result card and the results bar back at their normal places
   (`/pvph window reset announcements` does the same). **Game settings
   panel** on the card's title row opens the addon's page in the game's own settings.
 
 Every page fits the window at its normal size, with nothing to scroll.
-
-![The settings window on its Minimap and login section: Minimap button, Button position at 244 degrees with Reset, and Name the version at login](images/settings-minimap.png)
 
 **Appearance**, one card, **APPEARANCE**:
 
@@ -125,6 +122,8 @@ Each `/pvph appearance` word alone names the choice you have.
   size of the words beside it, shows how it will draw with what you have set.
 - **IN A SOLO SHUFFLE**: **Round tally in Solo Shuffle**, and **Position** with **Lock**, **Preview**
   and **Reset**. See [In a Solo Shuffle](Alerts#in-a-solo-shuffle).
+- **IN THE OPEN WORLD**: **Chat line after a world kill**. See
+  [After a kill in the open world](World-PvP#after-a-kill-in-the-open-world).
 
 See [Alerts](Alerts).
 
@@ -133,7 +132,13 @@ See [Alerts](Alerts).
 - **AFTER A MATCH**: **Chat line after a match**, with **Say so after N losses** under it; **Open the
   match window**; and **Result card after a match**, with **Shown for**, in seconds, and **Position**
   under it, **Position** holding **Lock**, **Preview** and **Reset**. See [After a match](Alerts#after-a-match).
+  **Last week's recap at login** is the last row; see [Last week](Alerts#last-week).
 - **SOUNDS**: three sounds, each off to start with a **Play** button. See [Sounds](Alerts#sounds).
+- **GOAL**: a weekly goal of rated matches, **Rated matches to play** and **Of them to win**, each
+  reading **Off** at its lowest step. The goal shows on the
+  [strip above the list](Match-History-Window#your-standing-above-the-list) and on the minimap button's
+  tooltip, and starts again at the game's weekly reset. `/pvph goal 10 6` sets it to play 10 and win 6,
+  `/pvph goal off` removes it, and `/pvph goal` alone says what it is and this week's count.
 
 **Chat line after a match** covers the lines the addon prints after a match or a duel. With it off, the
 routine lines stay quiet, and a line reporting a fault still prints. `/pvph postgame on` and `off` do
@@ -147,12 +152,18 @@ the same.
 - **IN CHAT**: **A bar before their name**, the mark before the name of somebody you wrote about when
   they talk in chat.
 - **ON NAMEPLATES**: **A mark on their nameplate**, the mark on somebody you wrote about when they
-  appear.
+  appear, and **Mark rivals**, the mark on a [rival](Alerts#rivals).
 - **NOTE TEMPLATES**: five boxes for short phrases that appear as chips beside a player's tags. See
   [Players and notes](Players-and-Notes).
 - **TIDY**: see [Tidying the players list](Players-and-Notes#tidying-the-players-list).
 
-Searching the find box for `mark` or `written` finds both marks.
+Searching the find box for `mark` finds all three marks, and `written` finds the two for somebody you
+wrote about.
+
+**Skill and attitude**:
+
+- **SKILL WORDS** and **ATTITUDE WORDS**: a box for each of the five steps of each scale, where you
+  type your own word for a step. See [Your own words](Players-and-Notes#your-own-words).
 
 **Recording**:
 
@@ -201,8 +212,6 @@ whose number is already in use gets a new one.
 A player you met once, long ago, also takes room in the players list; see
 [Tidying the players list](Players-and-Notes#tidying-the-players-list).
 
-![The Data and backups page: STORED HISTORY at 1% of the file's room, BACK UP AND RESTORE with the Latest and Pinned cards, OUT OF THE GAME with Export, Import and Rebuild the index, and ERASE EVERYTHING STORED at the bottom, over made-up matches](images/settings-storage.png)
-
 ## Backups
 
 **Your history is backed up automatically every time you log out.** The backup is kept in your
@@ -229,7 +238,9 @@ the button again, now reading `Replace 120 with 140` or similar, to replace your
 **Import replaces your matches, players and notes, and keeps this computer's own setup**: your settings,
 the list of characters that have logged in here, and the last error the addon hit. A restore from a
 backup is different: it's your own character's copy, so it brings back the settings too. A restore or an import of a copy
-taken during a World PvP outing closes that outing, so your next kill starts a new one.
+taken during a World PvP outing closes that outing, so your next kill starts a new one. On Forever, a
+restore or an import also takes the realm text off any player name an older version stored after the
+surname.
 
 **Keep that text private.** It holds the names of everyone you've played with, and it can be read outside
 the game.

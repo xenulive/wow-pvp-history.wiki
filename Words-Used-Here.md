@@ -14,9 +14,9 @@ The words these pages use, in plain terms. Most are the game's own.
 | Battleground | A large team fight over objectives such as flags, bases or carts. |
 | Blitz | Battleground Blitz, a rated battleground mode you can queue for alone. Blitz Brawl is the same with no rating. |
 | Duel | A one-on-one fight you ask another player for in the open world. |
-| World PvP | Fighting other players in the open world with War Mode on. |
+| World PvP | Fighting other players in the open world with War Mode on, or flagged for PvP on a realm with no War Mode. |
 | Outing | One stretch of World PvP, from your first kill or death until 15 minutes pass with neither. The **World PvP** tab lists outings where other tabs list matches. |
-| War Mode | The game's switch for fighting other players in the open world. With it off, there's no World PvP to save. |
+| War Mode | The game's switch for fighting other players in the open world. With it off, there's no World PvP to save. A realm with no War Mode counts while you're flagged for PvP. |
 | Rated, unrated | A rated match moves your rating. An unrated one doesn't. |
 
 ## Ratings
@@ -39,6 +39,7 @@ The words these pages use, in plain terms. Most are the game's own.
 | Attitude | The rating you give a player for how they behave, from **Toxic** to **Great**. Only you see it. |
 | Tag | A short label you put on a player, such as `healer` or `duo`. |
 | Note | Anything you write about a player or a match. Only you see it. |
+| Rival | A player you have met three or more times on the other side. See [Rivals](Alerts#rivals). |
 
 ## In the addon's windows
 
@@ -51,6 +52,7 @@ The words these pages use, in plain terms. Most are the game's own.
 | Even | A match nobody won, such as a Solo Shuffle where you won three rounds of six. |
 | Left early | A match you left before it finished. It's saved under the **Other** tab with less in it. |
 | DISP | Dispels: how many harmful effects a player removed, as the game's own damage meter counted them. |
+| Milestone | A round number of matches in a format, a new longest win streak, or a first win against a comp you had only lost to. See [Milestones](Ask#milestones). |
 
 ## Typing commands
 

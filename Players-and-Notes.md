@@ -87,7 +87,10 @@ reload.
 
 **Above the list**, on one row, are a search box, which finds players by name, realm, spec, class, note
 or tag, and two filters: **Every format**, to list only the players you met in one format, and **With or
-against**, to list only the players you met on one side. Under them are the orders:
+against**, to list only the players you met on one side. **Rivals**, beside them, lists only your
+[rivals](Alerts#rivals), the players you have met three or more times on the other side, under one
+**Rivals** heading with the ones you have met most first; click it again to list everyone. It holds
+until you log out or reload. Under them are the orders:
 
 - **Recent**, which groups the list under your newest session, then **This week** and **Earlier**
 - **Most met**
@@ -104,7 +107,7 @@ many players carry it, such as `duo 3  x`; click it to take that tag off all of 
 **Click a player to see them on the right.** A click picks the player and opens nothing; **Open
 window**, at the top right, opens their own window, which lists the matches you've played with them.
 
-`/pvph notes sort`, `skill`, `attitude`, `format`, `side` and `search` set the same controls from chat, until you log
+`/pvph notes sort`, `skill`, `attitude`, `format`, `side`, `rivals` and `search` set the same controls from chat, until you log
 out or reload. See [Commands](Commands).
 
 ## One player
@@ -197,7 +200,7 @@ menu has a section for this addon.
 - **Rate and note** lets you set a skill and an attitude, or click **Write a note** to open their window with the cursor in
   the note box. It's there for anyone the game can name, including someone you've never played with, such
   as a player in Trade chat. Once you rate or write about them, they show up in your players list by name,
-  so you'll know them when you meet them in a match later.
+  so you'll know them when you meet them in a match later. On Forever they show by first name and surname, the way chat shows them.
 
 `/pvph menu off` removes this section, and `/pvph menu on` brings it back.
 

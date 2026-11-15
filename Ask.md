@@ -117,7 +117,7 @@ Click a heading to sort by it. While it's showing, **Maps** is the one control l
 ## The Builds view
 
 **Builds** lists each talent build you played on the tab in place of the cards, under **YOUR BUILDS**,
-or **YOUR BUILDS, BY SPEC** where you played more than one spec there:
+or **YOUR BUILDS, BY SPEC** (**BY CLASS** on the Forever client) where you played more than one spec there:
 **BUILD**, named by its saved loadout and hero tree with your PvP talent icons after it, from the newest
 match you played it in, then **MATCHES**, **W-L** and **YOU WON**, the build you played most first.
 Where the tab holds more than one of your specs, each build names its spec too. Two builds with the same
@@ -144,7 +144,7 @@ either appearance setting. `/pvph builds` prints what the window shows.
 ## The Bests view
 
 **Bests**, beside **Builds**, lists your best match for each spec you played on the tab, under
-**YOUR BESTS, BY SPEC**: top **DAMAGE**, top **HEALING**, **PEAK RATING**, **PEAK MMR** and
+**YOUR BESTS, BY SPEC** (**YOUR BESTS, BY CLASS** over a **CLASS** column on the Forever client): top **DAMAGE**, top **HEALING**, **PEAK RATING**, **PEAK MMR** and
 **FASTEST WIN**. The figure columns sit together beside **SPEC**, each as wide as its longest figure,
 and the rating columns show only where the tab has rated matches. Click a figure to open the match it
 was set in. Click a spec to list the matches that hold its bests, under **BESTS SET IN**, and click a
@@ -155,6 +155,24 @@ match to open its window. Click
 
 After a match that beats one of your bests for that spec, a line in chat names it, such as
 `new best: damage 4.2M`. It waits until you have five earlier matches of that format on that spec.
+
+### Milestones
+
+Under the bests table, **MILESTONES** counts your milestones on the tab, or reads `none yet`, and lists
+them newest first, each with its date. Click one to open the match that set it. A milestone is one of:
+
+- your 10th, 25th, 50th and 100th match of the format, then every 100th, such as `100th Solo Shuffle`
+- a new longest run of wins, from three in a row, such as `longest Arena (2v2) win streak: 7`
+- your first win against an enemy comp after two or more losses to it, with no win before. Solo Shuffle
+  has none of these.
+
+They cover all of your time on the tab, for the character the window shows. A match you left early, a
+made-up match and a match against Training Ground bots count toward none, and a match whose result
+you typed counts toward your match count but not toward a streak. After a match that sets one, the line in chat names it too, such as
+`new best: damage 4.2M; milestone: 50th Solo Shuffle`.
+
+`/pvph milestones` prints the list in chat with each match's number, and a format word picks the tab,
+such as `/pvph milestones shuffle`.
 
 ## When a question has nothing to say
 
