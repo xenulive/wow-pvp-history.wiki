@@ -72,7 +72,8 @@ compositions. **All Characters** shows everyone.
 
 Each character in the dropdown shows how many matches it has. A character appears by name once you've
 logged into it with the addon installed. Until then it's listed as **unresolved**, with its match
-count.
+count. A character with no matches recorded isn't in the dropdown, unless the window is already showing
+it. [About](#about) still lists every character, with its count.
 
 A few matches you left early before version 0.2.1 can't be tied to a character, so they only count
 toward **All Characters**.
@@ -116,6 +117,7 @@ the same strip.
 - **On a tab with no rating**, it shows your record and win rate and a square for each match, then
   **MATCHES** with your average match length and your matchmaking rating where one was read, and
   **LAST PLAYED**.
+- **On the Forever client's Unrated Battleground tab**, the strip leads on **PVP RANK**: your rank's title, how many of 14 ranks you hold, a bar of the points into it, and the points to the next rank, or **No rank yet** over `0 of 750 to rank 1` before your first. **HONOR THIS WEEK** follows, with the average honor of this week's battlegrounds under it where the scoreboard stored it, then **HONOR PER HOUR** since you logged in, with today's rate under it. Point at **PVP RANK** for the points into your rank, the highest rank you reached this week and last week, and where the week's honor came from. In a narrow window **MATCHES** gives way first, then **HONOR PER HOUR**, then **HONOR THIS WEEK**. The honor is the honor you gain while PvPHistory is loaded, added up from the client's own honor changes.
 
 ![The Skirmish tab: 2-2 and 50% at the left, a square for each match, MATCHES and LAST PLAYED at the right, then an afternoon session with its four matches, over made-up matches](images/skirmish-tab.png)
 
@@ -176,7 +178,7 @@ give way first. It isn't drawn on **World PvP** or **Other**.
 
 On the Forever client the card shows **RECORD**, **KILLING BLOWS** (the session's total, with the most
 in one match beside it, such as `13, best 7`), **BEST MATCH** (the win with the most killing blows and
-its map; hover it to see which match), **PVP RANK** (your rank's title at the newest match, with how far
+its map, or a dash when no win had one; hover it to see which match), **PVP RANK** (your rank's title at the newest match, with how far
 it moved during the session) and **PLAYED MOST WITH**. In a narrow window PLAYED MOST WITH gives way
 first, then BEST MATCH.
 `/pvph session recap` prints the same in chat, and `/pvph session recap 2v2` and the like pick a tab.
@@ -314,8 +316,9 @@ own menu under **WHY YOU LEFT** instead.
 Hold `Shift` while the pointer is over a match to see it in a tooltip. Its first line is the result,
 the format, the map and the rating change. An arena or a Solo Shuffle then lists every player, your
 team first, with their spec, damage, healing and dispels, and a Solo Shuffle adds a line for each
-round. A battleground shows each team's objective totals and then your own line. Without `Shift` nothing
-shows. A duel, a World PvP outing and a match you left early have no tooltip.
+round. A battleground shows each team's objective totals and then your own line. With DeathHistory
+installed, a last line reads `Deaths in DeathHistory:` and the number it holds for that match, and is left
+out where it holds none. Without `Shift` nothing shows. A duel, a World PvP outing and a match you left early have no tooltip.
 
 ![The Shift tooltip on a match row, over made-up players](images/shift-tooltip.png)
 
@@ -353,7 +356,9 @@ later click replaces that loadout rather than adding another. It works out of co
 match was played on; rest the pointer on the button to see which spec that is. If every loadout slot is
 taken, delete one in the talent window first. A very long loadout name is cut short with an ellipsis
 before the buttons. A match saved before the
-addon kept builds has no build card, and a build with no saved loadout reads `No loadout name` in gray.
+addon kept builds has no build card. On the Forever client the card names the talent group you played,
+**Primary** or **Secondary**, and a build with no saved loadout and no talent group reads `No loadout name`
+in gray.
 
 **YOUR LINE**, a band between the ratings and the build card, ranks your own figures in the lobby: your **DAMAGE**, or
 your **HEALING** as a healer, with your place such as `2nd of 6`; your share of your side under **OF
@@ -361,6 +366,9 @@ YOUR SIDE** (**OF THE LOBBY** where the match had no sides); your **KILLING BLOW
 and your **HONOR LEVEL**. On the Forever client that last cell is **PVP RANK** and shows your rank's title,
 such as `General`, or `Rank 12` where the title is too long to fit. A figure the match didn't save reads `-`.
 A duel and a World PvP outing have no band. `/pvph` and the match number prints the same line in chat.
+
+In a battleground where you took a [medal](Ask#medals), a **MEDALS** row under YOUR LINE names each one,
+such as **Top damage** in the lobby or **Most killing blows** shared. A battleground with no medal has no row.
 
 For a duel, the heading is your opponent. A World PvP outing's window is described on
 [World PvP](World-PvP#one-outing-in-its-own-window). A match you left early opens a window titled
@@ -408,6 +416,15 @@ class color, an edge in their team's color, their own objective figures in a bat
 damage and their healing each with a bar in their team's color, **KB**, **DISP** and **HONOR**. Under the table, a
 legend shows your team's color and theirs, and a line at the right says which order the roster is in,
 such as `sorted by DAMAGE in each team, high to low`. A practice bot's row stays dim and has no icon.
+
+### Your deaths
+
+With the DeathHistory addon installed, a match window that holds one of your deaths ends in a **Your deaths**
+block under the table. Each line gives the time into the match, who killed you in their class color and the
+spell that did it, and a Solo Shuffle line opens on its round, such as `R3`. A death with no killer recorded
+reads `killer not recorded`, and a fall or another hazard names what it was. Click a line to open DeathHistory
+on that death. A World PvP outing lists its deaths the same way, and a duel lists none. Without DeathHistory,
+or in a match you did not die in, the window looks as it always did.
 
 ### Sorting the players
 
@@ -579,8 +596,9 @@ resize it, and from then on it keeps the size you gave it.
 
 **About** has two halves.
 
-The left half shows the addon's name, version and what it does, who made it under **BY**, the
-**LICENSE**, and the **WEBSITE** with **Copy link**, which opens a small box with the address already
+The left half shows the addon's name, version and what it does, who made it under **BY**
+(the author's character on the game you're playing, with its faction's crest), the **LICENSE**, and the
+**WEBSITE** with **Copy link**, which opens a small box with the address already
 selected: press Ctrl+C to copy it. Under them, **YOUR BESTS** lists your highest rating, your highest
 rank, your longest win streak, the player you've met most, the map you've played most and your longest
 match, each with its format or count and the date.

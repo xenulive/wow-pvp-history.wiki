@@ -7,7 +7,8 @@ cards stand at the left, and the card you have lit fills the right with the tabl
 
 Pick a tab, then click **Stats** under the window. A tab with nothing the questions can rank, such as
 **All**, shows its own figures there instead: see [The All tab](Summary-and-Rating-Graph#the-all-tab).
-**World PvP** shows **WHERE YOU FIGHT** in their place: see [World PvP](World-PvP#where-you-fight).
+**World PvP** shows **WHERE YOU FIGHT** or **MOST KILLED** in their place: see
+[World PvP](World-PvP#where-you-fight).
 
 ![The Stats tab on Solo Shuffle with What beats me lit: the four cards at the left, and the specs you meet with the matches behind the top one at the right](images/specs-view.png)
 
@@ -103,11 +104,14 @@ The row of controls on **Stats** keeps one order on every tab: **Graph**, **Spec
 **Builds**, **Bests** and **Details**, each shown only where the tab offers it.
 
 **Maps** lists every map you've played on the tab in place of
-the cards: **MAP**, **DECIDED**, **W-L** and **YOU WON**, best first. A map with fewer than 8 decided
-matches sorts after the others, grayed, and a map with no decided match at all has a dash for its rate.
+the cards: **MAP**, **DECIDED**, **W-L** and **YOU WON**, best first, then **AVG LENGTH**, **AVG HONOR** and
+**AVG KB**: each map's average match length, honor and killing blows over its finished matches. **AVG HONOR**
+shows only where a match there awarded honor, so arena and Solo Shuffle leave it out, and a map with no figure
+has a dash. In a narrow window the averages drop from the right, **AVG KB** first. A map with fewer than 8 decided
+matches sorts after the others, grayed with its averages, and a map with no decided match at all has a dash for its rate.
 The note under the table names the order shown: best first, then the rest most played first, or most
 played first alone when no map has 8 decided matches.
-Click a heading to sort by it. While it's showing, **Maps** is the one control lit in that row. Click
+Click a heading to sort by it; the averages open highest first. While it's showing, **Maps** is the one control lit in that row. Click
 **Maps** again to go back to the cards. Your choice is remembered after a reload, and
 `/pvph show <tab> stats maps` opens it for the session. On **Duel** and **Other**,
 **Maps** shows only where the tab holds two maps or more, and **World PvP** doesn't offer it.
@@ -121,8 +125,9 @@ or **YOUR BUILDS, BY SPEC** (**BY CLASS** on the Forever client) where you playe
 **BUILD**, named by its saved loadout and hero tree with your PvP talent icons after it, from the newest
 match you played it in, then **MATCHES**, **W-L** and **YOU WON**, the build you played most first.
 Where the tab holds more than one of your specs, each build names its spec too. Two builds with the same
-loadout name and hero tree are numbered, the second reading such as `Arena 2, Herald of the Sun`. A build
-with no saved loadout reads `No loadout name` in gray. Click a build to list the matches you played it in, under
+loadout name and hero tree are numbered, the second reading such as `Arena 2, Herald of the Sun`. On the Forever
+client a build is named by the talent group you played it on, **Primary** or **Secondary**. A build
+with no saved loadout and no talent group reads `No loadout name` in gray. Click a build to list the matches you played it in, under
 **PLAYED WITH**, across the whole width of the view, and click a match to open its window. Each build
 row is as tall as a row of the match list. Matches saved before the addon kept builds, and
 matches whose build did not read, are counted in one line under the table, as `from before builds were
@@ -139,7 +144,7 @@ win rate among those with at least 10 matches won or lost, **Active** marks the 
 **Load** loads a build so you can press **Apply Changes**. Pick the bracket and the season at the window's
 top; both reset when you log out. Drag the window by its title bar; it centers again each time it opens.
 Escape or the close button shuts it and leaves the talent window open, though in combat Escape closes both. The button opens it again. The window keeps the game's look under
-either appearance setting. `/pvph builds` prints what the window shows.
+either appearance setting. `/pvph builds` prints what the window shows. The Forever client's talent window has no loadouts, so the button does not appear there, and `/pvph builds` says so before listing your builds.
 
 ## The Bests view
 
@@ -173,6 +178,25 @@ you typed counts toward your match count but not toward a streak. After a match 
 
 `/pvph milestones` prints the list in chat with each match's number, and a format word picks the tab,
 such as `/pvph milestones shuffle`.
+
+### Medals
+
+On a battleground tab, **MEDALS** follows the milestones: how many battlegrounds it counts, then one line per
+medal with how often you took it, its share of your battlegrounds and the day you last took it, or `none`.
+Click a medal you took to open the newest match where you took it. The medals are:
+
+- **Top damage** and **Top healing**: the most in the whole lobby, or else the most on your team
+- **Most killing blows** and **Most honorable kills**: the most in the whole lobby
+- **No deaths**: you never died, in a battleground of five minutes or longer. Its share counts only
+  battlegrounds that long.
+
+A tie at the top gives the medal to everyone tied, and it reads `shared`. Top damage in the lobby is not also
+counted as top damage on your team. A figure the match didn't save, or a zero, wins nothing, and a match
+against Training Ground bots wins no medal. The match window shows the medals of one battleground, and the
+line after the match names them too.
+
+`/pvph medals` prints the list in chat with each match's number, and a format word picks the tab, such as
+`/pvph medals blitz`.
 
 ## When a question has nothing to say
 

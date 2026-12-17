@@ -42,6 +42,7 @@ Most players only ever need these. Everything else on this page is optional.
 | `/pvph options` | Opens the [settings](Settings-and-Storage), or closes the window if they are already showing |
 | `/pvph options <page>` | Opens them on one page: `general`, `appearance`, `alerts`, `aftermatch`, `notes`, `skill`, `recording`, `data` or `diagnostic`. The older words still work: `window` and `minimap` open **General**, `history` opens **Recording**, `storage` opens **Data and backups**, and `all` opens **General** or the page of the word after it |
 | `/pvph options client` | Opens the addon's page in the game's own settings |
+| `/pvph settings` | The same as `/pvph options`, with every word after it |
 | `/pvph about` | Opens the window on **About**. `/pvph about copy` also opens the website's copy box |
 | `/pvph card [name]` | Shows the [group finder's card](Alerts#in-the-group-finder) for a name. Bare, hides it |
 
@@ -62,7 +63,10 @@ Most players only ever need these. Everything else on this page is optional.
 | `/pvph star [number]` | Stars or unstars a match. Alone, lists your starred matches, newest first |
 | `/pvph bests [format]` | Your [bests](Ask#the-bests-view) for each spec on a tab: damage, healing, peak rating and MMR, and fastest win |
 | `/pvph milestones [format]` | Your [milestones](Ask#milestones) on a tab, newest first, each with its match number: round match counts, longest win streaks and first wins against a comp |
+| `/pvph medals [format]` | Your battleground [medals](Ask#medals) on a tab: how often you took each, its share and the newest match that took it |
+| `/pvph killed [today\|week\|month\|all]` | The players you [killed most](World-PvP#most-killed) in World PvP over a window, which it keeps for the rest of your session |
 | `/pvph lastweek` | [Last week](Alerts#last-week) on the character you're logged in on: rated and unrated matches, rating changes and World PvP outings |
+| `/pvph rank` | On the Forever client, your [PvP rank](Match-History-Window#on-a-tab-with-no-rating) and the points toward the next one, and this week's honor and honor per hour, as the Unrated Battleground strip draws them, or why a figure shows a dash |
 | `/pvph chat` | Which chat tab PvPHistory's lines print in, and every tab you can pick. **Messages print in** on the **General** page of the [settings](Settings-and-Storage#whats-on-each-page) picks it |
 | `/pvph search <text>` | Narrows the [match list](Match-History-Window#searching-and-filtering) to matches whose players, specs or map carry every comma-separated term. `-` or `!` in front of a term leaves it out, and `*` finds starred matches. With no text, clears it |
 | `/pvph filter result <all\|won\|lost\|even\|starred>` | Narrows the match list by result, or to your starred matches |
@@ -199,6 +203,7 @@ otherwise.
 | `/pvph debug show [category] [n]` | Prints the debug log |
 | `/pvph debug clear [category]` | Empties the debug log |
 | `/pvph debug export` | The debug log as text to copy out |
+| `/pvph debug taint [on\|off]` | Shows the game settings a problem report about the health bar text needs. `on` notes yours, then turns on your own health bar, its health number and the game's taint log; `off` puts back the ones it noted |
 | `/pvph error` | The last error the addon hit, and when. `clear` forgets it |
 | `/pvph window store` | Opens the panel that checks your history, its backup and the players list |
 
@@ -206,13 +211,14 @@ otherwise.
 
 `/pvph debug sandbox` sets your history aside for the rest of the session and shows an empty one in its
 place, so you can fill it with made-up matches and players and look around. Your own history is
-untouched, and a `/reload`, a match starting, a finished duel or your first counted kill or death in
+untouched, and `/pvph debug sandbox end`, a `/reload`, a match starting, a finished duel or your first counted kill or death in
 World PvP puts it back. Restoring, importing, exporting and erasing are refused while the sandbox is up,
 and the made-up matches below are added only inside it.
 
 | Command | What it does |
 | --- | --- |
 | `/pvph debug sandbox` | Starts the sandbox |
+| `/pvph debug sandbox end` | Ends the sandbox and puts your own history back |
 | `/pvph debug fixture [n]` | Inside the sandbox, adds made-up matches, so you can see the windows before you've played |
 | `/pvph debug fixture clear` | Inside the sandbox, shows what removing them would do, counting any made-up left-early entries. `confirm` removes them and keeps your notes |
 

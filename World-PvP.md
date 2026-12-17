@@ -11,6 +11,11 @@ An outing starts with your first honorable kill, or your first death, in the ope
 on, or flagged for PvP on a realm with no War Mode. Nothing inside a dungeon, a battleground or an
 arena counts, and nothing while War Mode is off on a realm that has it.
 
+On a realm with no War Mode, the game's death recap says what killed you. A death to another player
+counts, and starts an outing if none is going. A death to a creature, a fall or your own spell doesn't
+count, even during an outing. Where the recap can't tell, a death counts only during an outing one of
+your kills started.
+
 It ends when 15 minutes pass with no kill and no death, when you enter an instance, or when you log
 out. An outing that was still going when the game closed is closed at your next login, as of its last
 kill or death.
@@ -19,6 +24,8 @@ kill or death.
 
 - **Kills**: the game's own count of your honorable kills during the outing.
 - **Deaths**: how many times you died in it.
+- **Who killed you**, with DeathHistory installed: the outing's window lists each death in it, who killed
+  you and the spell, from what DeathHistory stored.
 - **Where**: the zone the outing started in.
 - **How long**: from its start to its last kill or death.
 - **The realm's kind**, on a realm the game marks as having its own rules: `PvP realm`, `RP realm`,
@@ -76,6 +83,20 @@ Click **Stats** on the **World PvP** tab for the same strip as on **History**, t
 in place of the question cards: a row for each zone with your **OUTINGS**, your **KILLS AND DEATHS** and
 your **K/D**, best K/D first. A zone where no outing recorded a kill or a death shows a dash and sorts
 last. Click a zone to list its outings, and click an outing to open its window.
+
+## Most killed
+
+Click **Most killed** beside **Where you fight** at the top of the **Stats** view to see the players you
+killed most. Pick **Today**, **This week**, **This month** or **All time** beside it; the window starts on
+**All time** and stays as you left it until you log out or reload. Each row shows the **PLAYER**, their
+**CLASS**, your **KILLS** on them, the **OUTINGS** you killed them in, the **LAST ZONE** you met them in and
+when you **LAST MET**, most kills first. Click a player to open their window.
+
+Each kill counts on the day you landed it, so an outing that runs past midnight counts on both days.
+Kills from before version 0.75.73 count at the time their outing ended. A player whose name the game never
+gave is counted as **Unnamed** and their class, one row for each class, and that row opens nothing.
+
+`/pvph killed` prints the list in chat, and `/pvph killed today`, `week`, `month` or `all` picks the window.
 
 ## Who you killed
 

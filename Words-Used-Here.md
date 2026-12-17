@@ -53,6 +53,7 @@ The words these pages use, in plain terms. Most are the game's own.
 | Left early | A match you left before it finished. It's saved under the **Other** tab with less in it. |
 | DISP | Dispels: how many harmful effects a player removed, as the game's own damage meter counted them. |
 | Milestone | A round number of matches in a format, a new longest win streak, or a first win against a comp you had only lost to. See [Milestones](Ask#milestones). |
+| Medal | What you led a battleground in: top damage or healing, most killing blows or honorable kills, or no deaths. See [Medals](Ask#medals). |
 
 ## Typing commands
 

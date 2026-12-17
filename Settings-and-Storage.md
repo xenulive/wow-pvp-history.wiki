@@ -36,6 +36,10 @@ the list. Click one to show it; its
 name heads the pane beside the list. Each page is a few cards with a title such as **RESULTS ON SCREEN**,
 and each setting is a row on a card with its switch at the right.
 
+A button's message, such as a refused restore, shows as one dim line at the bottom of the window, or at
+the top of **Data and backups** for that page's buttons, and prints in chat too. It belongs to the page
+that wrote it: pick another page and it goes away. Typing in the find box keeps it.
+
 Every switch reads **On** or **Off** in a word beside it. A setting that only works with another one on
 stands indented under it behind a thin rule, and goes dim and stops answering while the switch it needs
 reads **Off**. Hover a row to see what it does, whether or not it answers.

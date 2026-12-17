@@ -25,7 +25,8 @@ players window on everyone in it. After a rated match the line names your rating
 the change and your MMR after, such as `rating 1850 to 1864 (+14), MMR 1902`, and a match that beats one
 of your [bests](Ask#the-bests-view) for that spec adds a line naming it. A match that sets one of your
 [milestones](Ask#milestones), such as your 50th Solo Shuffle, is named on that line too, after
-`milestone:`. Once two results in a row are the
+`milestone:`. After a battleground the line ends on the [medals](Ask#medals) you took, such as
+`Medals: top damage in the lobby, no deaths.` Once two results in a row are the
 same, the line ends on your streak, such as `W3` or `3 losses in a row`. See
 [Writing a note right after a match](Players-and-Notes#writing-a-note-right-after-a-match). **Chat line
 after a match** and `/pvph postgame off` turn those lines off, and a line reporting a fault prints either way.

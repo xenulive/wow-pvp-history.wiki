@@ -39,7 +39,7 @@ ones that change a setting hold it only until you log out or reload.
 | `/pvph window scroll top` | Scrolls the match list back to the top |
 | `/pvph window scroll overview [top\|bottom]` | Moves the All tab's Stats page to its top or its bottom, or with no place prints where it is scrolled to. Off that page it says so and moves nothing |
 | `/pvph session [<n> <open\|shut>]` | Lists the sessions in the match list. With a number, counting from the newest, opens or folds that session until you log out or reload |
-| `/pvph ask sort <question> <met\|won\|default>` | Sorts one of the Ask tables, as clicking its heading does. The questions are `beats`, `where`, `worth` and `comp` |
+| `/pvph ask sort <question> <met\|won\|default>` | Sorts one of the Ask tables, as clicking its heading does. The questions are `beats`, `where`, `worth` and `comp`. `/pvph ask sort maps` with `met`, `won`, `length`, `honor`, `kb` or `default` sorts the Maps view |
 | `/pvph ask open [n]` | Opens row `n` of the lit card's table. With no number, closes it |
 | `/pvph ask under <on\|off>` | Lists the rows that haven't reached the bar after the ranked ones, until you log out or reload |
 | `/pvph ask specs <on\|off>` | Shows the [spec table](Specs) in place of the cards, until you log out or reload. `/pvph ask specs sort` with `spec`, `rounds-against`, `wl-against`, `won-against`, `rounds-with`, `wl-with`, `won-with` or `default` sorts it |
@@ -48,14 +48,53 @@ ones that change a setting hold it only until you log out or reload.
 | `/pvph appearance game`, `dark` or `stored` | Tries a window appearance until you log out or reload. `stored` goes back to your setting |
 | `/pvph window hover [<id\|last\|draw\|typed\|short\|left>]` | Shows the [`Shift` tooltip](Match-History-Window#the-tooltip) on a match in the list. `draw`, `typed` and `short` pick the newest match that is a draw, carries a result you typed, or is a Solo Shuffle with fewer than six rounds; `left` picks the newest match left early. Bare, hides it |
 | `/pvph window dropdown [character\|scope\|result\|spec]` | Opens that dropdown's list: the character, the time range, the result or the spec. Bare, closes it |
-| `/pvph window tile [rate\|matches\|mmr\|length\|last]` | Shows the hover on one of the figure cards, which **Stats** draws in place of the strip only where the strip could not be read. Elsewhere it says the card isn't drawn. Bare, hides it |
+| `/pvph window tile [rate\|matches\|mmr\|length\|last\|rank]` | Shows the hover on one of the figure cards, which **Stats** draws in place of the strip only where the strip could not be read. Elsewhere it says the card isn't drawn. `rank` shows the hover on the strip's PVP RANK cell instead. Bare, hides it |
+| `/pvph builds click` | Presses the PvPHistory Builds button on the Talents tab, as a click does, then prints what the window shows |
+| `/pvph killed click` | Clicks the first row of **Most killed** that names a player, as a click does, which opens that player's window |
 | `/pvph window grip [hover]` | Shows the history window's resize corner as it looks with the pointer over it. Bare, puts it back |
 | `/pvph window round [n]` | Shows the hover over round `n`'s card in your newest match window, as on the [Solo Shuffle](Solo-Shuffle#at-the-top) page. Bare, hides it |
+| `/pvph window round <n> click [right]` | Clicks round `n`'s card in your newest match window, or right-clicks it with `right`, as the pointer does |
+| `/pvph window tile <card> click` | Clicks one of the figure cards, such as `last` for **LAST MATCH**, as the pointer does |
+| `/pvph window half <history\|stats\|players\|settings\|about>` | Clicks that tab at the top of the window, as the pointer does |
+| `/pvph window select <id\|last\|oldest>` | Clicks a match's row in the list, which opens or closes its window |
+| `/pvph window scroll <list\|ask\|match> <notches\|bottom>` | Turns the mouse wheel over the match list, the Ask table or your newest match window, a notch at a time, or to the bottom |
+| `/pvph window dropdown <character\|scope> <n\|fewest>` | Picks the `n`th choice in that dropdown, or the character with the fewest matches above 0, until you log out or reload. `/pvph window dropdown stored` goes back to your setting |
+| `/pvph window focus [search\|note\|player\|tag\|transfer]` | Puts the typing cursor in that box. Bare, takes it out |
+| `/pvph window type <note\|player\|tag\|transfer> <text>` | Types the text into that box as keys do, without saving it. Text in double quotes keeps its spaces |
+| `/pvph window card hover <key>` or `card click <key>` | Shows the hover on, or clicks, one of the Ask cards: `beats`, `worth`, `comp`, `where`, or `dashed` for the first faded one. Bare, hides the hover |
+| `/pvph window cell hover <row> <heading>` | Shows the hover on one cell of your newest match window's table. Bare, hides it |
+| `/pvph window heading hover <heading>` | Shows the hover on one of the lobby table's headings, such as WITH, VS or ROUNDS. Bare, hides it |
+| `/pvph ask open divider` | Clicks the divider row in the comp table, which shows or hides the rows under it |
 | `/pvph window click [players] <name> [shift\|ctrl\|alt\|shift-alt\|ctrl-alt]` | Clicks a player's name in your newest match window, or in the players window with `players`. A modifier [adds the name or spec to the search](Match-History-Window#one-match-in-its-own-window) instead |
 | `/pvph options find [words]` | Types into the settings' find box until you log out or reload. Bare, clears it |
 | `/pvph options slot <latest\|pinned>` | Chooses which copy the backup card reads, until you log out or reload |
 | `/pvph options close` | Closes the window from the settings, as Escape does |
+| `/pvph options click <erase\|cancel\|store\|backup\|readcopy\|paste\|readpaste>` | Presses that settings button as a click does: **Erase**, **Open** beside the store, **Back up now**, **Read the chosen copy** or **Paste** beside **Your settings alone**. `readpaste` presses **Read the paste** in the paste window, and does nothing once the button would write your settings. `cancel` closes the Erase or paste window without doing anything |
+| `/pvph options switch <key> <on\|off\|back>` | Turns a settings switch on or off as a click does, such as `denserows` for **Dense rows**, and remembers how it was, even across a reload. `back` puts it back the way it was |
+| `/pvph options hover [row]` | Shows a settings row's tooltip, as resting the pointer on it does. Bare, hides it |
+| `/pvph options scroll <n\|top\|bottom>` | Turns the mouse wheel over the settings page, `n` notches down, or up for a negative `n` |
 | `/pvph overlay hover <n>` | Shows the tooltip of square `n` on the recent results bar. `hover off` hides it |
+| `/pvph overlay try off` | Turns Show the newest results off until you log out or reload, without changing your setting. `try stored` goes back to your setting |
+| `/pvph debug try off` | Turns the debug log off until you log out or reload, without changing your setting. `try stored` goes back to your setting |
+| `/pvph announce try off` | Turns the names at the start of a match off until you log out or reload. `try stored` goes back to your setting |
+| `/pvph announce time try <2-30>` | Shows those names for that many seconds until you log out or reload. `time try stored` goes back to your setting |
+| `/pvph announce time minus` or `plus` | Presses the minus or plus beside **Shown for**, as a click does |
+| `/pvph toast seconds try <2-30>` | Shows the after-match card for that many seconds until you log out or reload. `seconds try stored` goes back to your setting |
+| `/pvph appearance text try large` or `normal` | Tries large or normal text until you log out or reload. `text try stored` goes back to your setting |
+| `/pvph filter remember try off` | Stops the window keeping your search and filters until you log out or reload. `try stored` goes back to your setting |
+| `/pvph minimap hover` | Shows the minimap button's tooltip, as resting the pointer on it does |
+| `/pvph minimap click [right]` | Clicks the minimap button, or right-clicks it with `right` |
+| `/pvph notes open` | Presses **Open window** in the Players pane, which opens the selected player's own window |
+| `/pvph notes chip <tag>` | Presses a tag chip: a tag the player has comes off, an offered one is added |
+| `/pvph notes tagbox [text]` | Types into the tag box, so the offered chips narrow. Bare, clears it |
+| `/pvph notes step <skill\|attitude> <step>` | Presses that Skill or Attitude step. Pressing the step already set clears it |
+| `/pvph notes window <chip\|step\|tagbox> ...` | The same press in the selected player's own window |
+| `/pvph notes band <tag>` | Presses a tag chip in the roster band, which takes that tag off the roster |
+| `/pvph notes comment remove <n>` | Presses the x on comment `n` in the selected player's window, counted from the top |
+| `/pvph compare scroll <n>` | Turns the mouse wheel over the Compare window's lobby table |
+| `/pvph session recap hover [best\|worst]` | Shows the comp tooltip on the session recap's best win or worst comp. Bare, hides it |
+| `/pvph window menu <id> reason <reason\|none>` | Picks from a left-early row's **Set a reason** menu. `none` is **Not set** |
+| `/pvph debug fault copy` | Presses **Copy a report** on the test fault panel |
 | `/pvph announce shape card`, `headline`, `side`, `column` or `stored` | Tries a shape for the names at the start of a match until you log out or reload. `stored` goes back to the one set in the settings |
 | `/pvph announce unlock`, `lock` or `lock stored` | Unlocks or locks those names for dragging until you log out or reload. `lock stored` goes back to the setting |
 
