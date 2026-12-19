@@ -15,7 +15,8 @@ round, **WON** or **LOST**, your side with you first, a **VS** line, then the ot
 healer has a small cross after their name. Where the
 round saved who was on your team, your side's MMR for that round stands at the right of your own name
 and the other side's at the right end of the **VS** line, such as `avg MMR 1750`, each the average
-of the players on that side who had one.
+of the players on that side who had one. Where your own line is short of room, as it is when you played a
+healer, the number stands there without the words `avg MMR`.
 
 Where the round table can't be drawn, the window shows **ROUND PACING** instead: a bar for each of
 **R1** to **R6** with how long that round took.

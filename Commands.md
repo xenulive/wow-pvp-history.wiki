@@ -41,7 +41,7 @@ Most players only ever need these. Everything else on this page is optional.
 | `/pvph scoreboard sort <word> [up\|down]` | Sorts the match window's tables, as clicking a heading does, until you log out or reload. The words are `name`, `damage`, `healing`, `kb`, `honor`, `dispels`, `objective`, `swing` and `wins` |
 | `/pvph options` | Opens the [settings](Settings-and-Storage), or closes the window if they are already showing |
 | `/pvph options <page>` | Opens them on one page: `general`, `appearance`, `alerts`, `aftermatch`, `notes`, `skill`, `recording`, `data` or `diagnostic`. The older words still work: `window` and `minimap` open **General**, `history` opens **Recording**, `storage` opens **Data and backups**, and `all` opens **General** or the page of the word after it |
-| `/pvph options client` | Opens the addon's page in the game's own settings |
+| `/pvph options client` | Says where to find the addon's page in the game's own settings |
 | `/pvph settings` | The same as `/pvph options`, with every word after it |
 | `/pvph about` | Opens the window on **About**. `/pvph about copy` also opens the website's copy box |
 | `/pvph card [name]` | Shows the [group finder's card](Alerts#in-the-group-finder) for a name. Bare, hides it |

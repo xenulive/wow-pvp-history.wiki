@@ -19,9 +19,9 @@ the settings are already showing.
 Most of the same switches are also in the game's own settings, under **Options**, **AddOns**. The
 debug switches, the announcement's **Layout** and **Lock**, the results bar's **Second format**,
 **Matches shown**, **Background** and **Hide in combat**, the weekly goal, **Make a PvPHistory tab**,
-**Pause an hour** and **Tidy** are only in the addon's window. To get there, click **Game settings
-panel** on the **WINDOWS** card of the **General** page, or type `/pvph options client`. The game won't
-open its settings during combat, so the addon tells you when that's why nothing happened.
+**Pause an hour** and **Tidy** are only in the addon's window. To get there, press Escape and open
+**Options**, **AddOns**, **PvPHistory**. `/pvph options client` tells you the same. The addon doesn't
+open the game's settings for you, since that can make the game throw an error when you change one.
 
 It doesn't matter where you change a setting: the window, the game's settings and the `/pvph` commands
 all change the same thing.
@@ -82,8 +82,7 @@ page of the word after it, as in `/pvph options all storage`.
   puts any open match windows back in the middle of the screen, forgets where you left match and
   player windows, and docks the season record back on the group finder; and **Reset all** on **Place of every announcement**, which puts the roster banner,
   the round tally, the result card and the results bar back at their normal places
-  (`/pvph window reset announcements` does the same). **Game settings
-  panel** on the card's title row opens the addon's page in the game's own settings.
+  (`/pvph window reset announcements` does the same).
 
 Every page fits the window at its normal size, with nothing to scroll.
 
